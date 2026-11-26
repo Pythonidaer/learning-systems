@@ -105,7 +105,7 @@ The 13 ordered migration definitions are in `migrations/`. Eleven contain pinned
 
 Course JSON is byte-for-byte identical to the pinned source, with Next.js's original gzip decoded. Node IDs, hierarchy, ordering, source links, optional flags, settings, slides, examples, questions, answers and explanations remain intact. The studio uses a shared visual theme while respecting assessment thresholds, retake settings and unlock settings. Course data is fetched only when its collection is selected.
 
-All **747 original tracked files** are also retained in `source-snapshots/<repository>.tar.gz`, with per-file SHA-256 inventories. The snapshots contain the original interfaces, builders, curriculum files, source documentation, notices, tests, examples and optional server/voice implementations. Extract one with `tar -xzf source-snapshots/clean-code-lms.tar.gz -C <empty-directory>`. No original repository was edited, deleted or archived, and Git history remains in the originals.
+All **747 original tracked files** are retained in `source-snapshots/<repository>.tar.gz`, with per-file SHA-256 inventories. The snapshots contain the original interfaces, builders, curriculum files, source documentation, notices, tests, examples and optional server/voice implementations. Extract one with `tar -xzf source-snapshots/clean-code-lms.tar.gz -C <empty-directory>`. Running the studio, importing SQLite, and building the static site use only files in this repository. The original GitHub repositories are not required and can be deleted.
 
 ## Repository layout
 
@@ -114,9 +114,9 @@ All **747 original tracked files** are also retained in `source-snapshots/<repos
 - `content/assets/`: preserved media with repository-specific paths.
 - `content/notices/`: original attribution and license files.
 - `content/catalog.json`: import ledger, course metadata, counts, source commits and checksums.
-- `migrations/`: one pinned migration definition for each of the 13 source repositories.
-- `source-snapshots/`: original tracked files and SHA-256 inventories.
-- `scripts/migrate.py`: reproducible migration runner; reads sources without executing them.
+- `migrations/`: one definition for each of the 13 imported sources. These files record the original repository, commit, and course path. They do not contain the curriculum.
+- `source-snapshots/`: original tracked files and SHA-256 inventories. This is the source used to restore a course.
+- `scripts/migrate.py`: restores courses, assets, notices, and the catalog from `source-snapshots/`. It does not clone or contact GitHub.
 - `scripts/verify.py`: offline byte-level migration verification.
 - `scripts/build.py`: builds `dist/` using only `web/` and `content/`.
 - `tests/`: course integrity, storage and DOM integration checks.
@@ -130,22 +130,21 @@ npm run verify:migrations
 npm test
 npm run build
 
-# Recreate every import from its pinned GitHub commit (requires Git and network access).
+# Restore every course from the committed snapshots. No Git or network access is required.
 python3 scripts/migrate.py
 
-# Recreate just one course, retaining the other catalog entries.
+# Restore just one course, retaining the other catalog entries.
 python3 scripts/migrate.py --only clean-code-lms
 
-# Use existing read-only source checkouts instead of cloning.
-python3 scripts/migrate.py --source-root /path/to/source-checkouts
-
-# Verify exact reproducibility without writing files.
-python3 scripts/migrate.py --check --source-root /path/to/source-checkouts
+# Confirm the working tree matches the snapshots without writing files.
+python3 scripts/migrate.py --check
 ```
 
 `npm run lint` and `npm run format:check` use the JavaScript ESLint and Prettier base from [llm-instruction-toolkit](https://github.com/Pythonidaer/llm-instruction-toolkit/tree/4b204b81ca6140da1db90e4de8b9ad9767bbbd06/code-style-guide/eslint) commit `4b204b81ca6140da1db90e4de8b9ad9767bbbd06`. Those commands check browser scripts, CommonJS tests, configuration, HTML, CSS, and Markdown. They do not check Python. `scripts/migrate.py` and `scripts/verify.py` keep the repository's existing Python style.
 
-Rerunning a migration intentionally replaces its imported course with the pinned original. Save later curriculum edits in Git before rerunning. `verify.py` compares against the migration baseline, so deliberate course edits require updating the baseline or treating a mismatch as expected. Empty-source definitions stay empty until a real source commit and course path are supplied; no curriculum is invented.
+Rerunning a migration replaces that course with the copy stored in its snapshot. Save later curriculum edits in Git before rerunning. `verify.py` compares against the migration baseline, so deliberate course edits require updating the baseline or treating a mismatch as expected. Learning design and Interaction design stay empty because this repository has no snapshot for them.
+
+The local server and the production build do not run this migration. `python3 -m server setup` fills SQLite from `content/catalog.json` and `content/courses/`. `npm run build` publishes `web/` and `content/` to `dist/`. Either can be repeated on a new machine from this repository alone.
 
 ## Learning studio
 

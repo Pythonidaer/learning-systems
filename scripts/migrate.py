@@ -1,20 +1,16 @@
 #!/usr/bin/env python3
-"""Import pinned course snapshots. No source scripts are executed; no source repo is edited."""
+"""Restore pinned course files from committed source snapshots.
+
+No network access is required, and the original GitHub repositories are not used.
+"""
 import argparse
 import gzip
 import hashlib
-import io
 import json
 from pathlib import Path
-import subprocess
 import tarfile
-import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-
-
-def git(path, *args):
-    return subprocess.check_output(['git', '-C', str(path), *args])
 
 
 def digest(data):
@@ -65,25 +61,24 @@ def encode(value):
     return (json.dumps(value, ensure_ascii=False, indent=2) + '\n').encode()
 
 
-def migrate(spec, source_root, check, cache):
+def snapshot_path(name):
+    path = ROOT / 'source-snapshots' / (name + '.tar.gz')
+    if not path.is_file():
+        raise FileNotFoundError('Missing snapshot: ' + str(path.relative_to(ROOT)))
+    return path
+
+
+def migrate(spec, check):
     entry = {**spec, 'schemaVersion': 1}
     name = spec['repository'].split('/')[1]
     if spec['status'] == 'empty':
         return {**entry, 'counts': dict(sections=0, lessons=0, slides=0, quizzes=0, questions=0)}
-    source = source_root / name if source_root else Path(cache) / name
-    if not source.exists():
-        subprocess.run(['git', 'clone', '--no-checkout', 'https://github.com/' + spec['repository'] + '.git', str(source)], check=True)
-    commit = spec['commit']
-    if subprocess.run(['git', '-C', str(source), 'cat-file', '-e', commit + '^{commit}'], capture_output=True).returncode:
-        subprocess.run(['git', '-C', str(source), 'fetch', 'origin', commit], check=True)
-    archive = git(source, 'archive', '--format=tar', commit)
-    zipped = gzip.compress(archive, compresslevel=9, mtime=0)
-    archive_path = 'source-snapshots/' + name + '.tar.gz'
-    write(ROOT / archive_path, zipped, check)
+    archive_path = snapshot_path(name)
+    zipped = archive_path.read_bytes()
     files = []
     assets = []
     notices = []
-    with tarfile.open(fileobj=io.BytesIO(archive)) as tar:
+    with tarfile.open(archive_path, 'r:gz') as tar:
         for member in tar.getmembers():
             if not member.isfile():
                 continue
@@ -107,35 +102,34 @@ def migrate(spec, source_root, check, cache):
     write(ROOT / course_path, course_bytes, check)
     entry.update(courseId=course['id'], courseTitle=course['title'], description=course['description'],
                  course=course_path, courseSha256=digest(course_bytes), counts=counts(course),
-                 snapshot=archive_path, snapshotSha256=digest(zipped), assetPaths=assets, notices=notices)
-    write(ROOT / f'source-snapshots/{name}.files.json', encode({'repository': spec['repository'], 'commit': commit, 'files': files}), check)
+                 snapshot=str(archive_path.relative_to(ROOT)), snapshotSha256=digest(zipped),
+                 assetPaths=assets, notices=notices)
+    write(ROOT / f'source-snapshots/{name}.files.json', encode({'repository': spec['repository'], 'commit': spec['commit'], 'files': files}), check)
     return entry
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--source-root', type=Path, help='Use existing source checkouts (read-only). Otherwise clone pinned sources in temporary storage.')
     parser.add_argument('--only', help='Repository name, e.g. clean-code-lms. Other ledger entries are retained.')
-    parser.add_argument('--check', action='store_true', help='Verify reproducibility without changing files.')
+    parser.add_argument('--check', action='store_true', help='Verify the working tree matches the snapshots without changing files.')
     args = parser.parse_args()
     specs = [json.loads(p.read_text()) for p in sorted((ROOT / 'migrations').glob('*.json'))]
     index_path = ROOT / 'content/catalog.json'
     prior = {e['repository']: e for e in json.loads(index_path.read_text())['collections']} if index_path.exists() else {}
     entries = []
-    with tempfile.TemporaryDirectory(prefix='learning-systems-') as cache:
-        for spec in specs:
-            if args.only and spec['repository'].split('/')[1] != args.only:
-                if spec['repository'] not in prior:
-                    raise ValueError('Run all migrations once before --only.')
-                entries.append(prior[spec['repository']])
-                continue
-            entry = migrate(spec, args.source_root, args.check, cache)
-            entries.append(entry)
-            print(spec['repository'], spec['status'], entry['counts'])
+    for spec in specs:
+        if args.only and spec['repository'].split('/')[1] != args.only:
+            if spec['repository'] not in prior:
+                raise ValueError('Run all migrations once before --only.')
+            entries.append(prior[spec['repository']])
+            continue
+        entry = migrate(spec, args.check)
+        entries.append(entry)
+        print(spec['repository'], spec['status'], entry['counts'])
     if args.only and not any(e['repository'].endswith('/' + args.only) for e in entries):
         raise ValueError('Unknown migration: ' + args.only)
     write(index_path, encode({'schemaVersion': 1, 'collections': entries}), args.check)
-    print('Verified' if args.check else 'Imported', len(entries), 'collections; source repositories unchanged.')
+    print('Verified' if args.check else 'Restored', len(entries), 'collections from source snapshots.')
 
 
 if __name__ == '__main__':
