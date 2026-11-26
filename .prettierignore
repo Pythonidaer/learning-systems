@@ -1,0 +1,19 @@
+node_modules/
+dist/
+package-lock.json
+
+# Vendored Markdown renderer and its license notice.
+web/marked.umd.js
+web/marked.LICENSE.md
+
+# Imported course bytes, notices, assets, migration checksums, and snapshots.
+content/
+migrations/
+source-snapshots/
+
+# Prettier does not check Python. These scripts follow the repository's existing Python style.
+scripts/
+server/
+
+# Local database, journals, and personal backups.
+data/

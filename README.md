@@ -14,28 +14,94 @@ npm run build
 npm run dev
 ```
 
-Open http://localhost:4173. The hosted application is static and has no runtime dependencies on Node, Python, GitHub or an API server. Marked is bundled with its license.
+Open http://localhost:4173. The hosted application is static and has no runtime dependencies on Node, Python, GitHub or an API server. Marked is bundled with its license. Progress in that mode stays in the browser.
+
+## Local SQLite studio
+
+Use this when you want the same studio on your Mac with course content and learner records in a database you can open. It uses Python’s standard-library `sqlite3` module and does not add an ORM or a hosted database. The static site above is unchanged: `web/index.html` does not select database mode, and `npm run dev` still serves `dist/` with browser storage.
+
+From the repository root:
+
+```sh
+python3 -m server setup
+python3 -m server serve
+```
+
+`setup` creates the schema, applies `server/migrations/`, and imports `content/catalog.json` plus every course file. The two empty sources, Learning design and Interaction design, are recorded with no lessons. Run `setup` once. After that, start the studio with `python3 -m server serve`.
+
+Open http://127.0.0.1:4174. The server listens on `127.0.0.1` only. The database file is:
+
+`data/learning-systems.sqlite`
+
+SQLite may also create `data/learning-systems.sqlite-wal` and `data/learning-systems.sqlite-shm` while the server is running. Those files, the database, its journal, and `data/backups/` are gitignored. They are not copied into `dist/`. Do not commit the database; it can contain personal notes.
+
+The page talks to `/api/catalog`, `/api/courses/<slug>`, and `/api/progress` on the same origin. Those routes read and write SQLite. If a save fails, the studio shows the error. It does not quietly switch to browser storage. The hosted site’s browser storage cannot be read from this app. Move progress with a backup file instead.
+
+Other commands:
+
+```sh
+python3 -m server init                 # schema only
+python3 -m server import-content       # import or refresh course content
+python3 -m server verify               # compare SQLite with the course files
+python3 -m server backup-export        # write data/backups/learning-systems-backup.json
+python3 -m server backup-import path/to/learning-systems-backup.json
+```
+
+`import-content` can be repeated. It replaces course rows and keeps notes, viewed slides, completion, and quiz attempts. `backup-import` replaces records for courses in the file and keeps other courses. The same merge is available from Workspace → Import backup while the local server is running. `npm run db:setup`, `npm run start:local`, `npm run db:verify`, `npm run db:backup`, and `npm run db:import-backup -- path/to/backup.json` call these commands.
+
+### Inspect the database
+
+With the server stopped, or while it is running (WAL mode allows a reader):
+
+```sh
+sqlite3 data/learning-systems.sqlite
+```
+
+You can also open that file in DB Browser for SQLite, TablePlus, or another SQLite viewer. Useful queries:
+
+```sql
+SELECT migration, slug, title, status, course_id
+FROM collections
+ORDER BY migration;
+
+SELECT s.position, s.slide_id, s.title
+FROM slides AS s
+JOIN courses AS c ON c.course_id = s.course_id
+WHERE c.slug = 'json' AND s.node_id = 'start'
+ORDER BY s.position;
+
+SELECT course_id, node_id, completed, notes
+FROM learner_records
+WHERE notes <> ''
+ORDER BY course_id, node_id;
+
+SELECT course_id, node_id, position, score, passed, attempted_at
+FROM quiz_attempts
+ORDER BY course_id, node_id, position;
+```
+
+`PRAGMA user_version;` reports the schema version. Content imports are recorded in `content_imports`. Schema files live in `server/migrations/` and are separate from the course migrations in `migrations/`.
 
 ## What moved
 
 The 13 ordered migration definitions are in `migrations/`. Eleven contain pinned course imports; two explicitly record empty repositories. `lms-demo` is the **TypeScript** course, not a generic demo.
 
-| Source repository | Lessons | Slides | Quizzes, including final | Status |
-| --- | ---: | ---: | ---: | --- |
-| lms-demo | 40 | 200 | 21 | Imported |
-| react-lms | 35 | 175 | 36 | Imported |
-| nextjs-lms | 503 | 3,906 | 6 | Imported |
-| graphql-lms | 38 | 442 | 7 | Imported |
-| json-lms | 20 | 195 | 7 | Imported |
-| http-lms | 415 | 3,519 | 9 | Imported |
-| api-lms | 195 | 1,084 | 9 | Imported |
-| content-design-lms | 26 | 139 | 4 | Imported |
-| learning-design-lms | 0 | 0 | 0 | Empty source |
-| interaction-design-lms | 0 | 0 | 0 | Empty source |
-| information-architecture-lms | 59 | 429 | 11 | Imported |
-| atomic-design-lms | 36 | 110 | 1 | Imported |
-| clean-code-lms | 330 | 1,038 | 16 | Imported |
-| **Total** | **1,697** | **11,237** | **127** | **647 questions** |
+| Source repository            |   Lessons |     Slides | Quizzes, including final | Status            |
+| ---------------------------- | --------: | ---------: | -----------------------: | ----------------- |
+| lms-demo                     |        40 |        200 |                       21 | Imported          |
+| react-lms                    |        35 |        175 |                       36 | Imported          |
+| nextjs-lms                   |       503 |      3,906 |                        6 | Imported          |
+| graphql-lms                  |        38 |        442 |                        7 | Imported          |
+| json-lms                     |        20 |        195 |                        7 | Imported          |
+| http-lms                     |       415 |      3,519 |                        9 | Imported          |
+| api-lms                      |       195 |      1,084 |                        9 | Imported          |
+| content-design-lms           |        26 |        139 |                        4 | Imported          |
+| learning-design-lms          |         0 |          0 |                        0 | Empty source      |
+| interaction-design-lms       |         0 |          0 |                        0 | Empty source      |
+| information-architecture-lms |        59 |        429 |                       11 | Imported          |
+| atomic-design-lms            |        36 |        110 |                        1 | Imported          |
+| clean-code-lms               |       330 |      1,038 |                       16 | Imported          |
+| **Total**                    | **1,697** | **11,237** |                  **127** | **647 questions** |
 
 Course JSON is byte-for-byte identical to the pinned source, with Next.js's original gzip decoded. Node IDs, hierarchy, ordering, source links, optional flags, settings, slides, examples, questions, answers and explanations remain intact. The studio uses a shared visual theme while respecting assessment thresholds, retake settings and unlock settings. Course data is fetched only when its collection is selected.
 
@@ -58,6 +124,8 @@ All **747 original tracked files** are also retained in `source-snapshots/<repos
 ## Verify or rerun migrations
 
 ```sh
+npm run lint
+npm run format:check
 npm run verify:migrations
 npm test
 npm run build
@@ -74,6 +142,8 @@ python3 scripts/migrate.py --source-root /path/to/source-checkouts
 # Verify exact reproducibility without writing files.
 python3 scripts/migrate.py --check --source-root /path/to/source-checkouts
 ```
+
+`npm run lint` and `npm run format:check` use the JavaScript ESLint and Prettier base from [llm-instruction-toolkit](https://github.com/Pythonidaer/llm-instruction-toolkit/tree/4b204b81ca6140da1db90e4de8b9ad9767bbbd06/code-style-guide/eslint) commit `4b204b81ca6140da1db90e4de8b9ad9767bbbd06`. Those commands check browser scripts, CommonJS tests, configuration, HTML, CSS, and Markdown. They do not check Python. `scripts/migrate.py` and `scripts/verify.py` keep the repository's existing Python style.
 
 Rerunning a migration intentionally replaces its imported course with the pinned original. Save later curriculum edits in Git before rerunning. `verify.py` compares against the migration baseline, so deliberate course edits require updating the baseline or treating a mismatch as expected. Empty-source definitions stay empty until a real source commit and course path are supplied; no curriculum is invented.
 

@@ -2,3 +2,10 @@ node_modules/
 dist/
 __pycache__/
 *.pyc
+
+# Local learner database. Do not commit personal notes or progress.
+data/*.sqlite
+data/*.sqlite-journal
+data/*.sqlite-wal
+data/*.sqlite-shm
+data/backups/

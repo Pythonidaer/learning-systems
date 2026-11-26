@@ -1,1 +1,39 @@
-{"name":"learning-systems","version":"1.0.0","private":true,"description":"Consolidated learning content and Swiss-style learning studio","scripts":{"dev":"python3 -m http.server 4173 --directory dist --bind 0.0.0.0","build":"python3 scripts/build.py","migrate":"python3 scripts/migrate.py","verify:migrations":"python3 scripts/verify.py","test":"node --test tests/*.test.cjs"},"devDependencies":{"jsdom":"26.1.0"},"engines":{"node":">=22"}}
+{
+  "name": "learning-systems",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Consolidated learning content and Swiss-style learning studio",
+  "scripts": {
+    "dev": "python3 -m http.server 4173 --directory dist --bind 0.0.0.0",
+    "build": "python3 scripts/build.py",
+    "db:setup": "python3 -m server setup",
+    "db:init": "python3 -m server init",
+    "db:import": "python3 -m server import-content",
+    "db:verify": "python3 -m server verify",
+    "start:local": "python3 -m server serve",
+    "db:backup": "python3 -m server backup-export",
+    "db:import-backup": "python3 -m server backup-import",
+    "migrate": "python3 scripts/migrate.py",
+    "verify:migrations": "python3 scripts/verify.py",
+    "test": "node --test tests/*.test.cjs && python3 -m unittest discover -s tests -p 'test_*.py'",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@eslint/compat": "^2.1.1",
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "eslint-config-airbnb-extended": "^3.3.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.7",
+    "espree": "^10.4.0",
+    "globals": "^17.14.0",
+    "jsdom": "26.1.0",
+    "prettier": "^3.10.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

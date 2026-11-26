@@ -1,1 +1,140 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Learning Systems — Device review</title><style>*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#e5e5df;color:#191919}header{padding:18px 24px;background:#f5f4f0;border-bottom:1px solid #191919;display:flex;align-items:center;gap:20px;flex-wrap:wrap}h1{font-size:20px;letter-spacing:-.6px;margin:0 auto 0 0}a{color:inherit;font-size:14px;text-underline-offset:3px}nav{display:flex;gap:6px;flex-wrap:wrap}button{font:inherit;font-size:14px;border:1px solid #aaa;background:transparent;min-height:44px;padding:8px 12px;cursor:pointer;color:inherit}button[aria-pressed=true]{background:#191919;color:white;border-color:#191919}button:focus-visible,a:focus-visible{outline:3px solid #d83120;outline-offset:3px}.meta{padding:14px 24px;font-size:13px;color:#555;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.area{padding:0 18px 24px;overflow:auto;min-height:calc(100dvh - 150px)}.frame-wrap{position:relative;margin:0 auto;background:#f5f4f0;box-shadow:0 0 0 1px #aaa}iframe{display:block;border:0;transform-origin:top left;background:#f5f4f0}#size{font-weight:bold}@media(max-width:600px){header{padding:16px;gap:14px}nav button{font-size:12px;padding:8px}.meta{padding:12px 16px}.area{padding:0 10px 20px}}</style></head><body><header><h1>Learning Systems / Device review</h1><nav aria-label="Preview size"><button data-width="1440" data-height="960" aria-pressed="true">Desktop</button><button data-width="834" data-height="1112" aria-pressed="false">Tablet</button><button data-width="390" data-height="844" aria-pressed="false">Phone</button><button data-width="320" data-height="720" aria-pressed="false">Small phone</button></nav><a href="index.html">Open full site</a></header><div class="meta"><span id="size">1440 × 960</span><span>Live interface · shared progress · layouts at actual CSS widths</span></div><div class="area"><div class="frame-wrap"><iframe title="Responsive learning studio preview" src="index.html#course=clean-code&lesson=ch02-overview&slide=1"></iframe></div></div><script>const area=document.querySelector('.area'),wrap=document.querySelector('.frame-wrap'),frame=document.querySelector('iframe');let width=1440,height=960;function fit(){const scale=Math.min(1,(area.clientWidth-40)/width);frame.style.width=width+'px';frame.style.height=height+'px';frame.style.transform='scale('+scale+')';wrap.style.width=width*scale+'px';wrap.style.height=height*scale+'px';document.getElementById('size').textContent=width+' × '+height+(scale<1?' · scaled to fit':'');}document.querySelectorAll('button[data-width]').forEach(b=>b.onclick=()=>{width=Number(b.dataset.width);height=Number(b.dataset.height);document.querySelectorAll('button[data-width]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));fit();});new ResizeObserver(fit).observe(area);fit();</script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Learning Systems — Device review</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #e5e5df;
+        color: #191919;
+      }
+      header {
+        padding: 18px 24px;
+        background: #f5f4f0;
+        border-bottom: 1px solid #191919;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+      h1 {
+        font-size: 20px;
+        letter-spacing: -0.6px;
+        margin: 0 auto 0 0;
+      }
+      a {
+        color: inherit;
+        font-size: 14px;
+        text-underline-offset: 3px;
+      }
+      nav {
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+      button {
+        font: inherit;
+        font-size: 14px;
+        border: 1px solid #aaa;
+        background: transparent;
+        min-height: 44px;
+        padding: 8px 12px;
+        cursor: pointer;
+        color: inherit;
+      }
+      button[aria-pressed="true"] {
+        background: #191919;
+        color: white;
+        border-color: #191919;
+      }
+      button:focus-visible,
+      a:focus-visible {
+        outline: 3px solid #d83120;
+        outline-offset: 3px;
+      }
+      .meta {
+        padding: 14px 24px;
+        font-size: 13px;
+        color: #555;
+        display: flex;
+        justify-content: space-between;
+        gap: 15px;
+        flex-wrap: wrap;
+      }
+      .area {
+        padding: 0 18px 24px;
+        overflow: auto;
+        min-height: calc(100dvh - 150px);
+      }
+      .frame-wrap {
+        position: relative;
+        margin: 0 auto;
+        background: #f5f4f0;
+        box-shadow: 0 0 0 1px #aaa;
+      }
+      iframe {
+        display: block;
+        border: 0;
+        transform-origin: top left;
+        background: #f5f4f0;
+      }
+      #size {
+        font-weight: bold;
+      }
+      @media (max-width: 600px) {
+        header {
+          padding: 16px;
+          gap: 14px;
+        }
+        nav button {
+          font-size: 12px;
+          padding: 8px;
+        }
+        .meta {
+          padding: 12px 16px;
+        }
+        .area {
+          padding: 0 10px 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Learning Systems / Device review</h1>
+      <nav aria-label="Preview size">
+        <button data-width="1440" data-height="960" aria-pressed="true">
+          Desktop</button
+        ><button data-width="834" data-height="1112" aria-pressed="false">
+          Tablet</button
+        ><button data-width="390" data-height="844" aria-pressed="false">
+          Phone</button
+        ><button data-width="320" data-height="720" aria-pressed="false">
+          Small phone
+        </button>
+      </nav>
+      <a href="index.html">Open full site</a>
+    </header>
+    <div class="meta">
+      <span id="size">1440 × 960</span
+      ><span
+        >Live interface · shared progress · layouts at actual CSS widths</span
+      >
+    </div>
+    <div class="area">
+      <div class="frame-wrap">
+        <iframe
+          title="Responsive learning studio preview"
+          src="index.html#course=clean-code&lesson=ch02-overview&slide=1"
+        ></iframe>
+      </div>
+    </div>
+    <script src="responsive.js"></script>
+  </body>
+</html>
