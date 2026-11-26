@@ -159,7 +159,7 @@
     byId("menu").setAttribute("aria-expanded", "true");
     byId("nav-overlay").hidden = false;
     byId("main").inert = true;
-    byId("course").focus();
+    byId("menu").focus({ preventScroll: true });
   }
 
   function updateProgress() {
