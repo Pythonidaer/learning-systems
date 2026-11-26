@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 1,
+  "collections": [
+    {
+      "migration": 1,
+      "repository": "Pythonidaer/lms-demo",
+      "slug": "typescript",
+      "title": "TypeScript",
+      "category": "Development",
+      "commit": "c4a36402e78c51bc6e6a76d80c306ba5e09bad8a",
+      "status": "ready",
+      "coursePath": "course.json",
+      "schemaVersion": 1,
+      "courseId": "ts-skills-complete-v1",
+      "courseTitle": "TypeScript",
+      "description": "A skills-based path through TypeScript foundations, advanced types, runtime boundaries, tooling and library integration. MDN provides JavaScript foundations; the official TypeScript documentation supplies TypeScript-specific material. Original examples and self-assessed exercises accompany each lesson.",
+      "course": "content/courses/typescript.json",
+      "courseSha256": "f1a82118c423dd03120d22c1f09ea3ac8d416a471e4886cc9d943377e861a9f7",
+      "counts": {
+        "sections": 20,
+        "lessons": 40,
+        "slides": 200,
+        "quizzes": 21,
+        "questions": 80
+      },
+      "snapshot": "source-snapshots/lms-demo.tar.gz",
+      "snapshotSha256": "ea67ccba834e5597dfdc36270dd548b5769c53239bca9fe51f468719d5cf5499",
+      "assetPaths": [
+        "motion.mp4",
+        "motion.vtt"
+      ],
+      "notices": []
+    },
+    {
+      "migration": 2,
+      "repository": "Pythonidaer/react-lms",
+      "slug": "react",
+      "title": "React",
+      "category": "Development",
+      "commit": "f3802002e6caaecb62dccdef60c1d6ccf83b5e50",
+      "status": "ready",
+      "coursePath": "course.json",
+      "schemaVersion": 1,
+      "courseId": "react-skills-complete-v1",
+      "courseTitle": "React skills",
+      "description": "An independent skills path based on the official react.dev snapshot: components, state, escape hatches, modern APIs, server integration, compiler, testing and a capstone. JavaScript and HTML/CSS familiarity are prerequisites. Specialist and historical material is indexed separately.",
+      "course": "content/courses/react.json",
+      "courseSha256": "8904ff9e6d39c265e3763eb37acd71d23a19b90d1e92befbeae659d44ff43099",
+      "counts": {
+        "sections": 35,
+        "lessons": 35,
+        "slides": 175,
+        "quizzes": 36,
+        "questions": 140
+      },
+      "snapshot": "source-snapshots/react-lms.tar.gz",
+      "snapshotSha256": "a66b3e4bf33c2ba97f942098950a362e3e2549f82c7a408b5b06fbb6a2d354d7",
+      "assetPaths": [
+        "motion.mp4"
+      ],
+      "notices": []
+    },
+    {
+      "migration": 3,
+      "repository": "Pythonidaer/nextjs-lms",
+      "slug": "nextjs",
+      "title": "Next.js",
+      "category": "Development",
+      "commit": "73c737e94072ffd649a11cc674119fab4c084049",
+      "status": "ready",
+      "coursePath": "course.json.gz",
+      "schemaVersion": 1,
+      "courseId": "nextjs-16-3-8-documentation-course-v1",
+      "courseTitle": "Next.js App Router: From routing to production",
+      "description": "Official Next.js 16.3.8 App Router documentation, shared guides and relevant troubleshooting, with practice, quizzes and a capstone.",
+      "course": "content/courses/nextjs.json",
+      "courseSha256": "e7b7b00430f96062db31456d927c2be666463edf95691b58cd7f74285c24431a",
+      "counts": {
+        "sections": 24,
+        "lessons": 503,
+        "slides": 3906,
+        "quizzes": 6,
+        "questions": 46
+      },
+      "snapshot": "source-snapshots/nextjs-lms.tar.gz",
+      "snapshotSha256": "9c4da3279d46023291e5b01dbd207986fecdde4fb495ef53fce302083d55b416",
+      "assetPaths": [
+        "motion.mp4"
+      ],
+      "notices": [
+        "content/notices/nextjs-lms/THIRD_PARTY_NOTICES.md"
+      ]
+    },
+    {
+      "migration": 4,
+      "repository": "Pythonidaer/graphql-lms",
+      "slug": "graphql",
+      "title": "GraphQL",
+      "category": "Development",
+      "commit": "f78f87ddf7a1e8f14b2a6d2b3c025047e5190a50",
+      "status": "ready",
+      "coursePath": "course.json",
+      "schemaVersion": 1,
+      "courseId": "graphql-documentation-course-v1",
+      "courseTitle": "GraphQL",
+      "description": "Learn the GraphQL language, API design, operations and schema governance. Includes the complete official Learn and FAQ documentation snapshot, guided practice, skill checks and a capstone.",
+      "course": "content/courses/graphql.json",
+      "courseSha256": "86548af13f3945df6791f55495da813bc03126ae4eb305e9c1de8d4df55e1e0a",
+      "counts": {
+        "sections": 9,
+        "lessons": 38,
+        "slides": 442,
+        "quizzes": 7,
+        "questions": 62
+      },
+      "snapshot": "source-snapshots/graphql-lms.tar.gz",
+      "snapshotSha256": "c3645123495e3002f84d598b2645ef38a0e25503c86a94988d971c21a6c48694",
+      "assetPaths": [
+        "motion.mp4"
+      ],
+      "notices": [
+        "content/notices/graphql-lms/THIRD_PARTY_NOTICES.md"
+      ]
+    },
+    {
+      "migration": 5,
+      "repository": "Pythonidaer/json-lms",
+      "slug": "json",
+      "title": "JSON",
+      "category": "Development",
+      "commit": "aec788157f35358a1ae20e01bf82ec600219e0de",
+      "status": "ready",
+      "coursePath": "course.json",
+      "schemaVersion": 1,
+      "courseId": "json-documentation-course-v1",
+      "courseTitle": "JSON",
+      "description": "Understand JSON syntax, nested data, parsing, serialization, precision and real application boundaries. Based on JSON.org and the MDN JSON documentation, with guided practice, module checks and a capstone.",
+      "course": "content/courses/json.json",
+      "courseSha256": "c84b5d12b53fd8120c2876706f1ff79a68b1bc626942dfe57e37355beec78517",
+      "counts": {
+        "sections": 8,
+        "lessons": 20,
+        "slides": 195,
+        "quizzes": 7,
+        "questions": 44
+      },
+      "snapshot": "source-snapshots/json-lms.tar.gz",
+      "snapshotSha256": "dba73cfa2d745c268c339fa2ac4b56c04bb0bbb165a4e8e069012064b10d5a2b",
+      "assetPaths": [
+        "motion.mp4"
+      ],
+      "notices": [
+        "content/notices/json-lms/THIRD_PARTY_NOTICES.md",
+        "content/notices/json-lms/docs/mdn/LICENSE.md"
+      ]
+    },
+    {
+      "migration": 6,
+      "repository": "Pythonidaer/http-lms",
+      "slug": "http",
+      "title": "HTTP",
+      "category": "Development",
+      "commit": "cf4a8411d6b1a0cc7a50fdaf06d0b594aa68db60",
+      "status": "ready",
+      "coursePath": "course.json",
+      "schemaVersion": 1,
+      "courseId": "http-documentation-course-v1",
+      "courseTitle": "HTTP",
+      "description": "A focused HTTP learning path with original practice, assessments and the complete pinned MDN HTTP text reference collection. Covers the freeCodeCamp handbook topics while keeping full API and JSON courses separate.",
+      "course": "content/courses/http.json",
+      "courseSha256": "5881bf4ab6f46a75e006222421fa9624b5fbed57276ce3fb422eaec5144b97f4",
+      "counts": {
+        "sections": 19,
+        "lessons": 415,
+        "slides": 3519,
+        "quizzes": 9,
+        "questions": 43
+      },
+      "snapshot": "source-snapshots/http-lms.tar.gz",
+      "snapshotSha256": "46c74429259d8ed3814f6ea313fcab3815b7c7e02ee7b1fc89d3426841fa20ca",
+      "assetPaths": [
+        "motion.mp4"
+      ],
+      "notices": [
+        "content/notices/http-lms/docs/mdn/LICENSE.md"
+      ]
+    },
+    {
+      "migration": 7,
+      "repository": "Pythonidaer/api-lms",
+      "slug": "api",
+      "title": "API",
+      "category": "Development",
+      "commit": "6bef70488acde4645db86fd236bb61ca86238116",
+      "status": "ready",
+      "coursePath": "course.json",
+      "schemaVersion": 1,
+      "courseId": "api-documentation-course-v1",
+      "courseTitle": "API",
+      "description": "Learn API consumption, design, contracts, security, testing and reliable integrations, with a concise core path and an optional curated source collection.",
+      "course": "content/courses/api.json",
+      "courseSha256": "f6ef7083961a431d43eccea513b4b23778c25f8b14b5afc95b0844597abf359b",
+      "counts": {
+        "sections": 15,
+        "lessons": 195,
+        "slides": 1084,
+        "quizzes": 9,
+        "questions": 52
+      },
+      "snapshot": "source-snapshots/api-lms.tar.gz",
+      "snapshotSha256": "59f75bc7eaa45a7fda0580d3b2ca833a55dc4d7ca8953c78c6e98ab8a6273d22",
+      "assetPaths": [
+        "motion.mp4"
+      ],
+      "notices": [
+        "content/notices/api-lms/LICENSE",
+        "content/notices/api-lms/docs/sources/mdn/LICENSE.md",
+        "content/notices/api-lms/docs/sources/oai/LICENSE",
+        "content/notices/api-lms/docs/sources/owasp/LICENSE"
+      ]
+    },
+    {
+      "migration": 8,
+      "repository": "Pythonidaer/content-design-lms",
+      "slug": "content-design",
+      "title": "Content design",
+      "category": "Design",
+      "commit": "3c697fc613370c58a03facd7b590eb181497e434",
+      "status": "ready",
+      "coursePath": "course.json",
+      "schemaVersion": 1,
+      "courseId": "content-design-course-v1",
+      "courseTitle": "Content design",
+      "description": "Learn user-centred content design through GOV.UK guidance, original practice, and context-sensitive voice and tone.",
+      "course": "content/courses/content-design.json",
+      "courseSha256": "153b5acdc7b64e246046b4be44fee90fff9169a5a36f4cbd001c69bc945c986d",
+      "counts": {
+        "sections": 4,
+        "lessons": 26,
+        "slides": 139,
+        "quizzes": 4,
+        "questions": 24
+      },
+      "snapshot": "source-snapshots/content-design-lms.tar.gz",
+      "snapshotSha256": "f85aef933fcadc887cd6897dc52dafc2fd26b02e28fb5c1556360169d066e588",
+      "assetPaths": [],
+      "notices": [
+        "content/notices/content-design-lms/THIRD_PARTY_NOTICES.md"
+      ]
+    },
+    {
+      "migration": 9,
+      "repository": "Pythonidaer/learning-design-lms",
+      "slug": "learning-design",
+      "title": "Learning design",
+      "category": "Design",
+      "commit": null,
+      "status": "empty",
+      "coursePath": null,
+      "schemaVersion": 1,
+      "counts": {
+        "sections": 0,
+        "lessons": 0,
+        "slides": 0,
+        "quizzes": 0,
+        "questions": 0
+      }
+    },
+    {
+      "migration": 10,
+      "repository": "Pythonidaer/interaction-design-lms",
+      "slug": "interaction-design",
+      "title": "Interaction design",
+      "category": "Design",
+      "commit": null,
+      "status": "empty",
+      "coursePath": null,
+      "schemaVersion": 1,
+      "counts": {
+        "sections": 0,
+        "lessons": 0,
+        "slides": 0,
+        "quizzes": 0,
+        "questions": 0
+      }
+    },
+    {
+      "migration": 11,
+      "repository": "Pythonidaer/information-architecture-lms",
+      "slug": "information-architecture",
+      "title": "Information architecture",
+      "category": "Design",
+      "commit": "fced7cc3f180cb0a5a0b98209244fb2513e7bce4",
+      "status": "ready",
+      "coursePath": "course.json",
+      "schemaVersion": 1,
+      "courseId": "information-architecture-course-v1",
+      "courseTitle": "Information architecture",
+      "description": "Organise information, write useful labels, research structures and design navigation. Follow NN/g’s IA reading path with original practice and an applied project.",
+      "course": "content/courses/information-architecture.json",
+      "courseSha256": "28f320c331f80a24780c070256fdec92e75f0df1650a6d863e254051fa9bcea4",
+      "counts": {
+        "sections": 11,
+        "lessons": 59,
+        "slides": 429,
+        "quizzes": 11,
+        "questions": 51
+      },
+      "snapshot": "source-snapshots/information-architecture-lms.tar.gz",
+      "snapshotSha256": "b3b7f512dc84d8a672f42490c1c22c173af4f1a045de12a7ab76c094c4694298",
+      "assetPaths": [],
+      "notices": [
+        "content/notices/information-architecture-lms/THIRD_PARTY_NOTICES.md"
+      ]
+    },
+    {
+      "migration": 12,
+      "repository": "Pythonidaer/atomic-design-lms",
+      "slug": "atomic-design",
+      "title": "Atomic Design",
+      "category": "Design",
+      "commit": "001fae3c891847660eca1ab6a73104aa221d08e4",
+      "status": "ready",
+      "coursePath": "course.json",
+      "schemaVersion": 1,
+      "courseId": "atomic-design-chapter-1-v1",
+      "courseTitle": "Atomic Design",
+      "description": "Learn interface design systems through explanations, original worked examples, and guided practice. Covers the subjects of Atomic Design Chapter 1.",
+      "course": "content/courses/atomic-design.json",
+      "courseSha256": "9f81d299f92a81cfe357413cf43c9c7f04a743573346c8b4491530ebb1a2495f",
+      "counts": {
+        "sections": 11,
+        "lessons": 36,
+        "slides": 110,
+        "quizzes": 1,
+        "questions": 10
+      },
+      "snapshot": "source-snapshots/atomic-design-lms.tar.gz",
+      "snapshotSha256": "a7028a7f11bb383211482ff94e8bb84d05f439b9561c63db6f3ec9b124762819",
+      "assetPaths": [],
+      "notices": [
+        "content/notices/atomic-design-lms/THIRD_PARTY_NOTICES.md"
+      ]
+    },
+    {
+      "migration": 13,
+      "repository": "Pythonidaer/clean-code-lms",
+      "slug": "clean-code",
+      "title": "Clean Code",
+      "category": "Development",
+      "commit": "e7e0647f130a3b82249e798e9e91b3716e673de2",
+      "status": "ready",
+      "coursePath": "course.json",
+      "schemaVersion": 1,
+      "courseId": "clean-code-core-chapters-v2",
+      "courseTitle": "Clean Code",
+      "description": "Learn code-quality decisions through the book’s chapters and subsections. Core: Chapters 1–12, 14 and 17. Advanced optional: Chapter 13. Practice and assessments focus on programming concepts.",
+      "course": "content/courses/clean-code.json",
+      "courseSha256": "8e6c529a90993be00716a7e753e01d8115f570dd57c52edd3a36759d2ef725f8",
+      "counts": {
+        "sections": 54,
+        "lessons": 330,
+        "slides": 1038,
+        "quizzes": 16,
+        "questions": 95
+      },
+      "snapshot": "source-snapshots/clean-code-lms.tar.gz",
+      "snapshotSha256": "4c8bd87edfe0866acc709052eb232378c82f64e0bb749ec0b30813d3087dfa24",
+      "assetPaths": [
+        "assets/figures/pdf-035-1.png",
+        "assets/figures/pdf-108-1.png",
+        "assets/figures/pdf-116-1.png",
+        "assets/figures/pdf-150-1.png",
+        "assets/figures/pdf-187-1.png",
+        "assets/figures/pdf-187-2.png",
+        "assets/figures/pdf-195-1.png",
+        "motion.mp4"
+      ],
+      "notices": [
+        "content/notices/clean-code-lms/THIRD_PARTY_NOTICES.md"
+      ]
+    }
+  ]
+}

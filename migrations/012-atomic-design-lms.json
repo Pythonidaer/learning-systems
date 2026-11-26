@@ -1,0 +1,10 @@
+{
+  "migration": 12,
+  "repository": "Pythonidaer/atomic-design-lms",
+  "slug": "atomic-design",
+  "title": "Atomic Design",
+  "category": "Design",
+  "commit": "001fae3c891847660eca1ab6a73104aa221d08e4",
+  "status": "ready",
+  "coursePath": "course.json"
+}

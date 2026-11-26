@@ -1,0 +1,10 @@
+{
+  "migration": 13,
+  "repository": "Pythonidaer/clean-code-lms",
+  "slug": "clean-code",
+  "title": "Clean Code",
+  "category": "Development",
+  "commit": "e7e0647f130a3b82249e798e9e91b3716e673de2",
+  "status": "ready",
+  "coursePath": "course.json"
+}

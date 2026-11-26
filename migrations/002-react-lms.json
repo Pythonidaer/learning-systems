@@ -1,0 +1,10 @@
+{
+  "migration": 2,
+  "repository": "Pythonidaer/react-lms",
+  "slug": "react",
+  "title": "React",
+  "category": "Development",
+  "commit": "f3802002e6caaecb62dccdef60c1d6ccf83b5e50",
+  "status": "ready",
+  "coursePath": "course.json"
+}

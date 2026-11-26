@@ -1,0 +1,10 @@
+{
+  "migration": 1,
+  "repository": "Pythonidaer/lms-demo",
+  "slug": "typescript",
+  "title": "TypeScript",
+  "category": "Development",
+  "commit": "c4a36402e78c51bc6e6a76d80c306ba5e09bad8a",
+  "status": "ready",
+  "coursePath": "course.json"
+}

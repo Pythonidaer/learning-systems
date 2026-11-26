@@ -1,0 +1,10 @@
+{
+  "migration": 6,
+  "repository": "Pythonidaer/http-lms",
+  "slug": "http",
+  "title": "HTTP",
+  "category": "Development",
+  "commit": "cf4a8411d6b1a0cc7a50fdaf06d0b594aa68db60",
+  "status": "ready",
+  "coursePath": "course.json"
+}

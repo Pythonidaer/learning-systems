@@ -1,0 +1,116 @@
+{
+  "repository": "Pythonidaer/lms-demo",
+  "commit": "c4a36402e78c51bc6e6a76d80c306ba5e09bad8a",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 42,
+      "sha256": "04d01ffa5522a6c7101333bf3931524be30b3e96b0463a18cc26517ead498951"
+    },
+    {
+      "path": "CURSOR_HANDOFF.md",
+      "bytes": 2706,
+      "sha256": "215b8d80274fba2262c316afbb2641400924957ad64044d7a7b6f3781bd040cf"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5315,
+      "sha256": "3d9921919012fb8ac983d6df890566bf12e1e5a20c385b6d479a8beba9d6f677"
+    },
+    {
+      "path": "course.json",
+      "bytes": 226527,
+      "sha256": "f1a82118c423dd03120d22c1f09ea3ac8d416a471e4886cc9d943377e861a9f7"
+    },
+    {
+      "path": "docs/ATTRIBUTION.md",
+      "bytes": 1716,
+      "sha256": "63c18c59f44f6da51bcac151eb0436e583b922ab40938be93161fd62bf211158"
+    },
+    {
+      "path": "docs/SOURCES.md",
+      "bytes": 4132,
+      "sha256": "bb327b3c3c321d7adb60454025ac101171e12a35522bd7892b623119ab42a7d5"
+    },
+    {
+      "path": "docs/source-inventory.json",
+      "bytes": 819447,
+      "sha256": "b3749255016ed4ec761343bc0124ca3a4b4295f77edfb1477caca364932458b2"
+    },
+    {
+      "path": "examples/README.md",
+      "bytes": 977,
+      "sha256": "94cb58379e577d8e3d12e42cdc6a84242b8331e0fb3a96647071f857f11f07f7"
+    },
+    {
+      "path": "examples/catalog.ts",
+      "bytes": 2212,
+      "sha256": "6cccb4ffa4ea0f2720ac89bc6bb1ea520ee787848b6ed5de4b62bd90f7b0aced"
+    },
+    {
+      "path": "index.html",
+      "bytes": 172779,
+      "sha256": "ebbc4b984ef453d246e8f340d6c4179f42c41e476752efe856660375fdb2a862"
+    },
+    {
+      "path": "lms-runtime.js",
+      "bytes": 36232,
+      "sha256": "7461a9f268763c79ab3dfc174b5264596958e9417aa06ab273836c9cfa7beb8b"
+    },
+    {
+      "path": "lms.css",
+      "bytes": 17598,
+      "sha256": "783c6ac99c5d5608ada71f3bb0a65d5534b96e3ba7644506bc4e4bdc627eff71"
+    },
+    {
+      "path": "motion.mp4",
+      "bytes": 147880,
+      "sha256": "d0cc8188575fa6a4918ba59c6526f0dd1e62322b362d12ab86d9dba50be05a80"
+    },
+    {
+      "path": "motion.vtt",
+      "bytes": 255,
+      "sha256": "dcef128d14fa3ce10c6329f4a715d85b79558effc788b95713b9cb66de1c1671"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 725,
+      "sha256": "98b12774e8ca2f8eb7435cf43f2b1549e9d85dc33da2c3cb6325b853abd34779"
+    },
+    {
+      "path": "package.json",
+      "bytes": 407,
+      "sha256": "fd7e3421ec75fac3bf23f6296d86193e6b4239fc10e68441adf6ec8bd4fd06c3"
+    },
+    {
+      "path": "scripts/build-course.py",
+      "bytes": 83360,
+      "sha256": "59817829a891a1d6977d3c721cbf814f96a9ecd8b397dd6383d84f494ad2a544"
+    },
+    {
+      "path": "scripts/inventory-sources.py",
+      "bytes": 5359,
+      "sha256": "5f144a29235a4c46395b3cdd3a9b192e7eee809b252630de203c9f3dbca51cbc"
+    },
+    {
+      "path": "tests/browser.cjs",
+      "bytes": 11273,
+      "sha256": "b3def5afdaf76b87b60cc1a5773e510bbc562d115484bfeaf37039cc9e5b5d8f"
+    },
+    {
+      "path": "tests/catalog-types.ts",
+      "bytes": 463,
+      "sha256": "4a7249a1e2e8a25339e599ac00c5e6b7856ddf0ca63d0ee96a5805356f0cbb78"
+    },
+    {
+      "path": "tests/catalog.test.cjs",
+      "bytes": 2314,
+      "sha256": "59fbde873f8ffbdeccbc2ff741bda73ad0a3942537a345b3bb997886efc82226"
+    },
+    {
+      "path": "tests/course.test.cjs",
+      "bytes": 3746,
+      "sha256": "03abc9c11308fcea0442a5a0e9068b00e1db880992d7b606e9be815f5698d1fc"
+    }
+  ]
+}

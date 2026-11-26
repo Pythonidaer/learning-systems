@@ -1,0 +1,10 @@
+{
+  "migration": 8,
+  "repository": "Pythonidaer/content-design-lms",
+  "slug": "content-design",
+  "title": "Content design",
+  "category": "Design",
+  "commit": "3c697fc613370c58a03facd7b590eb181497e434",
+  "status": "ready",
+  "coursePath": "course.json"
+}

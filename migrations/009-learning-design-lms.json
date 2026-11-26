@@ -1,0 +1,10 @@
+{
+  "migration": 9,
+  "repository": "Pythonidaer/learning-design-lms",
+  "slug": "learning-design",
+  "title": "Learning design",
+  "category": "Design",
+  "commit": null,
+  "status": "empty",
+  "coursePath": null
+}

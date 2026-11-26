@@ -1,0 +1,2036 @@
+{
+  "repository": "Pythonidaer/http-lms",
+  "commit": "cf4a8411d6b1a0cc7a50fdaf06d0b594aa68db60",
+  "files": [
+    {
+      "path": ".github/workflows/validate.yml",
+      "bytes": 348,
+      "sha256": "83b1cdd725726c041722bbb2f81af41fce96ab3009713894fc944d776141a38f"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 51,
+      "sha256": "3ff06524635fff7a8023957ab3ce1ed92f345585cccb057477710bb1506c8c76"
+    },
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "CURSOR_HANDOFF.md",
+      "bytes": 1190,
+      "sha256": "1fd744acf06f173c344ef61bbdb5e1f0b2459a42986d2bf0141501914a0162ee"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4640,
+      "sha256": "1db83d42d4d83c6eec8704f77418c15f48f50ff54abbc05c2268b95e5248e482"
+    },
+    {
+      "path": "course-stats.json",
+      "bytes": 166,
+      "sha256": "339a02a003ff34d9bb8ca9d61a3fb14c9240bb587159d5ba3140a506438f058b"
+    },
+    {
+      "path": "course.json",
+      "bytes": 2996219,
+      "sha256": "5881bf4ab6f46a75e006222421fa9624b5fbed57276ce3fb422eaec5144b97f4"
+    },
+    {
+      "path": "docs/mdn/LICENSE.md",
+      "bytes": 23775,
+      "sha256": "97a45d9a5c27c90ad7f058b20a870f11a24717f0eb4585f141948d25b74c4d89"
+    },
+    {
+      "path": "docs/mdn/glossary/dns/index.md",
+      "bytes": 944,
+      "sha256": "827d2c89bf49b3f0ffd98e7c79e54edab44144c3af6b1dba4f640311784d6461"
+    },
+    {
+      "path": "docs/mdn/web/api/fetch_api/using_fetch/index.md",
+      "bytes": 25699,
+      "sha256": "d55e01146faefe211a025192a5911eacd166db6bdd853f5084ea6a6150967ab3"
+    },
+    {
+      "path": "docs/mdn/web/api/url/index.md",
+      "bytes": 6317,
+      "sha256": "c77f67571e695035151b36e7e52770852e166388d49443b04d116e1d5a99c533"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/authentication/index.md",
+      "bytes": 9978,
+      "sha256": "907a874bb5f44b0ce3f9160400d5105f7554f95bd46908de32e016191c85519a"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/browser_detection_using_the_user_agent/index.md",
+      "bytes": 20873,
+      "sha256": "51dc12e1f29fe5d7e1c4a600a7da1f06abc0824c764e091a7abfc890aa961af6"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/caching/index.md",
+      "bytes": 36359,
+      "sha256": "95ca406025178d12948fddefb8257453ff962f37d24acb15716c8859b9a4efc5"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/client_hints/index.md",
+      "bytes": 12682,
+      "sha256": "030b829732723f8550cb7d63524ebf49adc23b68661dc8e8c41bb1523d89135b"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/compression/index.md",
+      "bytes": 11284,
+      "sha256": "8683b8c31cf4588178a3b10c0447ff95ee5c68c0338417101447c3438260f8b0"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/compression_dictionary_transport/index.md",
+      "bytes": 14510,
+      "sha256": "53541e2beb1c65a610bcbf595093d2dba4b5846d30c18ed90d44effa23466576"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/conditional_requests/index.md",
+      "bytes": 15592,
+      "sha256": "f1e304a1ae9a66a3f1f64f70b784dcd5bbcaff5c93eb4e3625c63f1d1aecebb7"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/connection_management_in_http_1.x/index.md",
+      "bytes": 10124,
+      "sha256": "dc7c75138984f8faefc4fea514b64dc769446da4e86a202a4b3276f864f66823"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/content_negotiation/index.md",
+      "bytes": 13516,
+      "sha256": "ee5fe66241683b2c833b425c6a2268d6dfbe8a4b05e532747a4981ff99106f4f"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/content_negotiation/list_of_default_accept_values/index.md",
+      "bytes": 8099,
+      "sha256": "857d2bdd062efe47f28b174e863b5d3290392e1f3258ceb84d12aad3de27b294"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cookies/index.md",
+      "bytes": 23229,
+      "sha256": "261c38888c427abda7c226b74f31199a17595de4e07cd049d58ac7d9f2918a0a"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cors/errors/corsalloworiginnotmatchingorigin/index.md",
+      "bytes": 1676,
+      "sha256": "5b3b5008034742387c1c645f92a3c58d70f112bb0be2b24239b6d303e2da0238"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cors/errors/corsdidnotsucceed/index.md",
+      "bytes": 2194,
+      "sha256": "64f850c1ffbe2d87dec538780dafea4ffe028da5745aecb949c9b6805fc3ab8f"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cors/errors/corsdisabled/index.md",
+      "bytes": 726,
+      "sha256": "7fe6637899c437ebf6f7e47b7f755ced635133643af2d2ee3f51a63e6cbea974"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cors/errors/corsexternalredirectnotallowed/index.md",
+      "bytes": 1018,
+      "sha256": "ab6f4fad22955ecb91905799850316c81586e26c4c681b8dae2618b7a4e9c7cb"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cors/errors/corsinvalidallowheader/index.md",
+      "bytes": 1448,
+      "sha256": "d0d9e3a3b076480cf122ee10d50c2ee4f6ecf5a2d1c3a743aacb18fb41bac6a8"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cors/errors/corsinvalidallowmethod/index.md",
+      "bytes": 1510,
+      "sha256": "9490562feaedcacb97ecec15ac66625728427047f83cf713b8e6524a2ea0e3da"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cors/errors/corsmethodnotfound/index.md",
+      "bytes": 1640,
+      "sha256": "a84da8393bb9d0f682145857dad9cb9d557ea0a45daa82bef2226ac9058f951e"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cors/errors/corsmissingallowcredentials/index.md",
+      "bytes": 1421,
+      "sha256": "6790f65749e33e13d805a6641569aadd1c1b82e8e8e25e146909016d50bb498a"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cors/errors/corsmissingallowheaderfrompreflight/index.md",
+      "bytes": 1446,
+      "sha256": "16cb8b016e54ff1027fe1728ec84276f90e02f63f2f5d634349d044570515c8b"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cors/errors/corsmissingalloworigin/index.md",
+      "bytes": 3653,
+      "sha256": "8c4b5ace7f2846469400681774d8f2fcc6f5ec8652230c367308f5d9870bf0d8"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cors/errors/corsmultiplealloworiginnotallowed/index.md",
+      "bytes": 933,
+      "sha256": "628d87dc82f7a7b7ea7d2d14ccf7fc669bb591ca7281ffb57c2dff9121421a6e"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cors/errors/corsnotsupportingcredentials/index.md",
+      "bytes": 1522,
+      "sha256": "d8145939ff3e864a0c5d71a7c335b9d32cc9edcb9c935d6a4615f5f8aea45b94"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cors/errors/corsoriginheadernotadded/index.md",
+      "bytes": 731,
+      "sha256": "1f11b5084629386c356aa258cb940f897ede7f55716796f68129d8978b8399a1"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cors/errors/corspreflightdidnotsucceed/index.md",
+      "bytes": 1026,
+      "sha256": "2c255d0724a5cb0e0a93ed3702f0d3ad9b4059b076a673a1fd8473eeb62b7c91"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cors/errors/corsrequestnothttp/index.md",
+      "bytes": 2220,
+      "sha256": "9f200dfd123f833ab59c6c80a399487470a5b6f79e2e3c0897ea4d0863b4253f"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cors/errors/index.md",
+      "bytes": 9437,
+      "sha256": "c6580759eddfc069f7a93b79b632962b14e7731dff8c09ef2983f99300e9e7d1"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cors/index.md",
+      "bytes": 31199,
+      "sha256": "18a3005726a1a20769ac7b60b6e61dc5b47b38a0af527130b058723ce9deaab0"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/cross-origin_resource_policy/index.md",
+      "bytes": 3866,
+      "sha256": "e41974a193237a00e3753d9aa59944f13f5e760561a46903e3f706d4d0f58dcc"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/csp/errors/cspviolation/index.md",
+      "bytes": 2076,
+      "sha256": "21e57d24ea4ebdfe04f7c34bd98b8c809e5904ee9da59264c2a552f2f42b48ef"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/csp/errors/index.md",
+      "bytes": 2933,
+      "sha256": "d080cd0b33b928962b72700170f9d8b2fcd21d5765f7796abf6de0cc932a0ff9"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/csp/index.md",
+      "bytes": 34522,
+      "sha256": "7634104d53e84ec0ab79791464f49b35dbc61def6b7df64228ab49047cbf964d"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/evolution_of_http/index.md",
+      "bytes": 16818,
+      "sha256": "0905868d9f31dafeb67d0431be6e9c2edd289d03cc0bcbec7e7bba4379c90e0a"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/fetch_metadata/index.md",
+      "bytes": 12074,
+      "sha256": "1770a2152623633c9a8e12becd1075987f21a47492e8f826c096ba087f2db521"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/iframe_credentialless/index.md",
+      "bytes": 6041,
+      "sha256": "53634addd29fd9f243a58a20300df5831edee42d9658fa210714905a7691b6e1"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/index.md",
+      "bytes": 267,
+      "sha256": "bddf81076bacfbc8b8df5acc28713bcd3d41ef8eff4125c954e49d0ecdaf7e43"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/messages/index.md",
+      "bytes": 19598,
+      "sha256": "be4da192d2c48fa11df7ea0eb4b495f617b3f01200a5c899d0ecd9a4c1a30de7"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/mime_types/common_types/index.md",
+      "bytes": 41610,
+      "sha256": "6823766a995aafd3bbcd70d1f02631de1d38c968e84c4456c74156d11cfe0ec7"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/mime_types/index.md",
+      "bytes": 21457,
+      "sha256": "0d8c0592481d4543eb0e8db2068ad7c7f139c42add99222d4b765c3f6359dd7c"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/network_error_logging/index.md",
+      "bytes": 5823,
+      "sha256": "9ba494f1665611cbd2b047cb45889674473520c2b0375a2e9a883f2f50f5c186"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/overview/index.md",
+      "bytes": 16289,
+      "sha256": "31db721ce6edf736b53d7120e92e5f38db8584daec7eb182c9256de85e343ad5"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/permissions_policy/index.md",
+      "bytes": 14148,
+      "sha256": "07c1ad3348aaa9429313f05cb4cd6c31702d3f666e27f2410db4093054f56cbe"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/protocol_upgrade_mechanism/index.md",
+      "bytes": 9334,
+      "sha256": "ddd256f299e16bd892982b4639187af126ebdbeafd4b4b67c72f0af5c188da28"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/proxy_servers_and_tunneling/index.md",
+      "bytes": 5249,
+      "sha256": "10018fc6a713f43398069420000532e300b8b6e648747452889b63c79f20392e"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/proxy_servers_and_tunneling/proxy_auto-configuration_pac_file/index.md",
+      "bytes": 24945,
+      "sha256": "1cef4f0b8532bc80d5d21ab86db18d1f83071afb4ffc948f9f10e2bd3edff357"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/range_requests/index.md",
+      "bytes": 6312,
+      "sha256": "ac89f930b3eaeff2ee0452fd22cd1effa0426977670d075bc551aa6158e24734"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/redirections/index.md",
+      "bytes": 15215,
+      "sha256": "f2f209efd7436ae414f89551132598189abfc8f0b1174734cbf44ac928190d6d"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/session/index.md",
+      "bytes": 7579,
+      "sha256": "b9afa3bfdf0fd5b0d1987b3e5f2734ee30793398270310562bbf7ef6da43a5d8"
+    },
+    {
+      "path": "docs/mdn/web/http/guides/user-agent_reduction/index.md",
+      "bytes": 6481,
+      "sha256": "763fb35d03d93e982cd7e9003ffe990a1e78e75eed66eec77dd1bc057de7374b"
+    },
+    {
+      "path": "docs/mdn/web/http/index.md",
+      "bytes": 13502,
+      "sha256": "1b368401d8c7c8223bd3c5668eee7f876bb796f5b28f321652873b164376122b"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/accept-ch/index.md",
+      "bytes": 1646,
+      "sha256": "6ae5150e2c77ca8d18bb10e069eb3be14e45950af04a1019f5739e3b8230813b"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/accept-encoding/index.md",
+      "bytes": 6032,
+      "sha256": "04c26b7e1f922e949390e0827b0e14494581ce44e4491497d5108d136c3ceedd"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/accept-language/index.md",
+      "bytes": 4433,
+      "sha256": "dcced61a2cef62a210fa9e8b7ba59497ca85ed23631a883e956ba0bf51c25b4a"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/accept-patch/index.md",
+      "bytes": 2327,
+      "sha256": "8925b902efb258f995001876c7b7938b36dba4679e0f35600bf440ffeecd536b"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/accept-post/index.md",
+      "bytes": 2512,
+      "sha256": "b65541c30262beab46fd0603e079ac3e1d49bc110acbadbd6eab729786d4e1cf"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/accept-query/index.md",
+      "bytes": 5001,
+      "sha256": "24d348bf0e3295eb0945ac30597b98fc8decf73940e2be166e064aa847710ae6"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/accept-ranges/index.md",
+      "bytes": 1951,
+      "sha256": "d3f0d1c057bb1e1b233d1bfbf81bc5d31c369288fa501378d3f5aec0c5b60665"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/accept/index.md",
+      "bytes": 4157,
+      "sha256": "c5bc655d320a5036c7d0b2482408f465aa36e250a7a21d4f10f710b5d476454f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/access-control-allow-credentials/index.md",
+      "bytes": 2919,
+      "sha256": "6c0a0e7f8768f46ca7840f9c8b6a6ac8451f782fbc24ab3c1ce8c6543ad7ec51"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/access-control-allow-headers/index.md",
+      "bytes": 4614,
+      "sha256": "051c6888435669992285af797a93faf31370e710b175f6f8e836c339badedf8e"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/access-control-allow-methods/index.md",
+      "bytes": 1838,
+      "sha256": "22d4641db44680c621c1087558008930ca0da5fd687bccf9d710a4da84547f2c"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/access-control-allow-origin/index.md",
+      "bytes": 3363,
+      "sha256": "a2223d5f03698218742d2320b39f14200fb76f5e3b13c6da54712f95fdccf220"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/access-control-expose-headers/index.md",
+      "bytes": 2831,
+      "sha256": "680e501451b6cd32c1a4b4e5e681b04599a5a5b9cde0df420ce05a9de2120b45"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/access-control-max-age/index.md",
+      "bytes": 1831,
+      "sha256": "c07307fa4f5046c0c43e26e164717d830e17e3e9505375b20d9037904da4f9af"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/access-control-request-headers/index.md",
+      "bytes": 1536,
+      "sha256": "4b09c76da4f6bb3fafa33b39f697ec587fb207c5149cc1ecfe18d2491e8802ba"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/access-control-request-method/index.md",
+      "bytes": 1404,
+      "sha256": "abb4f381ed37516ed76d86903ed46dffe07057657d31c1a34e9583d11499319b"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/activate-storage-access/index.md",
+      "bytes": 11406,
+      "sha256": "ced777cca94cf3ddb85d8ea54e8dbc7a039f87e4f1592ce3c0cdb6da66e52196"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/age/index.md",
+      "bytes": 1103,
+      "sha256": "4690e8064f6c29b0c0ad80150b74a47c9abdb22b6834095e3883e3ea77eb027f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/allow/index.md",
+      "bytes": 1182,
+      "sha256": "b7ef24a00292009f97c202c50659b0785d06fa017a9392e467f0dc2ab585d90c"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/alt-svc/index.md",
+      "bytes": 2573,
+      "sha256": "85bf19eeef77b70797035de796d9c87fe8adffaa74d30ca4d93164f335fdcb97"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/alt-used/index.md",
+      "bytes": 1458,
+      "sha256": "710817863f4a79a4a8fa274abe5cb7b6b36a1e71aaa3e3899cbafa398bb28305"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/attribution-reporting-eligible/index.md",
+      "bytes": 2563,
+      "sha256": "2dfa91b7bae063374ae2a66888f654d614f5f02fd0a181dd30b47f3834013b88"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/attribution-reporting-register-source/index.md",
+      "bytes": 11403,
+      "sha256": "24d3f9b44de9f2797095c9f0caf1a3ee2eb4ae3c7af48858179aa7af569c0f14"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/attribution-reporting-register-trigger/index.md",
+      "bytes": 6798,
+      "sha256": "03ad91fa96f7147bbc2276715665193f0af32cf3848150d412c2f8af2623e3e4"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/authorization/index.md",
+      "bytes": 6723,
+      "sha256": "4265dd3afec6a66b0c0b2f127be97d6e20d1caf7fd019f4616e14bab31e1ee1f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/available-dictionary/index.md",
+      "bytes": 1432,
+      "sha256": "86a0dbaabb2ddb41c40e21dcd05afa0f06e5b2e19173da824fa9e6169748d83f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/cache-control/index.md",
+      "bytes": 25571,
+      "sha256": "f896383cf09679fb21c68b920695e3f3c89b8aed66ddb0019b4defc06cdf7c70"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/clear-site-data/index.md",
+      "bytes": 6237,
+      "sha256": "72fc588c029357d9e15c8f4f0f320b0a0680ce5a9e1af8b07695ac488727d18d"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/connection/index.md",
+      "bytes": 2845,
+      "sha256": "e00f8812b4ab00de5af789a643f1dd503d3445ea7664f98f2db9c06508bb6059"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-digest/index.md",
+      "bytes": 8840,
+      "sha256": "9e31a6301b0d04c7c1073ce586b68c3aff9b0b0b75f6dc4dbd6e7625428f9161"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-disposition/index.md",
+      "bytes": 7145,
+      "sha256": "e0a6166a1969247fbac004df2412f4af2d4ee99fb9ccfb9a3c8b2e73b5026abb"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-dpr/index.md",
+      "bytes": 2725,
+      "sha256": "36cbe1360b397d32c045cc1f332b4076bd408635b4bc87694f0688e24374877c"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-encoding/index.md",
+      "bytes": 4773,
+      "sha256": "9cb2501aa73538466d9d31375d37e2ff240b224054e311b52bcfa8c1689c5c34"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-language/index.md",
+      "bytes": 3652,
+      "sha256": "3f6b0b94f9de4d217572d98cf2fcbb066f1e49309b30c161e14804f6793ba553"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-length/index.md",
+      "bytes": 1567,
+      "sha256": "38b66b832b732fb41c22a3f53034b649f4e4d92fe7702d8c84343259f8ea6888"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-location/index.md",
+      "bytes": 4012,
+      "sha256": "ebf01bfdeff0bbf82b1a1c044541d212ed8620426af95f71b025417071b4fbf5"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-range/index.md",
+      "bytes": 2716,
+      "sha256": "55fd01db0debc54c7a0c53428fd0853a775fc81f38eb370d15f77e80907363df"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy-report-only/index.md",
+      "bytes": 3581,
+      "sha256": "0eb533aea9223a82b11c13c345725ce0d402c420498dd3b4d379e954ed75f072"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/base-uri/index.md",
+      "bytes": 2804,
+      "sha256": "a0c3e47f252c5ef9af103865a4b740247faf08871bece076063b364231f3b5d6"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/block-all-mixed-content/index.md",
+      "bytes": 2053,
+      "sha256": "67995d957479b9eae0e67c6ce3a339883967aa5d896d5df8c5aa484e15f18264"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/child-src/index.md",
+      "bytes": 2525,
+      "sha256": "7c94f25bd5adbcb4250a7c624c31aaa68038461dcac18cc38e306d0beb541acf"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/connect-src/index.md",
+      "bytes": 3211,
+      "sha256": "45d7651abe3431324487532689a73de192541a1383681fa375417789ccb64322"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/default-src/index.md",
+      "bytes": 4544,
+      "sha256": "2a34461f8b8c2eae6eb0c0e0b378d3c0085d06309867cb4fbc8afe2dde8f2b14"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/fenced-frame-src/index.md",
+      "bytes": 2152,
+      "sha256": "08257d0ca9d7e15ce637e04057e270862b6ff95a9dab1caf197fb97c4515bd75"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/font-src/index.md",
+      "bytes": 2202,
+      "sha256": "f8ac10407eab2fdbf90d43a64ae754950bca3b762a9b25343a55c194ed69f30e"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/form-action/index.md",
+      "bytes": 2995,
+      "sha256": "dfbe79664aeea4a75ecc75346a11f350d8e88a1ea2ac9f7d06b89fc0b293b186"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/frame-ancestors/index.md",
+      "bytes": 3332,
+      "sha256": "8ef5d5e0a08acaf62c8522d77c3ffa162e73f91566356f65903d7d0d1cad5cc3"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/frame-src/index.md",
+      "bytes": 2476,
+      "sha256": "4c87035ea07a006507645d576a337801e41b82016998f7649c74496df5a29e01"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/img-src/index.md",
+      "bytes": 2079,
+      "sha256": "5144785360ff12c6f87037c3f2d7835d431aee296e4adf21d39736a9193cc2fc"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/index.md",
+      "bytes": 24555,
+      "sha256": "cf7e7e0d669c47beb63054c814b3ef963e853973f183e96bd58f782e00c74061"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/manifest-src/index.md",
+      "bytes": 2243,
+      "sha256": "a1dcbb4f7cca71231459d897fbd1d1ea8590986ff2aca618eb973ff82ebf229e"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/media-src/index.md",
+      "bytes": 2400,
+      "sha256": "ffed8ec685f450b4140ab8b41a2eeb20a011caf80880f5701c001e95535c7823"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/object-src/index.md",
+      "bytes": 2662,
+      "sha256": "32274c3960a80dc479e323cf31587916e020ca44bbb5a4a8faa24eea16dd8e11"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/prefetch-src/index.md",
+      "bytes": 2334,
+      "sha256": "bdd56da5ced10cbe01530a2eb9db0085a54c217a4d256c8458ea9e0f477f86e4"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/report-to/index.md",
+      "bytes": 3923,
+      "sha256": "b8fc811b93e1b458b9ab57054cfc065503c1d569b114a9266c197862693e0775"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/report-uri/index.md",
+      "bytes": 8994,
+      "sha256": "6e21b03526c2f90d77b9526d26d70ff5ec357eac105f9d652419ba87295217ca"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/require-trusted-types-for/index.md",
+      "bytes": 2610,
+      "sha256": "614270a9420c24dcb3cdd9d5f336c8f49a5f7d2fe1c3b1b776528009b9b78124"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/sandbox/index.md",
+      "bytes": 5179,
+      "sha256": "96d802d549b4510d21a185481c075912e18cf555cd427ee591646404284cb425"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/script-src-attr/index.md",
+      "bytes": 3236,
+      "sha256": "95153d62635388b64bafeee2c878dee19e56cae597296d1fb8ef9efaad36e2f3"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/script-src-elem/index.md",
+      "bytes": 3050,
+      "sha256": "89fd3cd113f08518364ebfa08fea1c99029c4219bf4d28e526199f3a9f9675b8"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/script-src/index.md",
+      "bytes": 11946,
+      "sha256": "4d1883b524db90a3915352238cba74ea1263c1e58bda396d881ddb714967425f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/style-src-attr/index.md",
+      "bytes": 3655,
+      "sha256": "666851c3a22c60a46430f54500e1c05b6229607f30b619720f3f4ce8fb8cac18"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/style-src-elem/index.md",
+      "bytes": 3184,
+      "sha256": "296006e8cbf51e54053615d7242a892e5c5636523109270dad886e91409ca1b0"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/style-src/index.md",
+      "bytes": 6648,
+      "sha256": "3b321833369f23236bd6395e392bb35cc9dab18ffe286e1246db508311542138"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/trusted-types/index.md",
+      "bytes": 3114,
+      "sha256": "ca607b37cc5cd0288e47d77cfd871d433c6b691d032e2d546dc12bf3ec24c59b"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/upgrade-insecure-requests/index.md",
+      "bytes": 3165,
+      "sha256": "fcbb9db39bade0cb4b950bd01011e8c316d19b1066f1365c631628f3dac3bb7a"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-security-policy/worker-src/index.md",
+      "bytes": 2697,
+      "sha256": "413bc43d21b89f486ab600af883b394095a02016c41c7e3620ce5afadc747af7"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/content-type/index.md",
+      "bytes": 6815,
+      "sha256": "a945b3ed1f2c90b31effe666ad200161f2bf32372026bf045dcfefc680074f4e"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/cookie/index.md",
+      "bytes": 2542,
+      "sha256": "ff8bfff90617f4fd0b5f58c7f9dbd0bf3dd8fc74f9ebc90f72f8b1b8e0281cab"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/critical-ch/index.md",
+      "bytes": 3422,
+      "sha256": "b7d544972248c9a119b64ef5d2eb363dea48d58a3d4480d659483f122d51db2c"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/cross-origin-embedder-policy-report-only/index.md",
+      "bytes": 4621,
+      "sha256": "501881932e05b181138caf0403577b4de434ad3b465b9eea566237516c7c2aae"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/cross-origin-embedder-policy/index.md",
+      "bytes": 10531,
+      "sha256": "2dfedd8af4994590856996fd4d1dd2e05d119955d64cdf74c97cff843fda7585"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/cross-origin-opener-policy/index.md",
+      "bytes": 12158,
+      "sha256": "46f6241e2dd35c9579b7db87813b3f2ec0b2170a44cde34dae6bfd58b13240af"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/cross-origin-resource-policy/index.md",
+      "bytes": 1759,
+      "sha256": "e23668d94f85ffe66120915dbacc9de057bc99dfecc2dfb1c035d5058fcbe04f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/date/index.md",
+      "bytes": 2078,
+      "sha256": "8be54c286de6d151c9b8474970e2860b363eb0d8ad3c5533a02a56d600365c78"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/device-memory/index.md",
+      "bytes": 3518,
+      "sha256": "9d58b6ae00253fdff6a875df8c366ee2f6a48c75fbcfc19c289cc9238777d286"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/dictionary-id/index.md",
+      "bytes": 2541,
+      "sha256": "4d3eb1fb6fb04afafec76f506ca6bed3f123ef3316b986ada62524d5459b4b3a"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/dnt/index.md",
+      "bytes": 2504,
+      "sha256": "520fa82e1ad5b7dbfed44d3145b5c1141dda063a6154873f0586f2ab928207f3"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/downlink/index.md",
+      "bytes": 2585,
+      "sha256": "b71cd830b069b8ddaaf41cf28ba7d1865219e45d2545f430d65b2c7fe0bd3659"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/dpr/index.md",
+      "bytes": 3245,
+      "sha256": "0969428fd69fff26570a7cf357913b705f3c91ac08f6479f9f1f4e524ee16d23"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/early-data/index.md",
+      "bytes": 2174,
+      "sha256": "f5790fc7982513020210e2ddca754927b5b72849878868da0d48d7e9d23f4605"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/ect/index.md",
+      "bytes": 2730,
+      "sha256": "9a707227243d67396d6c3bd9e44bf57e2102129743dbea61ebf9571c96578cbc"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/etag/index.md",
+      "bytes": 4363,
+      "sha256": "41113bc7a56d057f41eedeb349287b1813b77d322d82e52a99b6abebf8bdc87b"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/expect-ct/index.md",
+      "bytes": 4767,
+      "sha256": "fe31ace80da31fc114da399b658160302a94593aa6ca33b6c86fb34331b27364"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/expect/index.md",
+      "bytes": 2614,
+      "sha256": "02753a0e3dac3d5b2af3b2b8c94597f5e48058a5a70d652fc39d7bce6eb48562"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/expires/index.md",
+      "bytes": 1917,
+      "sha256": "134878fdcdd5d0193ee05dcb2a826d17df78bc1c8e734ab1c78deff5743e21ee"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/forwarded/index.md",
+      "bytes": 4111,
+      "sha256": "bd4ef5772f2e63949b088f1f58ad937aa1ea3aa757ff311a3d93fac58e094c66"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/from/index.md",
+      "bytes": 1151,
+      "sha256": "3f5847873c48eff7c6b0a7e2113de89e92b270da44303ab4afc7648443909e79"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/host/index.md",
+      "bytes": 1335,
+      "sha256": "ab89e97440728f37b396e66577a50ec7adb913bd2eac3d640c3cfff0864a2a4f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/idempotency-key/index.md",
+      "bytes": 7621,
+      "sha256": "8ce533af25f9c6d7e162cddeb5e75d792c32611d53a058a2c531b04bacc4ac11"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/if-match/index.md",
+      "bytes": 2977,
+      "sha256": "13685189feb7df47f9c764c07e6513a6a40aeb6ba976b29bb077f4b5c7e7d493"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/if-modified-since/index.md",
+      "bytes": 2553,
+      "sha256": "699078c2f8e5802b852c9903739b50bc1e51edda7f719db61feffbb97fb71734"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/if-none-match/index.md",
+      "bytes": 3701,
+      "sha256": "48691500c0b926ea8f05c2e27b882a8b1472c9d5fe8e10cc9711b831417670cb"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/if-range/index.md",
+      "bytes": 2890,
+      "sha256": "f06e15347ac529fe310daec7133e9ccb70e632e1539ba6ab47354e833516ed4c"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/if-unmodified-since/index.md",
+      "bytes": 3022,
+      "sha256": "9973466dba0a1a29202f58b5fb9063d6f8cceb6f9976d0ca78f03c75ca3741c3"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/index.md",
+      "bytes": 41538,
+      "sha256": "558a682b0f04262acee070f4a5f7a5896e6bb7f554bd4adf8853e982d091e0c3"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/integrity-policy-report-only/index.md",
+      "bytes": 4563,
+      "sha256": "86ddce09b206e544cad393b84e671ec78e30aaaa24aeca29b4130b89fdb1577b"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/integrity-policy/index.md",
+      "bytes": 4196,
+      "sha256": "959916e857519522fb7125b73d62d3f35ee8d1742f90510da9af3f00970751dd"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/keep-alive/index.md",
+      "bytes": 3169,
+      "sha256": "da71d274e5410f4b9facc2d815b9f0acef7128e88f5410c946178f8b82c47044"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/last-modified/index.md",
+      "bytes": 2764,
+      "sha256": "b82c2542ac016aa1f04b98df89812beede33d11ebc4ffd866c401fa1b6e5d74b"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/link/index.md",
+      "bytes": 4992,
+      "sha256": "e6624f552784fee8606a1d5f84a12a47e0b9819c6364bab6e69390cf78975b87"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/location/index.md",
+      "bytes": 2362,
+      "sha256": "d25f67da22d90c934d9defb7f92649a773309e4c51237931eef26e3bb7f41919"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/max-forwards/index.md",
+      "bytes": 1806,
+      "sha256": "9ace1d9b3857ac0c34a96f8ecc12d49122e84b4a206c6469892bc41c332303a1"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/nel/index.md",
+      "bytes": 809,
+      "sha256": "9f6551bd1b97180d986374f636e674eed82065170fe9ba5af558f890d14339af"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/no-vary-search/index.md",
+      "bytes": 8810,
+      "sha256": "9e1ad71496cef2d593690d63895e4eae35b5eebd973a6e6a123dbcc61c7f5b23"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/observe-browsing-topics/index.md",
+      "bytes": 1739,
+      "sha256": "b235fc1088cd44c4490d763c10ad57aee0a1afd98d8f9b7ca544ee9958c543b8"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/origin-agent-cluster/index.md",
+      "bytes": 4569,
+      "sha256": "25b5352471954f24c8a7b39a7ccf05fb2b1ae1c4efe18caaf7482d51ebf18e72"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/origin/index.md",
+      "bytes": 4593,
+      "sha256": "1ef5e37631d25bd8480ac4ff0eb95c5af23019be846a74a1014ad338ba8661f6"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy-report-only/index.md",
+      "bytes": 4355,
+      "sha256": "67da4e164b3b05081937c0cb443c57a2b430a44478da2db9f18559df615d0785"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/accelerometer/index.md",
+      "bytes": 1338,
+      "sha256": "61cf3a8ae3a777f28ccd1f5168c7dabbe1ddeb05d7be6919f39aea61b7746e37"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/ambient-light-sensor/index.md",
+      "bytes": 1432,
+      "sha256": "e7c1dec122723fc8af4ff97d1aeb2c7f9654a9635460dbb7c59dba91d2a250a5"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/aria-notify/index.md",
+      "bytes": 1363,
+      "sha256": "7f61b8da6098ff64e7fb3efbed247f4bfcba3e73d596c9bd554bd6f8a860097c"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/attribution-reporting/index.md",
+      "bytes": 1877,
+      "sha256": "fb53277a2487faf6d36e3c17bc7ed6851c7fd326d43c59a9f3086f948a2ce80e"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/autoplay/index.md",
+      "bytes": 1618,
+      "sha256": "cc495136b1a151f9ca33468e8a66d122e39b64b6277ce11bc7b1bce7d52d100e"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/bluetooth/index.md",
+      "bytes": 3043,
+      "sha256": "75758633bfe93a892fbc58366df10c19b7f2ff1aceac1a516be147e0f41e0880"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/browsing-topics/index.md",
+      "bytes": 1582,
+      "sha256": "bbb95c955ea6e0affadac596edfe73bfa594ec011e9fbc3bbcae2cfe5e06716f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/camera/index.md",
+      "bytes": 1211,
+      "sha256": "ac48eb6281502ed3c1f15975889685a86072106a588a083f2c3336294a75f3be"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/captured-surface-control/index.md",
+      "bytes": 1865,
+      "sha256": "643245b35b1cfcdbea6cdc3384e7ada4ecb7b7572edff0e4071fd11e8d57ded3"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/ch-ua-high-entropy-values/index.md",
+      "bytes": 1858,
+      "sha256": "b356b3735ef2207209c8dcb30c4ee7349ba35a3761dba9e6827d80c80360f56e"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/compute-pressure/index.md",
+      "bytes": 1771,
+      "sha256": "e53a6f9e9393926694550dbba3ff4928fabe6e0840361d2f0a094c4b3a40d4c6"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/cross-origin-isolated/index.md",
+      "bytes": 2471,
+      "sha256": "5009424c4c28e5d862f36a43f2a5622d40fb0788632ff5f7755524451a7629d8"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/deferred-fetch-minimal/index.md",
+      "bytes": 3983,
+      "sha256": "0e3562e45de7a26e3ccbf2b9516d0a8270a963dc9db2f67404cf2e07ac620eb9"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/deferred-fetch/index.md",
+      "bytes": 3507,
+      "sha256": "cc05234dc87385995cb0fd575bd84945294833814fa73896188bbf18f835222f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/display-capture/index.md",
+      "bytes": 1584,
+      "sha256": "6341da9bb432302bba1f3bb0677736634ecc16faf68c7df44d31fff0bbcbf8eb"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/encrypted-media/index.md",
+      "bytes": 1402,
+      "sha256": "36241e7f598173b28ec4353eb9d9ea7309c70cc20004be3250d2bf513c77c59e"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/fullscreen/index.md",
+      "bytes": 2855,
+      "sha256": "3ff36eb190aa6a45343a2409cb78200ca81431bd5b0035fa45ecc9cfb313f1fe"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/gamepad/index.md",
+      "bytes": 2403,
+      "sha256": "af50575e8b05b0e76e271e4ff1481e7868ee1a0604e6795f87e31718d55586aa"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/geolocation/index.md",
+      "bytes": 2804,
+      "sha256": "413bda47fd6afcac7cc019a0660101fcb2a03d3605ef8b3a39decc4f6b90f0a7"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/gyroscope/index.md",
+      "bytes": 1292,
+      "sha256": "a3264b4b2a809f4841336900fa8f58a89d9c5247721e98f705c294f330b28f54"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/hid/index.md",
+      "bytes": 1233,
+      "sha256": "b4b3e874952b40c2e50e2a7018b0f7f1b5be941c7c3dad6a0cd2c2412d016728"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/identity-credentials-get/index.md",
+      "bytes": 1760,
+      "sha256": "2735f66b912809aee2076452d9abf5d4185741a3d92a00fcaac925c61dd6ea98"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/idle-detection/index.md",
+      "bytes": 1448,
+      "sha256": "ea87cb81c5c7a634657ad45197099b4c77d4bca2081ec23d49dd028da39256d8"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/index.md",
+      "bytes": 28133,
+      "sha256": "ba8f3d13c0fff1689e69c9be4d9081d8e03f738364d3bdcd66721a90afaf27f4"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/language-detector/index.md",
+      "bytes": 1453,
+      "sha256": "dc2e7e38bf42bda833a1ac43ed6b39a3f7212426713aed3c37749a57e9157889"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/language-model/index.md",
+      "bytes": 2766,
+      "sha256": "924f917392d41b278bf84b52073f6a641c45f7cc51a169a063ab6227e5de11a5"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/local-fonts/index.md",
+      "bytes": 1400,
+      "sha256": "e5b1815cc81a2f1909ef394d75072e376b0bcd92d2391e10699b2c50ce773ab3"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/local-network-access/index.md",
+      "bytes": 2118,
+      "sha256": "1b8cf0a71a985538069fe37e420964cce463c16d2de1479453dffaa52e96aeb7"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/local-network/index.md",
+      "bytes": 2916,
+      "sha256": "2bb2f1726fdf9e1b230cf926e9c1d683efc397a865cb51937ccfa2b61781b751"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/loopback-network/index.md",
+      "bytes": 3006,
+      "sha256": "c63ea4c268788d103bc598c6eac7658e29286298dd2f10b393d394f3ed31a761"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/magnetometer/index.md",
+      "bytes": 1325,
+      "sha256": "42567d69028663b9d0d08a6ade20bda18d924b02acbe38309bd5c907b4cb8fd3"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/microphone/index.md",
+      "bytes": 1239,
+      "sha256": "943f478f27f01f6ec93c58ac3669881b6a539869c43093aff3e35d1e213ea1d0"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/midi/index.md",
+      "bytes": 1240,
+      "sha256": "8ac93c9037fba52ab29b8f31da18a109fb76cda9664c7e7c3fb61b9d110a7e4c"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/on-device-speech-recognition/index.md",
+      "bytes": 1556,
+      "sha256": "78b2ac3eeac6c99c37b31164bbc2524c6fc9dd444c5806f3aae21ef9be44074d"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/otp-credentials/index.md",
+      "bytes": 1578,
+      "sha256": "c41608d65937e918c4aaf9344030a92363130ebddee2363225871b38c59ac40b"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/payment/index.md",
+      "bytes": 1276,
+      "sha256": "f91c331365e41402c764ce733d962c4c40d4dcbb5475f665e125fa53fc445ecb"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/picture-in-picture/index.md",
+      "bytes": 1343,
+      "sha256": "a0dbefc338ae084ff5e01c23d4e96543892d1bd5ede25a6236643e0af2fe6abc"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/private-state-token-issuance/index.md",
+      "bytes": 1475,
+      "sha256": "8ba41b478900b0532353841dc57a49dd2584f3cbe467d0f20d9b5fa6489a3f08"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/private-state-token-redemption/index.md",
+      "bytes": 1601,
+      "sha256": "abca8335a29904d148752e9054ebbd609d9a828589857d966e6617104ffb1229"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/publickey-credentials-create/index.md",
+      "bytes": 1962,
+      "sha256": "8e90d2a61630ffba5ed74d07e426967938cbce3577eb22a868be07c44809fc22"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/publickey-credentials-get/index.md",
+      "bytes": 1642,
+      "sha256": "be48f29db6a6ac49cc6827279bbe4ebf5e12a04a0c2b6205546990d15aded211"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/screen-wake-lock/index.md",
+      "bytes": 1462,
+      "sha256": "cb0240cad4377389de3c873b97b63afdbf3fcdc2674941221a657bbd00a85543"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/serial/index.md",
+      "bytes": 1430,
+      "sha256": "d1e5c80ba101de3b909d2bac9c2f84afce25ff59591e7c5acf3cd28be3bdd250"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/speaker-selection/index.md",
+      "bytes": 1653,
+      "sha256": "3597b6d9a2749e8be87980e875871f1a6b9d016692b7e36039c9c7a3d9476348"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/storage-access/index.md",
+      "bytes": 1690,
+      "sha256": "81420e51074bba0d36e38586a75ab38d39c7cc1b19c16dfebea469d727a4d4a7"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/summarizer/index.md",
+      "bytes": 1321,
+      "sha256": "eadb91f121b5621dc12f8fd29d9f89698b5889875bd3894eb124560eaa3efa42"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/translator/index.md",
+      "bytes": 1385,
+      "sha256": "1469944ab0fe49cca5adaff098bd84b7b2ac8b3a1f78a55e72baefc2df24a4cc"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/unload/index.md",
+      "bytes": 3055,
+      "sha256": "74f091e8174709ae3784e9ec12fd7f49e8c7fba3443481a15d1a2f662410998b"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/usb/index.md",
+      "bytes": 1134,
+      "sha256": "acea21d651ddf135b6132005719486be78221783f16f17e090382db54b6d81e0"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/web-share/index.md",
+      "bytes": 1492,
+      "sha256": "c778810be608ec792830d865e95687ddaf9365bc136a45ac89813bd432e80db2"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/window-management/index.md",
+      "bytes": 1524,
+      "sha256": "1cbc30b434144993b283bed04e2b92e3ca3194fffb61e93e06784ea43e0a3077"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/permissions-policy/xr-spatial-tracking/index.md",
+      "bytes": 1937,
+      "sha256": "1ebca71fe033bf59a766532cfc5a3078393a51f94be373aec9a6ddd73ea28ca2"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/pragma/index.md",
+      "bytes": 1741,
+      "sha256": "5404b32e3596c5a1034ecb4797cbd7d330ae08362712de79f47de18abc43bd4c"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/prefer/index.md",
+      "bytes": 4499,
+      "sha256": "9fcb1ede128a5be7365e1a345848a4dfadc39a519464f9c43fc1fa289e77de37"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/preference-applied/index.md",
+      "bytes": 1873,
+      "sha256": "bc4c529c1d57e879789f2ba9d7a372dafc2406e6bbe2f202deaa0754db57aac9"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/priority/index.md",
+      "bytes": 6580,
+      "sha256": "fbc633816ccc409231eaa984150d227051350ecb6fab1a9054fb1a46b729ecb1"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/proxy-authenticate/index.md",
+      "bytes": 4328,
+      "sha256": "1291fd6722c26bc221e14e3cb97c9d9aa6a0e9810187f15140478dc3b5bd8ed9"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/proxy-authorization/index.md",
+      "bytes": 2646,
+      "sha256": "63a7b7647208093aa5f2d19c21d6588562ddb08d11662ebbec92e520e1d2eecf"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/range/index.md",
+      "bytes": 6124,
+      "sha256": "8b3ae62da81da4e3db852e968cb538927826799de219280ab9dab8b8eae4c917"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/referer/index.md",
+      "bytes": 3334,
+      "sha256": "df4ef44f07e7d45599199183ccacb9ca9553b871e3878e993962447397c8958a"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/referrer-policy/index.md",
+      "bytes": 11227,
+      "sha256": "0ff817795f8fd056378dc8550e871bf4cf6a59fb30ef920958fac6c841425707"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/refresh/index.md",
+      "bytes": 2713,
+      "sha256": "5dcf28b5e796bfd86564a5cf29b88570428c265258a0190e8100b57ad5b91441"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/report-to/index.md",
+      "bytes": 4432,
+      "sha256": "fdb8f0acb73b806ad0395f430f5fa15c970f9fa1f4e3bf99532cf0ae8154ea58"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/reporting-endpoints/index.md",
+      "bytes": 3691,
+      "sha256": "4788341880a93d95490c273ebae091485dfba05323c11de809ccf3bee95c1517"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/repr-digest/index.md",
+      "bytes": 8863,
+      "sha256": "0da47b8078d9ce1a151db7583929f5aa12dd1c143388c50c7c4f3a3d5b92893f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/retry-after/index.md",
+      "bytes": 2125,
+      "sha256": "df9f9d9a117cd380ace345297e79910a7a3da3924502d376c8a5ec3cd5921325"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/rtt/index.md",
+      "bytes": 2679,
+      "sha256": "d9e1a22552a39667fbb7047b8d140c27e2fa0a99badd293e123d38a4d0cca7b9"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/save-data/index.md",
+      "bytes": 4330,
+      "sha256": "841a16ba14eeea27fa99e81b96502f6652e0455763288104f598a636e20574b4"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-browsing-topics/index.md",
+      "bytes": 2966,
+      "sha256": "64a12c7794e47d3a7dee28cff5fad74ebb6c20aaf6536be9cfe9c67825af7181"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-device-memory/index.md",
+      "bytes": 3219,
+      "sha256": "d51eb6dd63b2dd9156221d27f4538a066bc0c565263980a6bf623e37b3491d2c"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-dpr/index.md",
+      "bytes": 2539,
+      "sha256": "9ffebdce4b6a963edb43fde1bdad14cea156a53b818307f43176d62ebfaf42b4"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-prefers-color-scheme/index.md",
+      "bytes": 4977,
+      "sha256": "ad254604ea25e2492f6b0f972aaa1441d5b7ab562f8c7bd93063e0eb17b45241"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-prefers-reduced-motion/index.md",
+      "bytes": 4135,
+      "sha256": "77c89f5fe632dc8751e0cf924b463c047c3e13a3f795d7d6afdac81abea93fc1"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-prefers-reduced-transparency/index.md",
+      "bytes": 3996,
+      "sha256": "6a3ac468616c74281b7a6be6bcb956cf6573451bc8f2ab25ed7c914b24b5a70f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-ua-arch/index.md",
+      "bytes": 2623,
+      "sha256": "d7bb17c70ee970719e4bd8fc11563876bed2826899be1f32a789bed96611cc3d"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-ua-bitness/index.md",
+      "bytes": 2530,
+      "sha256": "3ddddd08ebe283a1761976eafae4124dce42ee5d6b856ea0ce224496c926111e"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-ua-form-factors/index.md",
+      "bytes": 3344,
+      "sha256": "417bcad49782225d8fba82240b5b28ca02bd0f24da6a2c992f8db5cce9122db8"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-ua-full-version-list/index.md",
+      "bytes": 3805,
+      "sha256": "b5686d1eb7f2dab044487ef95ecb737a5b44e0345b9edd554196278f36dc59da"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-ua-full-version/index.md",
+      "bytes": 2368,
+      "sha256": "a486a0842cce3e77581dd70bca69a16b1458be40c4b4fbf66122c4173a19a940"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-ua-mobile/index.md",
+      "bytes": 2414,
+      "sha256": "e84e1d85ed982409140ac1856948d262e9e073ce824b6344cad505353a902c6e"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-ua-model/index.md",
+      "bytes": 2278,
+      "sha256": "61ae14a5bda58d408febdba6a9671523e387788a3436deab1d622a2b65fee523"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-ua-platform-version/index.md",
+      "bytes": 2564,
+      "sha256": "9f7eb199401e0853e6cfc34c4cf6875af46acb62962ea2b900f608c1af94be3d"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-ua-platform/index.md",
+      "bytes": 2284,
+      "sha256": "36fdad4af3c9a4e2e621eff245b0ce5a5b845cccaef73e415fedde2fb284cfbd"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-ua-wow64/index.md",
+      "bytes": 2664,
+      "sha256": "47abb7fc994175210888f268f10ec4187c87bceec18d2e1a90a2a7decfa93810"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-ua/index.md",
+      "bytes": 4304,
+      "sha256": "eb1c42bb12d1cbdb2999d8517d04cf83a986e85ff4e63948c1801838507a0914"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-viewport-height/index.md",
+      "bytes": 2765,
+      "sha256": "53337e426201fcd8c2d0425c1c7e4b96ba92df1ae30a039b076d0a37d0fc22f1"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-viewport-width/index.md",
+      "bytes": 2808,
+      "sha256": "88a6c5f9a91ac5e41b2a0636e69bf1f9376f9a42d674464d1a86ccb9a9a6e699"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-ch-width/index.md",
+      "bytes": 2615,
+      "sha256": "54a198adc66b33e90383ae1096f2acbdc9b8322a85250a8a70308fd9e41e1857"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-fetch-dest/index.md",
+      "bytes": 6806,
+      "sha256": "e3373165caa7bd1a97c9ceed40ed61ba29a55306c0a74aaf6c817d99d3b509e2"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-fetch-mode/index.md",
+      "bytes": 3143,
+      "sha256": "91f1b290c9ea6c89ec1633bd750a845cfe29756bdbe439f75ed0db4df72883ac"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-fetch-site/index.md",
+      "bytes": 3546,
+      "sha256": "af4d84527fa26e5587028218173ec34c6987a266fdd4253240cae02595f4dea8"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-fetch-storage-access/index.md",
+      "bytes": 3616,
+      "sha256": "01463b5c0c84aa1916b611ee7eb30f4342280f5dfc145802eed1b6dcea3b7652"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-fetch-user/index.md",
+      "bytes": 2044,
+      "sha256": "9838fe00496bd8139ca28fa5dc81516bb053ebee1543300298ebab9a84b99849"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-gpc/index.md",
+      "bytes": 1960,
+      "sha256": "934638c8643a82f32d38ea7dbec0c750b4502d41f73f52d764f15823e6eb2c63"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-private-state-token-crypto-version/index.md",
+      "bytes": 2268,
+      "sha256": "b7578edb994d1eff461e9af7d50a22ab91b496bc1c01a9a8d2fbde6a7c5e2a64"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-private-state-token-lifetime/index.md",
+      "bytes": 1920,
+      "sha256": "e81753ec0ff1e4662f2fb4b3dbaa5a79daff8f47a57524df6cbde2ea8052ba3e"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-private-state-token/index.md",
+      "bytes": 2936,
+      "sha256": "bc9608ac295b502c5bd6616970d66626e3e276923503fd2874752a660900e2cf"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-purpose/index.md",
+      "bytes": 3786,
+      "sha256": "071cba3bfa1082d8a1b8259ed6953f38db02f0f79f91fb901482da0027152a4b"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-redemption-record/index.md",
+      "bytes": 1969,
+      "sha256": "4447d0167e7c27c1fe7ab2e23682de1262aa7915fdb0084048a35ab551c09a42"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-speculation-tags/index.md",
+      "bytes": 4921,
+      "sha256": "ec83f3ed6ea998b090c28410f94b10ab5beaf7e8b972922fe77656d3bfd44a3c"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-websocket-accept/index.md",
+      "bytes": 3008,
+      "sha256": "38d6212fa82b7164a978c683bba1c58b0d68324a87fb27b635a084be13b4f0c2"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-websocket-extensions/index.md",
+      "bytes": 3842,
+      "sha256": "69d5d88cb1073c92de9042a6378f2b00e7935de91d70fa7f27b94ac48802d4e2"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-websocket-key/index.md",
+      "bytes": 3339,
+      "sha256": "bd9db050161fcc7863c42454a195dc8abee020fd452c2e24d009e2b7d395668e"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-websocket-protocol/index.md",
+      "bytes": 3904,
+      "sha256": "6d68d2fd3367e46943e430b4825551a229d48a868c602c7d038a166370ade147"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sec-websocket-version/index.md",
+      "bytes": 3704,
+      "sha256": "2cfb848b5208d3ea606150643be368acfcd55c71f8a2f6dbb9ea85b7725598a7"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/server-timing/index.md",
+      "bytes": 4410,
+      "sha256": "0f9d1396c71fbd25973404d763e3b3c04d3101b8d33f0320f741b9a7f6d24e52"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/server/index.md",
+      "bytes": 2101,
+      "sha256": "fd092de25615c3ce5dd5fdf85fec14409b7b10b0e49aa6267155a586177a7c62"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/service-worker-allowed/index.md",
+      "bytes": 2800,
+      "sha256": "003d5ef6b6f7ffbe8696aea3f60a792253663dae045f5eb3916f9fdd6fbe944e"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/service-worker-navigation-preload/index.md",
+      "bytes": 2350,
+      "sha256": "d6716ae5a7fdcd1dd53b12c9aa61b3e474264ba5589adc2b36ee243719e7fcb1"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/service-worker/index.md",
+      "bytes": 1061,
+      "sha256": "3bc963ebb3411d91529777394695db411ce601bad85761789510464d41734910"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/set-cookie/index.md",
+      "bytes": 16268,
+      "sha256": "eb6d8f2ec0be81745c75f4d0fa0a768ffb989b9d30aecf14c0c007c5a0b1f58a"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/set-login/index.md",
+      "bytes": 1955,
+      "sha256": "f378d8718f5e3b17bd12819af7c3102c8814d2f75a33249b6657f39c93a1361d"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/sourcemap/index.md",
+      "bytes": 1688,
+      "sha256": "38fa24d9eead4a83907272870cfbb782e5b42bb194dc4f16afcc80d148440414"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/speculation-rules/index.md",
+      "bytes": 2683,
+      "sha256": "f5a36ba79ab9e7d713c97072fd599b12f691e7acba8e13b5ecdc66af0467192f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/strict-transport-security/index.md",
+      "bytes": 10125,
+      "sha256": "3d21fc61a42646397918871c054ca31197417186ac966bc25957395df22d6b4a"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/supports-loading-mode/index.md",
+      "bytes": 1929,
+      "sha256": "ff8c80540d74aaa78a4d4b107d53f14f637478f5f566640611a6e7c64c8744e5"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/te/index.md",
+      "bytes": 2736,
+      "sha256": "8bda7d021af0d1585fb13604a8448ec09e4fccf5d105e2fed936f33d7bd012af"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/timing-allow-origin/index.md",
+      "bytes": 1501,
+      "sha256": "cdf21adb8973b9f5af58bae06308856f7a877c2f0f8d84977c4bbfd4bf702091"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/tk/index.md",
+      "bytes": 3222,
+      "sha256": "45f436a12976090765c60f7bfbd8efd3793f93b7cc638d01e6d86c389d01dbd5"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/trailer/index.md",
+      "bytes": 2733,
+      "sha256": "9904bedffcfe79c7c4e70a6ae614f8146eaab0c6527b87a49ef491d8d3eda9f1"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/transfer-encoding/index.md",
+      "bytes": 4891,
+      "sha256": "f28f662f40b343cd49a045c4125d1da373b96ce586a0c8e0eaf7bf6346e577f6"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/upgrade-insecure-requests/index.md",
+      "bytes": 1794,
+      "sha256": "17ae739fe82d83eed34b643fa6dfeafa444e5b777838a1e4e0491adbc18a537c"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/upgrade/index.md",
+      "bytes": 3849,
+      "sha256": "8041f089bbcc594363bcc98ee486c14dddc947b58e376738d175f9b66f7ae497"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/use-as-dictionary/index.md",
+      "bytes": 4433,
+      "sha256": "32bbf18120013eed9430c663f48bbf1b527661bfd75ca843a8963305e893cc5f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/user-agent/firefox/index.md",
+      "bytes": 10813,
+      "sha256": "e0c1423eb5801e4bce13d1c46f40e9a3cb451d0b8307fffc5d4dea506ed8fe45"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/user-agent/index.md",
+      "bytes": 9427,
+      "sha256": "b08d850f0debd4f24233192dad09c8a32f0dce87a3e3491f5af91509bd9341bd"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/vary/index.md",
+      "bytes": 1744,
+      "sha256": "25d2de4c18b1bebfbe223031acce2e162a5ebb27b4661b64a018e240d751222a"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/via/index.md",
+      "bytes": 1652,
+      "sha256": "4923ba7e43e4e34a960c4492cb95347543edfdd9ef46297c13a7c14b898f59c3"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/viewport-width/index.md",
+      "bytes": 3062,
+      "sha256": "701cea57367300fc8d701f64717b3be41bc6564d2b94d4ad3373aa09c461ea59"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/want-content-digest/index.md",
+      "bytes": 3116,
+      "sha256": "6397402c3e68c9757590acd6b778d0c864c18d2eba137f79004e7b4788aa3bd9"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/want-repr-digest/index.md",
+      "bytes": 2739,
+      "sha256": "11225c3d36df00354e820693c6d871e145bb2baf50bd6f562c33b05d178a0b3a"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/warning/index.md",
+      "bytes": 4792,
+      "sha256": "287bc4bb14ef5101b837d0ba1133247fd4fdef29e20fc953e2b8bbad445b3872"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/width/index.md",
+      "bytes": 2625,
+      "sha256": "e42ea14bab82d40ec3d45ea56906a61aed51015ce48ad3044ca02daa2e373e99"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/www-authenticate/index.md",
+      "bytes": 14079,
+      "sha256": "2b151eb7d024abf13883caa0ed6e540f094c9875934394b83c516daf7ef9e00b"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/x-content-type-options/index.md",
+      "bytes": 3605,
+      "sha256": "9437e3341df5481394e46b2bdf0dd9543df3a3dbfc5fdfc741e5314068efe303"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/x-dns-prefetch-control/index.md",
+      "bytes": 4592,
+      "sha256": "664846ed5d6e4ae9a6b1c18fbd838893e69cdfae6c63bca23ca25b096071f24a"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/x-forwarded-for/index.md",
+      "bytes": 7214,
+      "sha256": "078920f3d80b608b21ed27aa903910411cfa35495a9f72fef78f43977f06da35"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/x-forwarded-host/index.md",
+      "bytes": 1434,
+      "sha256": "1be4eb03ffba31e147d6c0f3585365bf1d5cb801ded002e0a1f05fdc42e8f94f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/x-forwarded-proto/index.md",
+      "bytes": 1898,
+      "sha256": "f1fae89c364b7c8e5998f66ea9b5d291761c96f619369b2ffaeb8508b2579164"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/x-frame-options/index.md",
+      "bytes": 4663,
+      "sha256": "a785c6c79e76051d88e375e25f3330cecd85e5ac74566ad62f8b4616a76279b8"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/x-permitted-cross-domain-policies/index.md",
+      "bytes": 4960,
+      "sha256": "d6a42263cbe15bb9e5fed016fee0cdb7e1bcd1136deb439b839b11c8c650ab53"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/x-powered-by/index.md",
+      "bytes": 1205,
+      "sha256": "3fc0b1a924821a7621f648cb2deb2b8051eb6a11dc9b2d9f311eee4243cba784"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/x-robots-tag/index.md",
+      "bytes": 8849,
+      "sha256": "af15b832b7e05b29f8cf5c9ae12a518749a356084f93314e265d05ea8aba31b1"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/headers/x-xss-protection/index.md",
+      "bytes": 4289,
+      "sha256": "9316b3084f1bd4328b997451d944c0d1a81bc4a4e7f0e7175129315935a62702"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/index.md",
+      "bytes": 1173,
+      "sha256": "0fb866d038091784dd6f22b9f046e73ee8fcf7703db02ec82011fecda4870110"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/methods/connect/index.md",
+      "bytes": 3993,
+      "sha256": "80f468c55c03bd8867e7149b61755b98596af6d9203fa7125d42f794dfeacfff"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/methods/delete/index.md",
+      "bytes": 3842,
+      "sha256": "e545149e2527f181bdd1e943983a2ba45131d2ed546df5e7365bd280056c0d32"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/methods/get/index.md",
+      "bytes": 2629,
+      "sha256": "893603aa7bfe912405ad5b482592ed123b4728d4f1d68d67c6a4935c43820a45"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/methods/head/index.md",
+      "bytes": 3458,
+      "sha256": "b747219aed0bf3bbf44fb43b2efa7a3241d0e65c2582fe429f3ca0941e7bfd4f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/methods/index.md",
+      "bytes": 3525,
+      "sha256": "01953e7460727d5b110b77d68a6f3fc65f8b911c6f573c99d5370ee1cae4ea4f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/methods/options/index.md",
+      "bytes": 5819,
+      "sha256": "8de0fae401d258af85d0da6d4debf8a1a6aacb66c6d31d5d19c403483c707540"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/methods/patch/index.md",
+      "bytes": 5000,
+      "sha256": "442b755c87e8d570ea3abaddd6f84739f625771d5994a703b78bbb4277512b08"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/methods/post/index.md",
+      "bytes": 5375,
+      "sha256": "c4fea2fa025496a74dca8f5a55f04f3d6fa373814d7eb29c1babd7eb60810764"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/methods/put/index.md",
+      "bytes": 3310,
+      "sha256": "68aca2aa6a2fca761ad1fa669007ec30f95e069e0610089a88ee4f8d19bdd3ee"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/methods/query/index.md",
+      "bytes": 14261,
+      "sha256": "2483f332aa19f2e4274175a0dc67084a6a1a9a725485b9a73dcbd08b12391a46"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/methods/trace/index.md",
+      "bytes": 3521,
+      "sha256": "10a6d07f2bc0758833f6ec0ad29df8414b58ff6c9b2fa204ebaf9a7b490dc79b"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/resources_and_specifications/index.md",
+      "bytes": 20725,
+      "sha256": "df9595cfe8191960a067d84ff85ddb88f885b770f52a2ecbb326041d70cb5848"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/100/index.md",
+      "bytes": 1873,
+      "sha256": "172e53e6f3aaec905420ab3659f95a7b991265991b17c33202c54562af25b1dc"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/101/index.md",
+      "bytes": 1977,
+      "sha256": "c6087d4ebe9ff8a9053770e964ea2ac8381e1e674f0c00e157cc054943b2706d"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/103/index.md",
+      "bytes": 5425,
+      "sha256": "baa440a7345d72e15322e076a10ecc6af83913fbd03f61aab1ed8ed28145dc6c"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/200/index.md",
+      "bytes": 2882,
+      "sha256": "80eb9341497fd5b7a2c8fdcecfb56b3bf4f5dfaab6d08d8f825be543f4d509d7"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/201/index.md",
+      "bytes": 1780,
+      "sha256": "6e74c29bda1c71d852a3432264047eff4a12984b9ac0f6f6da69803f9acf093a"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/202/index.md",
+      "bytes": 1818,
+      "sha256": "27f820cd61b44b209bf8bfde1911056ac16b45df73f3cfb7a45f031bb99e7899"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/203/index.md",
+      "bytes": 2394,
+      "sha256": "e3dfc77f2e50dfdb0c8c8393aa4b05a82e2c67a3cf45f1c4614b91457de3f105"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/204/index.md",
+      "bytes": 2937,
+      "sha256": "ad638c3a06682bd9d709d2f5160e25d458d2e11ae92497b74008a1e5792ad082"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/205/index.md",
+      "bytes": 2255,
+      "sha256": "24337f20b065a6f1a782b812c3b08573e6f0b74868fb4bbacc60d38ac6a89ae3"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/206/index.md",
+      "bytes": 3004,
+      "sha256": "d32abce3b0e500d022a23beca60f97ee09b628db046c99f58f96dbeaf24cc1d9"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/207/index.md",
+      "bytes": 2316,
+      "sha256": "7c2f5f57c22ceb942faddfd53f5435ed6baf65083c0b4cd9e3bd7692470f7dc3"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/208/index.md",
+      "bytes": 3023,
+      "sha256": "37a7f50ced7411da2bd370b992229e75f8a8e447e1fc66c1df8b8a5d3264682d"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/226/index.md",
+      "bytes": 2729,
+      "sha256": "c726062c483247fe576027e09d074d01076ec8d2167230fed461d076c9944bba"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/300/index.md",
+      "bytes": 3772,
+      "sha256": "c3a47c834c2a2c42938900dac2cb91d47b7edb1ff4724d8f7a7f52606cc9e683"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/301/index.md",
+      "bytes": 2357,
+      "sha256": "bd2932fc87b757db603e44c2129b2b1d17b8086120499e79181909094e14973f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/302/index.md",
+      "bytes": 2283,
+      "sha256": "e68032ec1107a58d5799660a64dd5977ec1c35464e35b4d9085f00649e70da9c"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/303/index.md",
+      "bytes": 1854,
+      "sha256": "f17e6bed5fe44bff48d46c8e1ec70baf04d80bebbe6e526962bcf30f8b243670"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/304/index.md",
+      "bytes": 4517,
+      "sha256": "00a64320dfba9e588bbfdae36155e82645264885af114d582ef9182baa44483f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/307/index.md",
+      "bytes": 2619,
+      "sha256": "aa7049de6ad1ed4685ed4e8088508fdd0d33fc780569213f16082c760eb46502"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/308/index.md",
+      "bytes": 2020,
+      "sha256": "346f3f76420b7a2f101367be2d75b284bc1d8ed7d8cc023a68d2f7429ac27d42"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/400/index.md",
+      "bytes": 1883,
+      "sha256": "bec7de8622f0de92760f54e7a838f19b41ccc0a33525bea1b4a55c80f6f877a7"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/401/index.md",
+      "bytes": 2039,
+      "sha256": "7804a7c817cca29d4661fde812fe536ca2357ab0a8765bb57a1e3c094b40abe1"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/402/index.md",
+      "bytes": 2460,
+      "sha256": "75bb53cd1c72d73ac0dceb2a2973c70e391868d6f6d646841e7d9497a3f5b685"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/403/index.md",
+      "bytes": 2009,
+      "sha256": "ddd4139d9c18f183bd2fed24c301915dc262afe72105f0d8f77f9321baf492c3"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/404/index.md",
+      "bytes": 2668,
+      "sha256": "5a40368b5069d08a84d3b54c94af14b66e384f4be023f9eceadf5d07e11a365c"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/405/index.md",
+      "bytes": 1772,
+      "sha256": "4cdb772cee121e5a714262cbb7504db94c0ed3e291ae6973118e83ff67a41052"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/406/index.md",
+      "bytes": 2231,
+      "sha256": "8c2ffd782831d271a084db407b695476458170a05076c50e65dbe410967caca2"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/407/index.md",
+      "bytes": 1672,
+      "sha256": "199573de8d55bb14e4c35f880104d6b02228d789b120eebc2e47d02cbbf0c35d"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/408/index.md",
+      "bytes": 2140,
+      "sha256": "323063206f41266c4b0eb2b2c371b67fd6054b0bae2def1406dff32e3d7781bc"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/409/index.md",
+      "bytes": 2027,
+      "sha256": "c2594c82aed6c6f5bfc880538092c6d21908f6fc5d79aa1ccf405c9f02297514"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/410/index.md",
+      "bytes": 1499,
+      "sha256": "928d3c88781b00faa195993cbf9625f661a4e81910d4c6372d69a9648b975742"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/411/index.md",
+      "bytes": 1688,
+      "sha256": "c1706e3b44d9d6fd59013655439ee2bbb4b8a9e7dba4b1846112c1073e85c481"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/412/index.md",
+      "bytes": 2040,
+      "sha256": "52d4242f1d53283be53a5a27a205983ef370a59d6fafbe20b1dece8727ed5048"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/413/index.md",
+      "bytes": 1744,
+      "sha256": "2f5cf682f97da365d103cdd513024c2c3f7adf07cf8d19fd870734a2d6483216"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/414/index.md",
+      "bytes": 1937,
+      "sha256": "9ae034c7e7b1f69943bef27da7246d72879c6e9e8669a89fa2a5cf549e40e57c"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/415/index.md",
+      "bytes": 2446,
+      "sha256": "62b5399cd2808f9517ec150131c50d249de865212d60c57e040e799c2803c6ba"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/416/index.md",
+      "bytes": 1936,
+      "sha256": "6e1e9317171b258f382d238142153013c0145e5658f3f4bfeed937c7dc158234"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/417/index.md",
+      "bytes": 1904,
+      "sha256": "eb29d0f0124fcbcc62e5d6fb6fda393b361312d1915efcd5069a115ce35b858e"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/418/index.md",
+      "bytes": 1308,
+      "sha256": "484b1ea8f416beee156e811e8400b0dd463e1d6994b0a7dc4c255f5aa48b82f3"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/421/index.md",
+      "bytes": 1711,
+      "sha256": "861fbb9df6ba644ed2b438a6b109586b94d44d92adca5e1576546e8fba814c03"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/422/index.md",
+      "bytes": 2167,
+      "sha256": "e33aae78132b46c752387e08de40520b6422050b2e9ce4ea300942a23086a9e2"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/423/index.md",
+      "bytes": 1215,
+      "sha256": "0afe0a3fb64200c8635eb0be11c2ff4336d81b601fcf8ddb5367b1317aa9253d"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/424/index.md",
+      "bytes": 1065,
+      "sha256": "3ec11f04234244851c0205a8a38adb5ffdc4e76c2fc1754f86908f017e6751e3"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/425/index.md",
+      "bytes": 1127,
+      "sha256": "90352cc97a31f8ebf48157c45ed5eefb8fa38071bdce2e814b1cf419f71553fe"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/426/index.md",
+      "bytes": 1244,
+      "sha256": "c6cde6d92898f98a40ff1977c6f055392c51fd300b559b8e65cd55779273cd50"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/428/index.md",
+      "bytes": 1878,
+      "sha256": "ed8f25a6d1b4fa2533a9848fde9a5a365b498f035aceaccd65c3ba01f84138b6"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/429/index.md",
+      "bytes": 2072,
+      "sha256": "9d00420fcbd41b38a4016031ec5df0c13f8a495295d38b4c0b3487c60c5bbe8b"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/431/index.md",
+      "bytes": 1946,
+      "sha256": "55e5ae6d9e5cad010bdecb1b3bac8dbfa8aa8e9e90e9224f6ac19570b43adc1d"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/451/index.md",
+      "bytes": 2115,
+      "sha256": "088d45a1a5257ef97bc884d9ac5c34fcd043ce69e58a41d55bf4a33e2cd8f88f"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/500/index.md",
+      "bytes": 2326,
+      "sha256": "06d6dea4b5815877ead1ec5de925f960f186df8ba3bdf0f5286acf091cbf85ce"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/501/index.md",
+      "bytes": 2760,
+      "sha256": "4bfd76c1d13d9498ea1b2b4099f835f5846bd506e805b65a646a6b7224f04908"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/502/index.md",
+      "bytes": 2378,
+      "sha256": "18e80eb8530c0c5990f758efcebd23c63b16c6d37acae10443e82989af0d33a0"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/503/index.md",
+      "bytes": 2790,
+      "sha256": "f4c7b43c90601659af9293bfc5e75626a7e7fe9d72de0e1df96846d219c32ecf"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/504/index.md",
+      "bytes": 2063,
+      "sha256": "348e5622213969db2fbc69a0e3b4879ce7599f70b96c48a19b3128a02ece57d7"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/505/index.md",
+      "bytes": 1987,
+      "sha256": "204c3af73926adaf493e19499ede59b06ac348b1429eec2151a5a237177b3a47"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/506/index.md",
+      "bytes": 3363,
+      "sha256": "dc4ac65b7e2bc076c8526466c63cd13003f7c690950ddb6556b81a1f9ae8315a"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/507/index.md",
+      "bytes": 2281,
+      "sha256": "d330ea7fa3b979fe4a18d1636914e26c865ed31e239ba737606c4395fdc88fd5"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/508/index.md",
+      "bytes": 1520,
+      "sha256": "b2c273e65b0154d061b37302b433169e72b755908d97e1b59c870b5454dee539"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/510/index.md",
+      "bytes": 1355,
+      "sha256": "d507bf04005d6a26c2e8094de6c118b2164f897f3468af294a96ff4e4b6e9e56"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/511/index.md",
+      "bytes": 1984,
+      "sha256": "71147480b8c1ccef6eb010dd786822d61827e9ef57bb590147670b174e5efdb2"
+    },
+    {
+      "path": "docs/mdn/web/http/reference/status/index.md",
+      "bytes": 17624,
+      "sha256": "3f31bcb9c20494022651a71a0984eca6d45ff9974648b0af9703a40f521e9c65"
+    },
+    {
+      "path": "docs/mdn/web/javascript/reference/global_objects/promise/index.md",
+      "bytes": 30962,
+      "sha256": "6f09ec515fd7130f4ba9dc164bb064532f4ac639f24e34cb22d42769af7bef3d"
+    },
+    {
+      "path": "docs/mdn/web/javascript/reference/operators/await/index.md",
+      "bytes": 12444,
+      "sha256": "f6b358966dd753fd56176abed6d3e868b273c7a5c335738c9c901de363d270c0"
+    },
+    {
+      "path": "docs/mdn/web/javascript/reference/statements/async_function/index.md",
+      "bytes": 13555,
+      "sha256": "67bef2d9f4d0caa7026b9b3b10b0cc22e55922dd157de97ac8cd67a8d03ab0dc"
+    },
+    {
+      "path": "docs/source-inventory.json",
+      "bytes": 48034,
+      "sha256": "d649ce011ac2b075d2a2624416b8b7f5b4799c2b33dcd2d9418ba5bc246f8c08"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2648692,
+      "sha256": "5a7c931b70fa46e7b802682d6f21014c1b7e1f6812e60ef1e49553d4d3a86075"
+    },
+    {
+      "path": "lesson-markdown.js",
+      "bytes": 1381,
+      "sha256": "3fdf1d8cab67a81b03d2489fef225ff26cbc66c4a77fb325d65668dfa45deed9"
+    },
+    {
+      "path": "lms-runtime.js",
+      "bytes": 39637,
+      "sha256": "5cf73561cdc36144abc844615c603e067849b6e97a2c0b1098c41b526ea4ba6b"
+    },
+    {
+      "path": "lms.css",
+      "bytes": 21229,
+      "sha256": "a23e827ec2bfbefa2aa116c2257161d648e448ee4e61e5c09d6992e3dc0cb4c6"
+    },
+    {
+      "path": "motion.mp4",
+      "bytes": 147880,
+      "sha256": "d0cc8188575fa6a4918ba59c6526f0dd1e62322b362d12ab86d9dba50be05a80"
+    },
+    {
+      "path": "scripts/build-course.py",
+      "bytes": 10710,
+      "sha256": "aaa6461c83139f2dc21335e3b75c1e095804001aa0d52d58e88bce53ab907e30"
+    },
+    {
+      "path": "scripts/curriculum.py",
+      "bytes": 56819,
+      "sha256": "fe06e6608e1459854f87027451ce37ef5653f4b5375f731e60b64a2d8bdec970"
+    },
+    {
+      "path": "scripts/fetch-sources.py",
+      "bytes": 1287,
+      "sha256": "384ca7d0d6299349811d08624f9131d03bd4b8eccc6d4c2fd200739aba0d8b5f"
+    },
+    {
+      "path": "scripts/practice-server.cjs",
+      "bytes": 3271,
+      "sha256": "ca2067f611d92b122585df3da548eae3c3c76d61c91daeae38d231042ddf95fa"
+    },
+    {
+      "path": "scripts/test-browser.cjs",
+      "bytes": 5031,
+      "sha256": "99fa5d1028fbf7f6aef8777467a908547dddc07d57cf4734d05ef45b5c5dd2b1"
+    },
+    {
+      "path": "scripts/test-content.cjs",
+      "bytes": 1908,
+      "sha256": "61ed3200fa8953f482868579b5b0a103dfe4c73f7b0a99842f9f19e60df81bad"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 303596,
+      "sha256": "9b9ec1ff1df282211f9b600e11e425ce75e193feed125b5b7482a44390d97523"
+    },
+    {
+      "path": "vendor/marked.LICENSE.md",
+      "bytes": 2942,
+      "sha256": "8e3a3f82f59a60958f56ca08f445647c32a4733dc7ca6c2c46f6eb898471ab9c"
+    },
+    {
+      "path": "vendor/marked.umd.js",
+      "bytes": 42540,
+      "sha256": "0db7abc826b5ac76f6ed11951ae34074ba50438ce6ea8d52889203779e5cbbad"
+    }
+  ]
+}

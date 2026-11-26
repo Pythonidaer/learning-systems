@@ -1,0 +1,10 @@
+{
+  "migration": 3,
+  "repository": "Pythonidaer/nextjs-lms",
+  "slug": "nextjs",
+  "title": "Next.js",
+  "category": "Development",
+  "commit": "73c737e94072ffd649a11cc674119fab4c084049",
+  "status": "ready",
+  "coursePath": "course.json.gz"
+}

@@ -1,0 +1,336 @@
+{
+  "repository": "Pythonidaer/clean-code-lms",
+  "commit": "e7e0647f130a3b82249e798e9e91b3716e673de2",
+  "files": [
+    {
+      "path": ".github/workflows/check-course.yml",
+      "bytes": 1277,
+      "sha256": "2b22ea2c6a41572a6f8f0720f20718df4c50e5d0f888ee51cdd36fd51211c475"
+    },
+    {
+      "path": "CURSOR_HANDOFF.md",
+      "bytes": 1308,
+      "sha256": "fbf31fafe3037a15e2279e35d565d559f26c106ef9a95d66fa70018c5903155c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7585,
+      "sha256": "5ddcc983c331fc2f7c82506743a8bd27a4c4779da2be0ce25911a28e9239d4a9"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 1396,
+      "sha256": "d65d9f52cdb6e911eeb37b78abf89b8b9829a0c1e21d04a2fef7371802b231ec"
+    },
+    {
+      "path": "assets/figures/pdf-035-1.png",
+      "bytes": 35098,
+      "sha256": "0dc4207353d16e44270caa16336e7ba9ff999c770c162551e93d751ac9bb0a02"
+    },
+    {
+      "path": "assets/figures/pdf-108-1.png",
+      "bytes": 59845,
+      "sha256": "fe627ff5a235711153428f8b3668915ecfc4e7ad43168663440cc489c74c5434"
+    },
+    {
+      "path": "assets/figures/pdf-116-1.png",
+      "bytes": 99044,
+      "sha256": "e7edc6eb3819976c89eff5aa2f53a2e690746733745c4a8072befd5de6bd23dc"
+    },
+    {
+      "path": "assets/figures/pdf-150-1.png",
+      "bytes": 17716,
+      "sha256": "0251f915663b555f2665402a3d1d5c1d6cf9c1246ab3c540f8138f23e81c3b4b"
+    },
+    {
+      "path": "assets/figures/pdf-187-1.png",
+      "bytes": 36277,
+      "sha256": "043473544994a58ba8b409493303caacfaa7af402ca347d7b1e928e0aaf8cebf"
+    },
+    {
+      "path": "assets/figures/pdf-187-2.png",
+      "bytes": 60188,
+      "sha256": "3c602618363b0dd6d84fd9c4656702703f217a03e7aefb9ed85bf6582d1d0d39"
+    },
+    {
+      "path": "assets/figures/pdf-195-1.png",
+      "bytes": 33370,
+      "sha256": "e6d339579b2836c63b2c1bb90d35642dc46ed0c0234c3fcbf7067a59ad3b1b4a"
+    },
+    {
+      "path": "course.json",
+      "bytes": 895197,
+      "sha256": "8e6c529a90993be00716a7e753e01d8115f570dd57c52edd3a36759d2ef725f8"
+    },
+    {
+      "path": "docs/chapter-one-slide-map.json",
+      "bytes": 19062,
+      "sha256": "af1f509518a48f59bb4318f56d2709a28800dfdc75adea950d8a1d935672370e"
+    },
+    {
+      "path": "docs/chapter-three-slide-map.json",
+      "bytes": 36501,
+      "sha256": "7cc4698fed66889b3df51c5cdd7729001a45b35ae139ab786d9f9f9cc5345f54"
+    },
+    {
+      "path": "docs/chapter-two-slide-map.json",
+      "bytes": 22265,
+      "sha256": "f08f3554f1eb8ab9032d282e9a1aa962eb8c1d2a8d2919585a76431894ab53c7"
+    },
+    {
+      "path": "docs/chapter-units.json",
+      "bytes": 929550,
+      "sha256": "4483eb7dc95bffc19f77e1f01cb3e4775ea96f378961c8c2090f80dc9172e6bc"
+    },
+    {
+      "path": "docs/chapters/01-clean-code.md",
+      "bytes": 34129,
+      "sha256": "b2cf90729a9027a1f783930f6474cf44aae4dd91eae9800725a452d91552a3c6"
+    },
+    {
+      "path": "docs/chapters/02-meaningful-names.md",
+      "bytes": 29537,
+      "sha256": "7e3498fa8a9351a35d7cc7bdb8cd66ba9ed5eb9444d25ebe6f8a3b45d865d1d1"
+    },
+    {
+      "path": "docs/chapters/03-functions.md",
+      "bytes": 46151,
+      "sha256": "089ae83f2bd1781b657c7e3cbc4a5a55334c8c002965e2f9a06ff9e0f4c384e4"
+    },
+    {
+      "path": "docs/chapters/04-comments.md",
+      "bytes": 40130,
+      "sha256": "22300b3a60ab0e52fd10dc37c92acc4ff09987a7179cec5ac3be1f64ee0326f9"
+    },
+    {
+      "path": "docs/chapters/05-formatting.md",
+      "bytes": 32483,
+      "sha256": "c7867c9ab8ae6289781afa52fccecf8fbffbe940fa5d4867cf89ed681bd765b8"
+    },
+    {
+      "path": "docs/chapters/06-objects-and-data-structures.md",
+      "bytes": 16263,
+      "sha256": "672d9d4d7f75837c96a6416bafe97e4a1ca3dcb11a63cca448237767ace4d741"
+    },
+    {
+      "path": "docs/chapters/07-error-handling.md",
+      "bytes": 20026,
+      "sha256": "0b759f8cc994a862f3be00d667158369b007bdabfb277a048d629d02143b9264"
+    },
+    {
+      "path": "docs/chapters/08-boundaries.md",
+      "bytes": 14798,
+      "sha256": "cc99ae3253566fce14de418fcdb30e1e1b7757b19d1bb708996c217b0e2155fd"
+    },
+    {
+      "path": "docs/chapters/09-unit-tests.md",
+      "bytes": 27142,
+      "sha256": "583000aea31c12853d969c6ae910671e6993a05c6a70473bac1223cf4fbd9f30"
+    },
+    {
+      "path": "docs/chapters/10-classes.md",
+      "bytes": 32746,
+      "sha256": "8996a4ed30d7fe5df2fc767a8cf32804a48c2b685e2ce7da3d26c4d7214ed8f8"
+    },
+    {
+      "path": "docs/chapters/11-systems.md",
+      "bytes": 36567,
+      "sha256": "e76773169b107fc48215da445d4137a9c5aceb89a9cc5c1cace4e45ecb1a01b9"
+    },
+    {
+      "path": "docs/chapters/12-emergence.md",
+      "bytes": 12150,
+      "sha256": "a88519b10a469e1012bee815d2049d9b410f6451830ab41957e1f441e142dd48"
+    },
+    {
+      "path": "docs/chapters/13-concurrency.md",
+      "bytes": 33072,
+      "sha256": "6e414c9e467d0374ede9074f18c5a13911e915af23adedcf382de1157c684b46"
+    },
+    {
+      "path": "docs/chapters/14-successive-refinement.md",
+      "bytes": 100632,
+      "sha256": "203395bb017cc6203914ba390f0a0a70e93bc7d5f90e10a4d755d8f710a2ed24"
+    },
+    {
+      "path": "docs/chapters/15-junit-internals.md",
+      "bytes": 26887,
+      "sha256": "752829c880e5284cae48135390668549a0ea5f4dca358bdddba87ca6d8280206"
+    },
+    {
+      "path": "docs/chapters/16-refactoring-serialdate.md",
+      "bytes": 41850,
+      "sha256": "9ad4d6b096b203f98b533fc5293a6c32cf750b248be928a28065f642f0b2d7e4"
+    },
+    {
+      "path": "docs/chapters/17-smells-and-heuristics.md",
+      "bytes": 65046,
+      "sha256": "9ff771a0712e82239c442ddd2637fe076af7719e46878e4f711c0eb7a0c66543"
+    },
+    {
+      "path": "docs/content-guidelines.md",
+      "bytes": 5504,
+      "sha256": "93241c39eefa741872088a00599b0d8b5cd410a02eae8c1cc239bede51d1e1a6"
+    },
+    {
+      "path": "docs/course-stats.json",
+      "bytes": 168,
+      "sha256": "fe325b461b44efeed7b2496068a1a5ef29eda4aa015a1dadfdef63917870a721"
+    },
+    {
+      "path": "docs/index.md",
+      "bytes": 60144,
+      "sha256": "90100c4d8cd32241447d00adae766f7cc3138e7082db760f0eb09be2a0e91ac1"
+    },
+    {
+      "path": "docs/preparation-checklist.md",
+      "bytes": 2531,
+      "sha256": "665a948f97372b05de0eb079249a698a41920184a53416aa0ecc517492951a28"
+    },
+    {
+      "path": "docs/remaining-chapters-slide-map.json",
+      "bytes": 742408,
+      "sha256": "b635d93f528903006e89837a1b4eb0a6227c6cb3215cc38bfa73abf595c48363"
+    },
+    {
+      "path": "docs/resources/chapter-1-notes.md",
+      "bytes": 5905,
+      "sha256": "299d75b445bd4e857d074373b958c205e700058d6c16748c227267f65e02fd37"
+    },
+    {
+      "path": "docs/resources/chapter-2-notes.md",
+      "bytes": 5144,
+      "sha256": "34870b8e0b197b461b094934ee0a7d669b1952f6fb447284aad574edc05eb7f9"
+    },
+    {
+      "path": "docs/resources/chapter-3-functions-rules.md",
+      "bytes": 6343,
+      "sha256": "1b32cd70b95e286e2e6623ab4ae520338d23fdb9580a4f3c14422cb7505537a0"
+    },
+    {
+      "path": "docs/resources/chapter-3-notes.md",
+      "bytes": 4228,
+      "sha256": "d4fc0e50db1df47581afb43a112c73e6636bf1355204cab8092264f44b658e08"
+    },
+    {
+      "path": "docs/resources/chapter-4-comments-rules.md",
+      "bytes": 2793,
+      "sha256": "c18e47c501e0e1601ab177dfa7c61808b848e52787061d04a97fbcf11d12d86d"
+    },
+    {
+      "path": "docs/source-cleanup-audit.json",
+      "bytes": 36914,
+      "sha256": "0f107016a9c398945cd03af975e8772f28df8ac0b1870b5d6592ac3387fd4211"
+    },
+    {
+      "path": "docs/table-of-contents.md",
+      "bytes": 36129,
+      "sha256": "71dffab8411b7a09c2045bdef88071619a9f7b5abde83e45f8f1b5f2dbb2de1e"
+    },
+    {
+      "path": "docs/theme.md",
+      "bytes": 1358,
+      "sha256": "3d3609306b6126c43e0f6f07760db4c45371a385a67c0f6e066a32e152528e24"
+    },
+    {
+      "path": "index.html",
+      "bytes": 752207,
+      "sha256": "f63f48b181e41da2302ec1a3394f5ab58d8fabb7a6e616fa0328c7f1067e99e4"
+    },
+    {
+      "path": "lesson-markdown.js",
+      "bytes": 1866,
+      "sha256": "328be1ac6130cdf209a0f976a2cdecb3a662e57e0788968eae48a3a0ae6eb24c"
+    },
+    {
+      "path": "lms-runtime.js",
+      "bytes": 38335,
+      "sha256": "3bfc96cd1e0c062a1d5d1084a1ed5454c66ed3c01714b52264d6db91270c2660"
+    },
+    {
+      "path": "lms.css",
+      "bytes": 21703,
+      "sha256": "4604fec92ca7e47acc1690a5f8a7436ef2485c4f08b956f248ba5f26423b0742"
+    },
+    {
+      "path": "motion.mp4",
+      "bytes": 147880,
+      "sha256": "d0cc8188575fa6a4918ba59c6526f0dd1e62322b362d12ab86d9dba50be05a80"
+    },
+    {
+      "path": "scripts/build-course.py",
+      "bytes": 12496,
+      "sha256": "9284b126eb05f23ea39d84d2351082a1d86dba06ceb82c08a15202c8ee80e692"
+    },
+    {
+      "path": "scripts/chapter-one-flow.py",
+      "bytes": 7420,
+      "sha256": "ce88635c8c98247f9fac447b60bf5775c30a2a586bb79f39a5824be222e4c184"
+    },
+    {
+      "path": "scripts/chapter-three-flow.py",
+      "bytes": 10239,
+      "sha256": "0f7498f1ad8912a720ef8d853e4a02dfa66dc7dad47f113c518cc5343649d089"
+    },
+    {
+      "path": "scripts/chapter-two-flow.py",
+      "bytes": 6996,
+      "sha256": "a31b224da8f5e4dcb22af805a0c0938e982c29c61ba8d2385a9f85d69c089e07"
+    },
+    {
+      "path": "scripts/clean-source.py",
+      "bytes": 4880,
+      "sha256": "8877e81a9c90ef337e1537755fdf2bd08399d8d77e1d3bcff91ac6991e487511"
+    },
+    {
+      "path": "scripts/extract-chapters.py",
+      "bytes": 8802,
+      "sha256": "6a33ba42c3b74d1920c43cd1a17e356a8152473a606d35e54a3051cd1fd14193"
+    },
+    {
+      "path": "scripts/remaining-reading-flow.py",
+      "bytes": 11840,
+      "sha256": "6fbebf84c14864ad6948a6c578cb8246ce1d56cc18eb5fdadfd60e1354f909ed"
+    },
+    {
+      "path": "scripts/remaining-slide-titles.py",
+      "bytes": 3690,
+      "sha256": "d0254e837d808880d2e74a6eecf85817681f898f69954350f54800d53f671f7f"
+    },
+    {
+      "path": "scripts/remaining-study-material.py",
+      "bytes": 13073,
+      "sha256": "699e63b4a956afd7315d872f5448d6243f70b32dcdd2ca0cb7c7a265f0502990"
+    },
+    {
+      "path": "scripts/study-material.py",
+      "bytes": 42862,
+      "sha256": "005e564d4fe1c97cf1b4806889af246b0f53b80ded5290a3e043df57c38c16c5"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 89208,
+      "sha256": "aca5325cc5a41ea5c4639ca5c742809bffb3a9229f0786e37cfefebbdd0c8409"
+    },
+    {
+      "path": "tests/browser.test.cjs",
+      "bytes": 14724,
+      "sha256": "d5c5ff769034459bc6355dd3fad34c845eb143b7d5a639e422a2ab8d12539e6f"
+    },
+    {
+      "path": "tests/course.test.cjs",
+      "bytes": 11742,
+      "sha256": "1641d9216cc35d359c2d2d12af22a251b306d84f428f6524c5e9ea894a11b986"
+    },
+    {
+      "path": "vendor/marked.LICENSE.md",
+      "bytes": 2943,
+      "sha256": "26562e88232347faf24bd7981a163c27dab4846002b7e9ea057a63cf1d609f87"
+    },
+    {
+      "path": "vendor/marked.umd.js",
+      "bytes": 42541,
+      "sha256": "ca9d01d618a57633b90d59e8570ff5b32cb4b0f0207da05518a15e961152689f"
+    }
+  ]
+}

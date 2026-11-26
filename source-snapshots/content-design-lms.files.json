@@ -1,0 +1,171 @@
+{
+  "repository": "Pythonidaer/content-design-lms",
+  "commit": "3c697fc613370c58a03facd7b590eb181497e434",
+  "files": [
+    {
+      "path": ".github/workflows/pages.yml",
+      "bytes": 868,
+      "sha256": "5d9b5266025c3d280ad4aadbaba04d805e6b9bfbcc0ff70a4cee6590994c8246"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 69,
+      "sha256": "cd3570ae7c09b4906c1458e62f06a138dbdd1e97a197fe1ca6160f3418e380cf"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 2255,
+      "sha256": "6789c3c2ba0b7676b6ff102f020dc854f391e974ed2b67ce39e04de2f96f80ed"
+    },
+    {
+      "path": "DESIGN_DECISIONS.md",
+      "bytes": 9641,
+      "sha256": "19261dea072539f96cd67ee95dddf6ff0665bfe39a204cd806111159cad2c030"
+    },
+    {
+      "path": "README.md",
+      "bytes": 14831,
+      "sha256": "6610988ec84d13705aa544fda6fde8131b48e6666b29f635a84e7d8c628f409b"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 1726,
+      "sha256": "a9fbd673d1785a32c6675881144db38254a5ac668118200cafa7fc9cbad3f964"
+    },
+    {
+      "path": "api/voice.mjs",
+      "bytes": 93,
+      "sha256": "a8cc5b7ba21c37e7a06ae967e9d2494eb9caea91f9e3db88cbf316e466bd7d72"
+    },
+    {
+      "path": "build_course.py",
+      "bytes": 30434,
+      "sha256": "2faab09093e2b595469e1cc3da4869e3c1aa968c393c9bf315211f304c060386"
+    },
+    {
+      "path": "content-theme.css",
+      "bytes": 8553,
+      "sha256": "6163fc70680682a4d35e15cf4336c517322db0177fe5e0f15a4b107ed56c0b5d"
+    },
+    {
+      "path": "course.json",
+      "bytes": 62854,
+      "sha256": "153b5acdc7b64e246046b4be44fee90fff9169a5a36f4cbd001c69bc945c986d"
+    },
+    {
+      "path": "docs/VOICE_MONITORING.md",
+      "bytes": 2586,
+      "sha256": "c9740e27aaaf2efc91aaf907b00f7042ec0d4dbc6430562ec16620b0e3ecd7af"
+    },
+    {
+      "path": "index.html",
+      "bytes": 48825,
+      "sha256": "f407f46503f383d59ea7c9cb487a9d85e058864dc952eed490398afbd34e2f0d"
+    },
+    {
+      "path": "lesson-markdown.js",
+      "bytes": 1698,
+      "sha256": "48c2941a012e3b03d6a92fe898c734e9ee4dd98328241a730d42ae9da1cf3968"
+    },
+    {
+      "path": "lib/hosted-voice.cjs",
+      "bytes": 6463,
+      "sha256": "d9c406cd225cfd52d54461c33a56e9e07d5bdf861fe29b95d163f884c8a04858"
+    },
+    {
+      "path": "lms-runtime.js",
+      "bytes": 38408,
+      "sha256": "3acf9cf325594451ec030b874c54e16694a4f8148805cab325718de1012e063b"
+    },
+    {
+      "path": "lms.css",
+      "bytes": 20696,
+      "sha256": "d4a1ae46251844c22cc8b059327ed6531e7f0168c0ded88b4cd2cc23d45a2792"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 18658,
+      "sha256": "cafbaca5956b6e385ea244143b30944544d27c1ef5197e1da3bda43cd3a3b932"
+    },
+    {
+      "path": "package.json",
+      "bytes": 353,
+      "sha256": "6a4613aca3bacba8867f224213bab285b0ce4b84e31be190ef2f24525be848b1"
+    },
+    {
+      "path": "prepare-pages.cjs",
+      "bytes": 448,
+      "sha256": "25310e35cbc49045e8499099bdd82d08ac89a8b3251e2b012bff6505f01beb75"
+    },
+    {
+      "path": "server.cjs",
+      "bytes": 5195,
+      "sha256": "4568f2876bc6c63a2c5a77663b384bf6779d172a3edbc20abe336fdd32433b6e"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 7786,
+      "sha256": "2208e51def4e8ceab80d8852b92a89ed4a9c3ddc7c1480d25afe8e1045a61b3d"
+    },
+    {
+      "path": "tests/course.test.cjs",
+      "bytes": 1940,
+      "sha256": "9160b8e0f4f2f19ea504e9947fbcd797de0826f0cee464a4ab89b8278db034ed"
+    },
+    {
+      "path": "tests/dom.test.cjs",
+      "bytes": 2306,
+      "sha256": "79e09f0672f30aac8b6f9b0f3d02ae99b278149da831e6199615f6c3384215e0"
+    },
+    {
+      "path": "tests/hosted-voice.test.cjs",
+      "bytes": 5701,
+      "sha256": "f45cfcd78c7743030a8a65a34a7d262ef418ee97ea31980116664a5b82dc87c4"
+    },
+    {
+      "path": "tests/voice-access.test.cjs",
+      "bytes": 6580,
+      "sha256": "fe0fddf0d9cb108e93f5bd89d0b40a2e60e95ece02f73161ed12a753196619f3"
+    },
+    {
+      "path": "tests/voice.test.cjs",
+      "bytes": 10910,
+      "sha256": "f60d40b6a4ed1db0795d0ee5054ab6185ae7fb9396014815aea2ac653797935e"
+    },
+    {
+      "path": "token.cjs",
+      "bytes": 1004,
+      "sha256": "cc0bbaf8abba3662d4475a94c83101890498567b145418cc36a10ee6b95143cc"
+    },
+    {
+      "path": "vendor/marked.LICENSE.md",
+      "bytes": 2943,
+      "sha256": "26562e88232347faf24bd7981a163c27dab4846002b7e9ea057a63cf1d609f87"
+    },
+    {
+      "path": "vendor/marked.umd.js",
+      "bytes": 42541,
+      "sha256": "ca9d01d618a57633b90d59e8570ff5b32cb4b0f0207da05518a15e961152689f"
+    },
+    {
+      "path": "vercel.json",
+      "bytes": 448,
+      "sha256": "824eec26de8420567b4d168c9e260421b6e5ad3364534978713bec6e331ac045"
+    },
+    {
+      "path": "voice-access.js",
+      "bytes": 5224,
+      "sha256": "ee821bfd497b1fcab3a1f8b0306a3fbe7a33c155a5953f3f3456881602f51160"
+    },
+    {
+      "path": "voice-config.js",
+      "bytes": 2632,
+      "sha256": "df7ebd7be9a6848245b16cea6839f7f83fae8784e7864e5fdb245b38b3357d95"
+    },
+    {
+      "path": "voice.js",
+      "bytes": 18973,
+      "sha256": "4885e26fc190f1852760201cc129ba614d725b6a38a45c74051bcc1485b8a5cb"
+    }
+  ]
+}

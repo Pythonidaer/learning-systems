@@ -1,0 +1,111 @@
+{
+  "repository": "Pythonidaer/nextjs-lms",
+  "commit": "73c737e94072ffd649a11cc674119fab4c084049",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 58,
+      "sha256": "ce6cd352f10f1712940376f4bf3269026f8b72570d4ae4db4a3e4a2baf9953ca"
+    },
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "CURSOR_HANDOFF.md",
+      "bytes": 2557,
+      "sha256": "d3c47822a4666821f4018878a54d8be9339760f5f1b5ae431a4294380c0563cb"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4777,
+      "sha256": "670c13ccb6809ed72fcac670fd5ad6d0f7fa3e55d48db7cf1e8b848168f133ab"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 1499,
+      "sha256": "61efbeacbb834a8b484859540c709864c1e0e6722bf495a062b11d5ef36855d3"
+    },
+    {
+      "path": "course.json.gz",
+      "bytes": 884279,
+      "sha256": "248b61f0211fd21c73d5cdc71c21c4c929458852253e7c5065e19177ec344108"
+    },
+    {
+      "path": "index.html",
+      "bytes": 703,
+      "sha256": "e2e48321212722481b7597cce7dd04e467bd2f9c301095f2f8718b22da1a40b4"
+    },
+    {
+      "path": "lesson-markdown.js",
+      "bytes": 1867,
+      "sha256": "50dbe39662b1c6c11addd05b5cf3395b197030c12898cd3ea331f536710d4d8f"
+    },
+    {
+      "path": "lms-runtime.js",
+      "bytes": 36916,
+      "sha256": "028c3e75d0247a8edccc12cff11d7a8732bbe9ef77c4be24c5745e7f5d20b2df"
+    },
+    {
+      "path": "lms.css",
+      "bytes": 20094,
+      "sha256": "5e91f622d6e7f3ee6909d80d4b2e739b1d5de70ae74ea5ff6f3739c392337b96"
+    },
+    {
+      "path": "motion.mp4",
+      "bytes": 147880,
+      "sha256": "d0cc8188575fa6a4918ba59c6526f0dd1e62322b362d12ab86d9dba50be05a80"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "bytes": 13,
+      "sha256": "865bbefc83398c2d53d4d494e8c0ad2302c93e657b78b860a1eba3ac71044309"
+    },
+    {
+      "path": "scripts/build_course.py",
+      "bytes": 11988,
+      "sha256": "654dc5005e60405dc2193e21333b821ca54a8edae0311e9059a5336aa68207a7"
+    },
+    {
+      "path": "scripts/curriculum.json",
+      "bytes": 14974,
+      "sha256": "356ec5dc9c96afca265e434e2a07a8c163792bf051bfee6e4dbe62918733b654"
+    },
+    {
+      "path": "scripts/pages-only-errors.json",
+      "bytes": 1514,
+      "sha256": "ee2e59c40b9502ac99b1b11e0dce89dc41f90ec7dad64780ce6f13d75c3165c1"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 281085,
+      "sha256": "5e66f7c288eadd23b7e9c938569f319d509bf8f2d4d31866c311bd0b20ad9a79"
+    },
+    {
+      "path": "tests/browser.test.cjs",
+      "bytes": 9872,
+      "sha256": "32f7f824446aa74f1caad770eba0a6bb66390008a1b59b712e901134a62e0e54"
+    },
+    {
+      "path": "tests/course.test.cjs",
+      "bytes": 2065,
+      "sha256": "6e44cdf61a417175faaef4025cac4f6da7847052d3a9a493ef7f83274634e2a3"
+    },
+    {
+      "path": "tests/source.test.py",
+      "bytes": 2353,
+      "sha256": "e8d7284c310039da9ea2b1d3556f5d2bbb669a0d0402830e1363d81c757ac374"
+    },
+    {
+      "path": "vendor/marked.LICENSE.md",
+      "bytes": 2942,
+      "sha256": "8e3a3f82f59a60958f56ca08f445647c32a4733dc7ca6c2c46f6eb898471ab9c"
+    },
+    {
+      "path": "vendor/marked.umd.js",
+      "bytes": 42540,
+      "sha256": "0db7abc826b5ac76f6ed11951ae34074ba50438ce6ea8d52889203779e5cbbad"
+    }
+  ]
+}

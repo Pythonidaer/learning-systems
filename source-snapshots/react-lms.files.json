@@ -1,0 +1,136 @@
+{
+  "repository": "Pythonidaer/react-lms",
+  "commit": "f3802002e6caaecb62dccdef60c1d6ccf83b5e50",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 73,
+      "sha256": "37f87680b81b210fdc5245ca69c961044362cab842a88f66bb6b72b5ac8ffbc1"
+    },
+    {
+      "path": "CURSOR_HANDOFF.md",
+      "bytes": 1924,
+      "sha256": "bf124dd03456ef44b4c1645e61eb1bc2ff7b593f2e5a446280b94b4b14ba2128"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4281,
+      "sha256": "dd91da3c97885abb03bb22b5369cd9b4def38ecd36b5281c3341163516e99baa"
+    },
+    {
+      "path": "course.json",
+      "bytes": 310438,
+      "sha256": "8904ff9e6d39c265e3763eb37acd71d23a19b90d1e92befbeae659d44ff43099"
+    },
+    {
+      "path": "docs/ATTRIBUTION.md",
+      "bytes": 1089,
+      "sha256": "c1e0b37ec5ebd71e53c546b847fe10d7c6e5c79e28890bdc7a9098a1a4cb2f4a"
+    },
+    {
+      "path": "docs/COVERAGE.md",
+      "bytes": 25898,
+      "sha256": "a77848c647da24b2a1f0b92f87e1c6389d2632cbb98e61b756bb543c44284ef3"
+    },
+    {
+      "path": "docs/SOURCES.md",
+      "bytes": 2969,
+      "sha256": "9b4ff6254f2a0cbdef40e7d4ec47b62e8c026a89982aa770cbaaa000985a3068"
+    },
+    {
+      "path": "docs/source-inventory.json",
+      "bytes": 101991,
+      "sha256": "74c10415a89c39b96a8f26a046bfd0a181e9afcc10d8aa7e82762e01b2c173a5"
+    },
+    {
+      "path": "examples/App.jsx",
+      "bytes": 1937,
+      "sha256": "c699dc907f1a20768cfdffcd2e59d83159b0e5fe89705c1579704c6647be7ba6"
+    },
+    {
+      "path": "examples/README.md",
+      "bytes": 1443,
+      "sha256": "ddc745a1a3a594337b217d4c61462cfe87132e98df24b4a1eb81fccc2c688536"
+    },
+    {
+      "path": "examples/index.html",
+      "bytes": 724,
+      "sha256": "3b000639f1e8cec2e787d16aac0690f778e0d2b5d39dafe74ba1ac280f0fd4d0"
+    },
+    {
+      "path": "examples/main.jsx",
+      "bytes": 198,
+      "sha256": "ab19abeec57f646fced7647629930a1ab52453f733b7148e1cd81d1062e8c123"
+    },
+    {
+      "path": "examples/model.mjs",
+      "bytes": 894,
+      "sha256": "f0670d9ef9284dc2d99024286810645a3baff03877e49e646bcda8552542606e"
+    },
+    {
+      "path": "index.html",
+      "bytes": 236756,
+      "sha256": "1e82b84f24a6f097672445a0082e79c4ea22fe62686c99a8ab676751a7d5af0d"
+    },
+    {
+      "path": "lms-runtime.js",
+      "bytes": 37104,
+      "sha256": "0b550a9982e31739be44f5831ab1375edc278ad57976ffb37cf6b5747f64bd81"
+    },
+    {
+      "path": "lms.css",
+      "bytes": 18666,
+      "sha256": "3b90126a4862629a4b31c2867efac7b11b70a0081b05e72c3ae4fc83d698bb56"
+    },
+    {
+      "path": "motion.mp4",
+      "bytes": 147880,
+      "sha256": "d0cc8188575fa6a4918ba59c6526f0dd1e62322b362d12ab86d9dba50be05a80"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 54385,
+      "sha256": "13f5bc6654afd1d545a5be4e2ed39fe2c17be65415e5d97da2f882d07f3a1d00"
+    },
+    {
+      "path": "package.json",
+      "bytes": 481,
+      "sha256": "4ede77780874261c0bd843a7c9333b69d0f07d43cdb3ca783594dab6d59ae5a8"
+    },
+    {
+      "path": "scripts/build-course.py",
+      "bytes": 4105,
+      "sha256": "07ab6f54b6888b068784c8b3ddba01b93bf65c36456c5d2b79fd8e50a52a27c5"
+    },
+    {
+      "path": "scripts/curriculum.py",
+      "bytes": 99380,
+      "sha256": "123d80c80832f45093e54753724e8b1fc7f3e7865d1937cc8e2241ec0f848345"
+    },
+    {
+      "path": "scripts/inventory-sources.py",
+      "bytes": 2817,
+      "sha256": "e01ca85f7e33c3651dd3bb35aee07728fc8d0a23d8741e583374d906fdc22581"
+    },
+    {
+      "path": "tests/app.test.cjs",
+      "bytes": 2374,
+      "sha256": "8f12d841a8558c0a97f1241f06edb828b22502bc3952c39f88a8b5e88b3e252f"
+    },
+    {
+      "path": "tests/browser.cjs",
+      "bytes": 6040,
+      "sha256": "ce9bb2768e5f92f35abe59cc35895d44ad8f5390c27b29cedb6599ac579f3297"
+    },
+    {
+      "path": "tests/course.test.cjs",
+      "bytes": 3293,
+      "sha256": "32a2aeaca3c363ad6be0ae7d2c1a1b1243bd494b902ed9b3286c5dd403a3ea38"
+    },
+    {
+      "path": "tests/model.test.mjs",
+      "bytes": 1346,
+      "sha256": "fb60079c3f4f1c9252793bc9c4a0f2707687d85336712841bba7cf54d25fb691"
+    }
+  ]
+}

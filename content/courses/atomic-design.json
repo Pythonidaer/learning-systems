@@ -1,0 +1,1023 @@
+{
+  "schemaVersion": 1,
+  "id": "atomic-design-chapter-1-v1",
+  "title": "Atomic Design",
+  "description": "Learn interface design systems through explanations, original worked examples, and guided practice. Covers the subjects of Atomic Design Chapter 1.",
+  "sections": [
+    {
+      "id": "course-start",
+      "type": "section",
+      "title": "Start here",
+      "children": [
+        {
+          "id": "course-overview",
+          "type": "slides",
+          "title": "What you will learn",
+          "slides": [
+            {
+              "id": "overview-outcome",
+              "title": "Understand how an interface system works",
+              "body": "Learn to identify reusable interface needs, distinguish types of design guidance, and explain the practical benefits and costs of a shared system.\n\nThe lessons teach these ideas directly through original explanations and a fictional workshop-booking project. You can complete the learning path without opening external reading.\n\nThe original book is credited in Optional references. This course summarizes its themes; it does not reproduce every passage, quotation, image, or historical example."
+            },
+            {
+              "id": "overview-steps",
+              "title": "Learn, inspect an example, then apply it",
+              "body": "Each subsection explains an idea, shows it in a concrete situation, and offers an exercise with a worked direction for checking your answer.\n\nUse the outline to move between subsections. Your lesson notes and completion are saved in this browser. Read all slides in a lesson to enable its completion button.\n\nThe chapter check tests selected concepts. A completion mark records that you finished the lesson; it does not establish mastery."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "type": "section",
+      "title": "1 Designing Systems",
+      "children": [
+        {
+          "id": "ch1-group-1",
+          "type": "section",
+          "title": "Our paginated past",
+          "children": [
+            {
+              "id": "ch1-lesson-1",
+              "type": "slides",
+              "title": "Pages and project scope",
+              "slides": [
+                {
+                  "id": "ch1-lesson-1-explanation",
+                  "title": "Estimate the interface work",
+                  "body": "A page is a useful destination for readers, but an unreliable unit of engineering effort. A page can contain one paragraph or a complete purchasing workflow.\n\nEstimate the work by identifying content types, repeated layouts, interactive components, states, and external dependencies. Distinguish the effort to create a shared pattern from the effort to populate another instance."
+                },
+                {
+                  "id": "ch1-pages-language",
+                  "title": "Why we still call them pages",
+                  "body": "Books and documents gave the early web a familiar vocabulary. A page, a bookmark, and a table of contents describe recognizable ways to find and navigate information.\n\nThat language can help readers while shaping how a team scopes work. A destination called a page may contain several interacting systems.\n\nKeep the useful navigation metaphor. When planning implementation, inspect the content, behavior, and dependencies behind the destination."
+                },
+                {
+                  "id": "ch1-lesson-1-example",
+                  "title": "Two screens, different requirements",
+                  "body": "**Original example: a community events website**\n\nAn event description needs a title, date, venue, and registration link. A booking screen also needs availability, input validation, payment handling, loading feedback, and recovery from failure.\n\nTen event descriptions may share one implementation. One booking screen can require more work than all ten. Count the distinct requirements before estimating delivery."
+                },
+                {
+                  "id": "ch1-lesson-1-practice",
+                  "title": "Apply it: Pages and project scope",
+                  "body": "**Practice**\n\nCompare a contact screen with a checkout screen. List the inputs, states, services, and error paths each needs.\n\n**Self-check**\n\nEstimate work from those requirements. Record which pieces can be reused across both screens.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ch1-group-2",
+          "type": "section",
+          "title": "Tearing up the page",
+          "children": [
+            {
+              "id": "ch1-lesson-2",
+              "type": "slides",
+              "title": "Modularity and device diversity",
+              "slides": [
+                {
+                  "id": "ch1-lesson-2-explanation",
+                  "title": "Separate a system into useful parts",
+                  "body": "Modularity means dividing a larger system into parts with clear responsibilities and agreed ways to work together. A useful module can be understood, changed, and reused without understanding every detail of the product.\n\nOn the web, screen size is only one variable. Input method, browser capability, connection quality, text size, and content length also affect whether an interface works."
+                },
+                {
+                  "id": "ch1-modularity-background",
+                  "title": "Modularity has a longer history",
+                  "body": "Interchangeable manufactured parts and modular software illustrate a shared idea: define the parts and their connections so work can be repeated and maintained.\n\nIn software, **separation of concerns** keeps different responsibilities understandable. The **single responsibility principle** encourages a module to have a coherent reason to change.\n\nThese ideas help with interfaces, but a visual resemblance alone does not establish a useful component boundary. Check whether the purpose, behavior, and reasons for change also belong together."
+                },
+                {
+                  "id": "ch1-lesson-2-example",
+                  "title": "Reuse the purpose; adapt the presentation",
+                  "body": "**Original example: event navigation**\n\nThe same destinations can appear in a horizontal navigation bar on a wide screen and a disclosure on a narrow screen. Labels, destinations, and current-page meaning stay consistent.\n\nThe layout and controls change to fit the context. Reusing a pattern does not require making every screen arrangement identical. Test the underlying task in each supported context."
+                },
+                {
+                  "id": "ch1-lesson-2-practice",
+                  "title": "Apply it: Modularity and device diversity",
+                  "body": "**Practice**\n\nInspect a navigation pattern at narrow and wide widths. Write down what stays shared and what changes.\n\n**Self-check**\n\nKeep the same labels and destinations; adapt layout and interaction to available space.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-3",
+              "type": "slides",
+              "title": "A manageable strategy",
+              "slides": [
+                {
+                  "id": "ch1-lesson-3-explanation",
+                  "title": "Improve a product in manageable releases",
+                  "body": "A large redesign can change many familiar behaviors at once. People must relearn the interface, and the team may struggle to discover which change caused a problem.\n\nSmaller releases make a change easier to observe, discuss, and revise. They still require a strategy: otherwise, many isolated fixes can produce an inconsistent product."
+                },
+                {
+                  "id": "ch1-lesson-3-example",
+                  "title": "Keep the scope small and measurable",
+                  "body": "**Original example: event registration**\n\nFirst improve the date labels in the existing form. Then test whether people choose the intended event. Next address the confirmation message.\n\nFor each release, record the problem, affected pattern, expected result, and recovery plan. A new visual treatment alone does not fix unclear ownership, duplicated code, or a release process that prevents improvements."
+                },
+                {
+                  "id": "ch1-lesson-3-practice",
+                  "title": "Apply it: A manageable strategy",
+                  "body": "**Practice**\n\nChoose one frustrating form in an existing project. Propose a change that can ship independently.\n\n**Self-check**\n\nState how you will measure success and reverse the change if it causes problems.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-4",
+              "type": "slides",
+              "title": "An iterative process",
+              "slides": [
+                {
+                  "id": "ch1-lesson-4-explanation",
+                  "title": "Make iteration a team behavior",
+                  "body": "Iteration is a cycle: build something usable, collect evidence, revise the decision, and repeat. A shorter deadline alone does not create that cycle.\n\nBring content, design, engineering, and testing into the conversation while changes are still inexpensive. A working browser example can expose issues that separate documents miss."
+                },
+                {
+                  "id": "ch1-iteration-methods",
+                  "title": "A delivery framework is a specific commitment",
+                  "body": "Agile methods include explicit principles and practices. A team saying it wants to be more flexible has not necessarily adopted a particular method.\n\nDescribe what the team actually does: who reviews the work, how feedback reaches the next iteration, and how releases are planned.\n\nA **minimum viable product** tests a focused product assumption with a usable initial scope. It still needs the quality necessary for that task. A reduced scope does not excuse a broken primary journey."
+                },
+                {
+                  "id": "ch1-lesson-4-example",
+                  "title": "Review a slice of the real task",
+                  "body": "**Original example: choosing an event**\n\nA writer checks the date wording. A designer checks hierarchy. A developer checks available data and interaction states. A tester checks keyboard use and invalid selections.\n\nThey review the same small working form before building the whole booking journey. The team can borrow iterative practices without claiming to follow a particular formal delivery framework."
+                },
+                {
+                  "id": "ch1-lesson-4-practice",
+                  "title": "Apply it: An iterative process",
+                  "body": "**Practice**\n\nPlan a short review involving content, design, and development before a component is finished.\n\n**Self-check**\n\nBring a working example, unresolved questions, and one decision that the group can make.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-5",
+              "type": "slides",
+              "title": "Modularizing content: I’m on Team Chunk",
+              "slides": [
+                {
+                  "id": "ch1-lesson-5-explanation",
+                  "title": "Store content with meaningful structure",
+                  "body": "Structured content separates information into fields that describe its meaning: event title, start time, location, and booking status. Presentation code decides how to display those fields.\n\nA single formatted text block makes information harder to rearrange, validate, or reuse. Structure helps only when the fields match real content needs; splitting every sentence into an arbitrary field creates different problems."
+                },
+                {
+                  "id": "ch1-lesson-5-example",
+                  "title": "One event record, two presentations",
+                  "body": "**Original example**\n\n```json\n{\n  \"title\": \"Community print workshop\",\n  \"startsAt\": \"2026-11-14T14:00:00-05:00\",\n  \"venue\": \"Main studio\",\n  \"bookingStatus\": \"open\"\n}\n```\n\nA listing can show title and date; a detail view can include location and booking information. Store the date as data, then format it appropriately for each presentation. The underlying event remains the same."
+                },
+                {
+                  "id": "ch1-lesson-5-practice",
+                  "title": "Apply it: Modularizing content: I’m on Team Chunk",
+                  "body": "**Practice**\n\nDefine an event as data: title, start time, venue, summary, and registration URL. Show the same record in a listing and detail view.\n\n**Self-check**\n\nKeep formatting out of the stored title and preserve meaningful field names.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-6",
+              "type": "slides",
+              "title": "Classy code",
+              "slides": [
+                {
+                  "id": "ch1-lesson-6-explanation",
+                  "title": "Give code clear responsibilities",
+                  "body": "A reusable component needs a clear purpose, explicit inputs, and understandable behavior. Separation of concerns helps prevent unrelated changes from interfering with one another.\n\nCSS also needs boundaries. A rule that targets every button inside every section can create accidental dependencies. Naming and architecture conventions make those dependencies easier to see and control."
+                },
+                {
+                  "id": "ch1-css-approaches",
+                  "title": "Three approaches to organizing CSS",
+                  "body": "**OOCSS** encourages reusable visual structures and separating structure from surface treatment.\n\n**SMACSS** categorizes rules, including base, layout, module, state, and theme concerns.\n\n**BEM** names blocks, their elements, and explicit modifiers to make relationships visible.\n\nThese approaches address overlapping maintenance problems through different conventions. Learn the conventions used by your project before mixing approaches. Consistent names can help contributors understand a rule; they do not by themselves guarantee good component boundaries."
+                },
+                {
+                  "id": "ch1-lesson-6-example",
+                  "title": "Make a variation deliberate",
+                  "body": "**Original React example**\n\n```jsx\n<Button variant=\"primary\" disabled={isSubmitting}>\n  Reserve a place\n</Button>\n```\n\nThe shared component owns the button’s base appearance and interaction states. The booking feature decides when submission is allowed.\n\nA named variant describes an intentional difference. Copying the component and changing a few styles creates a second implementation that the team must maintain separately. Reuse still needs judgment when responsibilities genuinely differ."
+                },
+                {
+                  "id": "ch1-lesson-6-practice",
+                  "title": "Apply it: Classy code",
+                  "body": "**Practice**\n\nFind repeated button CSS in a project. Propose a shared base and explicit variants.\n\n**Self-check**\n\nExplain which rules are shared, which are contextual, and how you will avoid changing unrelated controls.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-7",
+              "type": "slides",
+              "title": "Visually repaired",
+              "slides": [
+                {
+                  "id": "ch1-lesson-7-explanation",
+                  "title": "Explore visual decisions before full layouts",
+                  "body": "A visual direction includes typography, color, contrast, texture, and the treatment of interface elements. These decisions can be discussed before every screen is designed.\n\nA style tile collects representative visual choices. An element collage explores combinations of interface fragments. Neither artifact needs to predict every possible page layout."
+                },
+                {
+                  "id": "ch1-lesson-7-example",
+                  "title": "Test a small visual sample",
+                  "body": "**Original example: a workshop booking service**\n\nShow an event heading, a paragraph, a link, a form label, and a button together. Use realistic wording and include an error message.\n\nCompare legibility, emphasis, and the feeling of the combination. Then try the choices in a browser. A static sample helps establish direction; it cannot prove responsive behavior, keyboard usability, or how long content will fit."
+                },
+                {
+                  "id": "ch1-lesson-7-practice",
+                  "title": "Apply it: Visually repaired",
+                  "body": "**Practice**\n\nMake a small style tile with a heading, paragraph, link, button, and two colors.\n\n**Self-check**\n\nExplain the intended mood and check that your choices also work in a narrow layout.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-systematic-ui",
+              "type": "slides",
+              "title": "Systematic UI design",
+              "slides": [
+                {
+                  "id": "ch1-systematic-ui-explanation",
+                  "title": "Define relationships between visual choices",
+                  "body": "Systematic UI design connects individual choices through rules. A type scale relates headings to body text; a spacing scale relates labels, controls, sections, and page regions.\n\nA system also describes exceptions. A warning may need emphasis that a routine status does not. Document the reason so an exception does not become an unexplained new default."
+                },
+                {
+                  "id": "ch1-systematic-ui-example",
+                  "title": "Use rules across different layouts",
+                  "body": "**Original example: this LMS**\n\nThe outline, lesson, and report have different jobs. They can still share control sizes, focus indicators, typography, and spacing conventions.\n\nChanging the column arrangement for a phone should preserve those relationships. Check real headings, long labels, and enlarged text. A shared set of values is useful when it supports the task across screens."
+                },
+                {
+                  "id": "ch1-systematic-ui-practice",
+                  "title": "Apply it: Systematic UI design",
+                  "body": "**Practice**\n\nChoose three screens from your project. Identify shared decisions for headings, spacing, links, and controls.\n\n**Self-check**\n\nDocument one rule and one justified exception. Check both on a narrow and a wide screen."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ch1-group-3",
+          "type": "section",
+          "title": "UI frameworks",
+          "children": [
+            {
+              "id": "ch1-lesson-8",
+              "type": "slides",
+              "title": "Frameworks as toolkits",
+              "slides": [
+                {
+                  "id": "ch1-lesson-8-explanation",
+                  "title": "Understand what a framework supplies",
+                  "body": "A UI framework may provide layout utilities, styled elements, interactive widgets, and documentation. These starting points can reduce repeated implementation work and help a team prototype quickly.\n\nCheck the particular toolkit: a stylesheet and a fully interactive component library provide different capabilities. The application still needs appropriate content, integration, and testing."
+                },
+                {
+                  "id": "ch1-lesson-8-example",
+                  "title": "Inspect the supplied behavior",
+                  "body": "**Original example: an event-selection dialog**\n\nA component library might supply focus handling, Escape-key dismissal, and an accessible name mechanism. Your application must supply the event information, selection rules, and useful error feedback.\n\nVerify the implementation instead of assuming every framework control is accessible or suitable. Community examples can help, but they do not establish that your particular implementation works."
+                },
+                {
+                  "id": "ch1-lesson-8-practice",
+                  "title": "Apply it: Frameworks as toolkits",
+                  "body": "**Practice**\n\nChoose a dropdown from a framework you know. List the behavior it provides and the work your product still requires.\n\n**Self-check**\n\nInclude keyboard behavior, content, visual fit, testing, and maintenance in your comparison.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-9",
+              "type": "slides",
+              "title": "Trouble in framework paradise",
+              "slides": [
+                {
+                  "id": "ch1-lesson-9-explanation",
+                  "title": "Evaluate the cost of framework assumptions",
+                  "body": "A framework makes decisions about markup, names, appearance, interactions, and supported use cases. Those decisions save effort when they fit your project.\n\nThe cost grows when the team repeatedly overrides defaults, ships unused assets, or maintains workarounds. A framework can also leave important product-specific needs unresolved."
+                },
+                {
+                  "id": "ch1-lesson-9-example",
+                  "title": "Compare the whole implementation cost",
+                  "body": "**Original decision example**\n\n| Question | Evidence to collect |\n| --- | --- |\n| Does it fit? | Build one realistic component |\n| What needs changing? | List overrides and missing states |\n| What reaches users? | Inspect delivered assets |\n| Who maintains it? | Check team knowledge and update work |\n\nChoose from that evidence. Popularity alone cannot tell you whether the toolkit suits the product."
+                },
+                {
+                  "id": "ch1-lesson-9-practice",
+                  "title": "Apply it: Trouble in framework paradise",
+                  "body": "**Practice**\n\nCreate a decision table comparing a framework component with a custom one for a specific product.\n\n**Self-check**\n\nConsider customization effort, unused code, team familiarity, accessibility, and ongoing updates.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-10",
+              "type": "slides",
+              "title": "A toolkit for your project",
+              "slides": [
+                {
+                  "id": "ch1-lesson-10-explanation",
+                  "title": "Build a collection around actual needs",
+                  "body": "A product can develop its own reusable toolkit from patterns already needed in real screens. Begin with recurring problems and document the solutions the team agrees to support.\n\nThe toolkit can use an external library underneath. The important decision is which conventions the product exposes to its contributors and users."
+                },
+                {
+                  "id": "ch1-lesson-10-example",
+                  "title": "Start with a real pattern inventory",
+                  "body": "**Original example: event pages**\n\nInspect event listings, booking, and confirmation. You find repeated buttons, date displays, form messages, and venue summaries.\n\nChoose one stable pattern first. Give it a meaningful name, define its states, and show it in context. Avoid adding speculative components simply to make the library look complete. Expand when another verified need appears."
+                },
+                {
+                  "id": "ch1-lesson-10-practice",
+                  "title": "Apply it: A toolkit for your project",
+                  "body": "**Practice**\n\nSelect three recurring patterns in your app. Define a shared vocabulary for them.\n\n**Self-check**\n\nUse names the whole team understands and describe the purpose of each pattern.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ch1-group-4",
+          "type": "section",
+          "title": "Design systems save the day",
+          "children": [
+            {
+              "id": "ch1-lesson-11",
+              "type": "slides",
+              "title": "Style guides in a larger system",
+              "slides": [
+                {
+                  "id": "ch1-lesson-11-explanation",
+                  "title": "Connect the different kinds of guidance",
+                  "body": "A design system combines reusable decisions, implementation, documentation, and ways of maintaining them. A style guide documents conventions; a pattern library organizes interface examples.\n\nDifferent guides answer different questions. Brand guidance, editorial guidance, design principles, and code conventions should support one another without becoming an undifferentiated document."
+                },
+                {
+                  "id": "ch1-lesson-11-example",
+                  "title": "Find the appropriate guide",
+                  "body": "**Original example: a booking button**\n\n| Decision | Relevant guidance |\n| --- | --- |\n| Which approved colors? | Brand identity |\n| How prominent should it be? | Design language |\n| What should the label say? | Writing and tone |\n| How is it implemented? | Component and code guidance |\n\nOne component can involve several disciplines. Linking their guidance helps contributors make a coherent decision."
+                },
+                {
+                  "id": "ch1-lesson-11-practice",
+                  "title": "Apply it: Style guides in a larger system",
+                  "body": "**Practice**\n\nWrite a short introduction for your project’s guide, naming its audience and purpose.\n\n**Self-check**\n\nA new teammate should understand what it covers, where to start, and whom to ask.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-12",
+              "type": "slides",
+              "title": "Brand identity",
+              "slides": [
+                {
+                  "id": "ch1-lesson-12-explanation",
+                  "title": "Document a recognizable identity",
+                  "body": "Brand identity guidance describes approved assets and how to use them: logos, colors, typography, and other identifying materials.\n\nUseful guidance includes constraints. A logo needs enough space and contrast to remain recognizable. A color palette needs an explanation of which combinations suit which purposes."
+                },
+                {
+                  "id": "ch1-lesson-12-example",
+                  "title": "Turn an asset into usable guidance",
+                  "body": "**Original example: a fictional workshop service**\n\nA contributor receives the logo but does not know whether to stretch it, place it on a photograph, or change its color.\n\nA useful entry supplies approved files, minimum sizes, clear-space guidance, suitable backgrounds, and examples of misuse. It also names a contact for exceptions. An asset folder alone does not explain how to use the assets consistently."
+                },
+                {
+                  "id": "ch1-lesson-12-practice",
+                  "title": "Apply it: Brand identity",
+                  "body": "**Practice**\n\nDraft guidance for a logo, a color, and a typeface.\n\n**Self-check**\n\nInclude an approved use and a misuse for each, with reasons.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-13",
+              "type": "slides",
+              "title": "Design language",
+              "slides": [
+                {
+                  "id": "ch1-lesson-13-explanation",
+                  "title": "Use principles to guide design decisions",
+                  "body": "A design language expresses the overall approach to an interface: how it communicates hierarchy, motion, density, and interaction. It connects broad principles to repeatable choices.\n\nA principle is useful when it helps resolve a real decision. A vague adjective such as modern leaves contributors to make incompatible interpretations."
+                },
+                {
+                  "id": "ch1-lesson-13-example",
+                  "title": "Translate a principle into behavior",
+                  "body": "**Original example: a note-taking app**\n\nPrinciple: keep writing easy to resume.\n\nPossible consequences: preserve the draft when navigation changes, show saving status near the editor, and avoid interrupting typing with optional prompts.\n\nThose decisions express the principle in observable behavior. A product’s visual language can evolve while its identity remains recognizable. Record the reasoning so future changes can be evaluated against the same purpose."
+                },
+                {
+                  "id": "ch1-lesson-13-practice",
+                  "title": "Apply it: Design language",
+                  "body": "**Practice**\n\nChoose two principles for a note-taking app and show how each affects one component.\n\n**Self-check**\n\nMake each principle specific enough to settle a design disagreement.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-14",
+              "type": "slides",
+              "title": "Voice and tone",
+              "slides": [
+                {
+                  "id": "ch1-lesson-14-explanation",
+                  "title": "Keep voice consistent; adapt tone",
+                  "body": "Voice is the product’s recognizable way of communicating. Tone adjusts the expression to the situation and the task. A routine success and a payment failure need different treatment.\n\nTone should preserve accurate information. Warmth cannot replace a clear explanation of what happened or what the person can do next."
+                },
+                {
+                  "id": "ch1-lesson-14-example",
+                  "title": "Match the wording to the actual state",
+                  "body": "**Original examples**\n\nConfirmed booking: “Your place is reserved. We sent the details to your email.” Use this only when both actions are confirmed.\n\nFailed payment: “The payment was not completed. Your place is not reserved. Try another payment method.” Use this only when those effects and the recovery option are known.\n\nBoth can share a direct, respectful voice. The failure message uses quieter wording and gives the consequence and next action."
+                },
+                {
+                  "id": "ch1-lesson-14-practice",
+                  "title": "Apply it: Voice and tone",
+                  "body": "**Practice**\n\nWrite a success message and a failed-payment message for the same product.\n\n**Self-check**\n\nKeep the product’s character consistent while making the error clear, calm, and actionable.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-15",
+              "type": "slides",
+              "title": "Writing",
+              "slides": [
+                {
+                  "id": "ch1-lesson-15-explanation",
+                  "title": "Define editorial conventions contributors can apply",
+                  "body": "Writing guidance covers mechanics and recurring choices: spelling, punctuation, capitalization, dates, labels, and terminology. It reduces avoidable variation when several people publish content.\n\nPrioritize decisions contributors actually encounter. A short rule with an example is often easier to apply than an unexplained preference."
+                },
+                {
+                  "id": "ch1-lesson-15-example",
+                  "title": "Write a rule with a useful example",
+                  "body": "**Original example: date labels**\n\nRule: use month names where an all-numeric date could be ambiguous.\n\nBefore: “Booking closes 11/12.”\n\nAfter: “Booking closes December 11.” Include the year, time, and time zone when they affect the decision.\n\nThe rule should explain the reader’s problem and preserve necessary detail. A consistent style is useful only if the resulting information is understandable and accurate."
+                },
+                {
+                  "id": "ch1-lesson-15-practice",
+                  "title": "Apply it: Writing",
+                  "body": "**Practice**\n\nCreate five writing rules for your app, each with a before-and-after example.\n\n**Self-check**\n\nCover labels, dates, errors, capitalization, and instructions.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-16",
+              "type": "slides",
+              "title": "Code style guides",
+              "slides": [
+                {
+                  "id": "ch1-lesson-16-explanation",
+                  "title": "Agree on how the team writes code",
+                  "body": "A code style guide establishes conventions for a shared codebase: naming, formatting, organization, and common implementation patterns. It helps contributors review changes without renegotiating every small choice.\n\nSeparate conventions that tools can enforce from decisions that require judgment. Automated formatting does not establish that a component has a clear responsibility."
+                },
+                {
+                  "id": "ch1-lesson-16-example",
+                  "title": "Split automation from review",
+                  "body": "**Original React example**\n\nA formatter can enforce indentation. A linter can detect some invalid or suspicious code. A reviewer still needs to examine whether component inputs are understandable and whether an abstraction fits the problem.\n\nDocument a naming example, a component boundary example, and the checks contributors should run. Include the reason for important conventions so the guide remains understandable as the project evolves."
+                },
+                {
+                  "id": "ch1-lesson-16-practice",
+                  "title": "Apply it: Code style guides",
+                  "body": "**Practice**\n\nDocument naming, formatting, and component organization for a small React project.\n\n**Self-check**\n\nDistinguish an automated formatting check from a judgment that requires review.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ch1-group-5",
+          "type": "section",
+          "title": "Pattern Libraries",
+          "children": [
+            {
+              "id": "ch1-lesson-17",
+              "type": "slides",
+              "title": "A home for interface patterns",
+              "slides": [
+                {
+                  "id": "ch1-lesson-17-explanation",
+                  "title": "Document a pattern as a usable solution",
+                  "body": "A pattern library gives people a place to discover interface solutions and learn how to use them. A screenshot shows appearance; an implemented example can also expose states and behavior.\n\nA useful entry answers what the pattern does, when to use it, how it behaves, and which constraints matter."
+                },
+                {
+                  "id": "ch1-lesson-17-example",
+                  "title": "Describe a form message completely",
+                  "body": "**Original component entry**\n\nPurpose: explain a problem with a submitted value.\n\nUsage: place the message next to the relevant input and connect it programmatically. Provide an error summary when needed for the form.\n\nStates: hidden before validation; visible when the field is invalid; updated when the issue changes.\n\nExamples: missing date and unavailable date. Add keyboard and screen-reader checks, implementation details, ownership, and consuming screens."
+                },
+                {
+                  "id": "ch1-lesson-17-practice",
+                  "title": "Apply it: A home for interface patterns",
+                  "body": "**Practice**\n\nDocument one existing component using purpose, states, usage guidance, and examples.\n\n**Self-check**\n\nInclude a real screen where it appears and a case where another pattern is preferable.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ch1-group-6",
+          "type": "section",
+          "title": "Style guide benefits",
+          "children": [
+            {
+              "id": "ch1-lesson-18",
+              "type": "slides",
+              "title": "Consistently awesome",
+              "slides": [
+                {
+                  "id": "ch1-lesson-18-explanation",
+                  "title": "Make familiar behavior recognizable",
+                  "body": "Consistency lets people transfer what they learned in one part of an interface to another. Similar tasks should use understandable, recognizable patterns.\n\nConsistency does not require treating different tasks as identical. A destructive action needs a distinction that an ordinary navigation action may not need."
+                },
+                {
+                  "id": "ch1-lesson-18-example",
+                  "title": "Check meaning as well as appearance",
+                  "body": "**Original example: reservation actions**\n\nTwo booking forms use different labels for the same action: one says “Send,” the other says “Reserve a place.” The clearer, consistent label helps people anticipate the outcome.\n\nNow compare “Cancel reservation.” That action has a different consequence and needs an appropriate treatment. Review labels, behavior, states, and placement together; matching colors alone cannot establish consistency."
+                },
+                {
+                  "id": "ch1-lesson-18-practice",
+                  "title": "Apply it: Consistently awesome",
+                  "body": "**Practice**\n\nFind two controls that perform the same task but look different. Propose a consistent treatment.\n\n**Self-check**\n\nCheck that any remaining difference reflects a meaningful difference in behavior.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-19",
+              "type": "slides",
+              "title": "A shared vocabulary",
+              "slides": [
+                {
+                  "id": "ch1-lesson-19-explanation",
+                  "title": "Agree on names across disciplines",
+                  "body": "A shared vocabulary lets contributors discuss the same thing without repeatedly translating between design, content, code, and issue descriptions.\n\nNames should distinguish meaningful objects. If every region is called a card, the team may still misunderstand which pattern someone intends."
+                },
+                {
+                  "id": "ch1-lesson-19-example",
+                  "title": "Connect the name to a purpose",
+                  "body": "**Original example**\n\nOne person says “event card,” another says “listing item,” and the code calls it “promo box.” Decide whether these describe the same pattern.\n\nIf so, agree on a name such as EventSummary and document its purpose. If they represent different behavior, document the distinction. Use those terms in component names, library entries, and review comments. Changing vocabulary needs the same communication as other shared conventions."
+                },
+                {
+                  "id": "ch1-lesson-19-practice",
+                  "title": "Apply it: A shared vocabulary",
+                  "body": "**Practice**\n\nAsk a designer and developer what they call the same three interface regions.\n\n**Self-check**\n\nAgree on names and use them in documentation, code, and issue titles.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-20",
+              "type": "slides",
+              "title": "Education",
+              "slides": [
+                {
+                  "id": "ch1-lesson-20-explanation",
+                  "title": "Use the library to explain design decisions",
+                  "body": "A pattern library can teach contributors and stakeholders how an interface is assembled. Concrete examples make reuse and constraints easier to discuss than abstract assertions about consistency.\n\nEducation also includes showing when a request warrants a new pattern. Reuse should be supported by a reasoned comparison."
+                },
+                {
+                  "id": "ch1-lesson-20-example",
+                  "title": "Respond to a request for an exception",
+                  "body": "**Original example: a featured workshop**\n\nA stakeholder requests a unique registration form for one event. Show the existing form and identify what the new event actually requires.\n\nIf only the title and date differ, existing content fields may be enough. If eligibility introduces a new interaction, that needs design work. Explain the user need, the supported pattern, and the evidence that would justify a variation."
+                },
+                {
+                  "id": "ch1-lesson-20-practice",
+                  "title": "Apply it: Education",
+                  "body": "**Practice**\n\nShow two screens assembled from the same documented patterns.\n\n**Self-check**\n\nExplain what is reused and why a requested exception would require review.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-21",
+              "type": "slides",
+              "title": "An empathetic workflow",
+              "slides": [
+                {
+                  "id": "ch1-lesson-21-explanation",
+                  "title": "Make room for different contributors’ concerns",
+                  "body": "A shared component affects more than its visual appearance. Writers need suitable content, engineers need reliable contracts, and people using assistive technology need understandable behavior.\n\nDocumentation gives these concerns a common home. It is most useful when contributors can find the practical implications for their work."
+                },
+                {
+                  "id": "ch1-lesson-21-example",
+                  "title": "Review a dialog from several perspectives",
+                  "body": "**Original example: cancel a booking**\n\nContent: explain whether cancellation is reversible.\n\nDesign: distinguish the safe and destructive choices.\n\nEngineering: handle a request that fails or is submitted twice.\n\nAccessibility: name the dialog and manage focus appropriately.\n\nResolve these concerns together. A visually polished example with missing consequences or broken focus behavior is an incomplete pattern."
+                },
+                {
+                  "id": "ch1-lesson-21-practice",
+                  "title": "Apply it: An empathetic workflow",
+                  "body": "**Practice**\n\nAdd content, accessibility, design, and engineering notes to one component.\n\n**Self-check**\n\nEach note should help another discipline make a practical decision.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-22",
+              "type": "slides",
+              "title": "Testing, testing, 1-2-3",
+              "slides": [
+                {
+                  "id": "ch1-lesson-22-explanation",
+                  "title": "Test components alone and in context",
+                  "body": "An isolated example narrows the number of variables when diagnosing a failure. You can inspect an input’s states without the entire application obscuring the cause.\n\nIntegration checks remain necessary. Surrounding styles, real content, and interactions between components can create failures that an isolated example does not reveal."
+                },
+                {
+                  "id": "ch1-lesson-22-example",
+                  "title": "Use a state and context matrix",
+                  "body": "**Original example: a date field**\n\n| Isolated states | Integrated contexts |\n| --- | --- |\n| Empty and filled | A short and a long form |\n| Invalid and disabled | Narrow and wide layouts |\n| Long labels and messages | Enlarged text and keyboard use |\n\nIf the isolated field works but the booking form clips its message, inspect the surrounding layout. Record the finding in the shared example so it can be checked again."
+                },
+                {
+                  "id": "ch1-lesson-22-practice",
+                  "title": "Apply it: Testing, testing, 1-2-3",
+                  "body": "**Practice**\n\nMake a test matrix for a text input: empty, filled, invalid, disabled, and long content.\n\n**Self-check**\n\nTest the component alone and in a real form; surrounding layout can introduce additional failures.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-23",
+              "type": "slides",
+              "title": "Speed",
+              "slides": [
+                {
+                  "id": "ch1-lesson-23-explanation",
+                  "title": "Understand where reuse saves effort",
+                  "body": "Creating a reliable shared component takes initial work: design, implementation, examples, documentation, and review. Reusing it can reduce repeated work in later features.\n\nThe benefit depends on actual adoption and suitability. A component that needs major changes for every use may have the wrong boundary."
+                },
+                {
+                  "id": "ch1-lesson-23-example",
+                  "title": "Include the whole cost in the comparison",
+                  "body": "**Original example: adding a second booking form**\n\nWith a suitable shared field pattern, the team can focus on the new form’s content and rules. It still needs integration and usability checks.\n\nCompare that work with creating, testing, and documenting another field implementation. Record real effort rather than inventing a percentage saving. If reuse remains difficult, investigate the component contract and documentation before adding more variants."
+                },
+                {
+                  "id": "ch1-lesson-23-practice",
+                  "title": "Apply it: Speed",
+                  "body": "**Practice**\n\nRecord how long a new pattern takes to create and how long an existing one takes to reuse.\n\n**Self-check**\n\nInclude documentation and review effort so the comparison remains honest.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-24",
+              "type": "slides",
+              "title": "In it for the long haul",
+              "slides": [
+                {
+                  "id": "ch1-lesson-24-explanation",
+                  "title": "Let evidence improve shared decisions",
+                  "body": "A design system is maintained over time. User observations, defects, accessibility findings, and changes in product requirements can all reveal a need to revise a pattern.\n\nA shared component can spread an improvement widely. It can also spread a regression, so changes need information about consumers and compatibility."
+                },
+                {
+                  "id": "ch1-lesson-24-example",
+                  "title": "Plan a controlled improvement",
+                  "body": "**Original example: a longer error message**\n\nTesting shows that a short error label does not explain how to recover. Revise the wording and check all consuming forms for wrapping and relationships to inputs.\n\nDocument the reason, identify affected screens, and check the revised behavior. A future visual redesign may change the styling while keeping useful content structures and interaction responsibilities."
+                },
+                {
+                  "id": "ch1-lesson-24-practice",
+                  "title": "Apply it: In it for the long haul",
+                  "body": "**Practice**\n\nChoose a component improvement suggested by user feedback.\n\n**Self-check**\n\nDescribe the change, affected screens, migration plan, and evidence you will collect afterward.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ch1-group-7",
+          "type": "section",
+          "title": "Style guide challenges",
+          "children": [
+            {
+              "id": "ch1-lesson-25",
+              "type": "slides",
+              "title": "The hard sell",
+              "slides": [
+                {
+                  "id": "ch1-lesson-25-explanation",
+                  "title": "Explain the investment through a real problem",
+                  "body": "Stakeholders need to understand what a shared system will help the organization do. General promises about consistency rarely explain the immediate tradeoff between delivery work and system work.\n\nStart with an observable problem, propose a bounded improvement, and say how the result will be assessed."
+                },
+                {
+                  "id": "ch1-lesson-25-example",
+                  "title": "Make a small, testable proposal",
+                  "body": "**Original example**\n\nProblem: three booking forms use separate date fields, and fixes must be repeated.\n\nProposal: consolidate one field pattern and document its states as part of the next form update.\n\nEvaluation: inspect whether all three forms adopt it, whether known errors are resolved, and how much migration work remains.\n\nTreat expected benefits as hypotheses until measured. Include the initial implementation and maintenance effort."
+                },
+                {
+                  "id": "ch1-lesson-25-practice",
+                  "title": "Apply it: The hard sell",
+                  "body": "**Practice**\n\nWrite a short proposal for documenting one heavily reused component.\n\n**Self-check**\n\nState the current problem, expected benefit, small initial scope, and how you will judge the result.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-26",
+              "type": "slides",
+              "title": "A matter of time",
+              "slides": [
+                {
+                  "id": "ch1-lesson-26-explanation",
+                  "title": "Plan documentation as delivery work",
+                  "body": "Documentation needs time for writing, examples, review, and corrections. If it has no place in the delivery plan, it is easy to postpone until the implementation is already difficult to explain.\n\nThe initial scope can be small. Useful documentation for one shipped component is more actionable than a large empty library."
+                },
+                {
+                  "id": "ch1-lesson-26-example",
+                  "title": "Put the tasks in the same issue",
+                  "body": "**Original example: a booking status message**\n\nThe implementation issue includes the content states, a working example, usage guidance, and a review of an actual consuming screen.\n\nThe component is ready when that evidence is available and agreed checks pass. Avoid describing the documentation as finished because a heading exists. Reserve time to update it when the next change alters the behavior."
+                },
+                {
+                  "id": "ch1-lesson-26-practice",
+                  "title": "Apply it: A matter of time",
+                  "body": "**Practice**\n\nBreak component documentation into tasks that fit the same issue as implementation.\n\n**Self-check**\n\nAllocate time for examples, review, and maintenance instead of assuming they happen later.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-27",
+              "type": "slides",
+              "title": "Auxiliary Projects",
+              "slides": [
+                {
+                  "id": "ch1-lesson-27-explanation",
+                  "title": "Keep the library connected to the product",
+                  "body": "A separate showcase can become outdated when product changes happen elsewhere. People then stop trusting the library and copy whatever they find in an application screen.\n\nConnect the library to the same implementation and change process where practical. A contribution should update the pattern and its guidance together."
+                },
+                {
+                  "id": "ch1-lesson-27-example",
+                  "title": "Define what a complete change includes",
+                  "body": "**Original example: adding an unavailable state**\n\nUpdate the component implementation, add a working unavailable example, explain the new state, check consuming screens, and publish a change note when consumers need to act.\n\nThe exact tooling can vary. The process should make it difficult to change the product while leaving contradictory documentation behind. Accessibility and responsive behavior belong in that same delivery work."
+                },
+                {
+                  "id": "ch1-lesson-27-practice",
+                  "title": "Apply it: Auxiliary Projects",
+                  "body": "**Practice**\n\nDescribe how a component change moves from implementation to documented release.\n\n**Self-check**\n\nMake documentation and product usage part of the same completion checklist.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-28",
+              "type": "slides",
+              "title": "Maintenance and governance",
+              "slides": [
+                {
+                  "id": "ch1-lesson-28-explanation",
+                  "title": "Define ownership and decision rights",
+                  "body": "Governance explains how shared patterns are proposed, reviewed, changed, and retired. Maintenance keeps their implementation and guidance accurate.\n\nAn owner needs a usable process, not merely a name in a document. Contributors should know where to raise a question and what evidence a proposed change needs."
+                },
+                {
+                  "id": "ch1-lesson-28-example",
+                  "title": "Plan a breaking component change",
+                  "body": "**Original example: changing date inputs**\n\nThe owner records why the current contract is insufficient. Contributors identify consumers, review the proposed contract, test the replacement, and agree on migration steps.\n\nPublish the change and explain who must act. Track remaining consumers before retiring the old interface. A lightweight process can be enough for a small project, provided responsibilities and consequences are clear."
+                },
+                {
+                  "id": "ch1-lesson-28-practice",
+                  "title": "Apply it: Maintenance and governance",
+                  "body": "**Practice**\n\nAssign an owner, review process, and contribution route to one component.\n\n**Self-check**\n\nExplain who can approve a breaking change and how consumers learn about it.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-29",
+              "type": "slides",
+              "title": "Audience confusion",
+              "slides": [
+                {
+                  "id": "ch1-lesson-29-explanation",
+                  "title": "Provide an entry point for each audience",
+                  "body": "Different contributors arrive with different questions. A writer may need approved error wording; a developer may need component inputs; a product manager may need the reason for a constraint.\n\nOrganize guidance so people can answer their question without first understanding every other discipline’s tools."
+                },
+                {
+                  "id": "ch1-lesson-29-example",
+                  "title": "Start with purpose, then provide depth",
+                  "body": "**Original example: a booking form entry**\n\nOpen with its purpose and a working example. Provide clear routes to content rules, design constraints, implementation details, and testing.\n\nUse terms that the intended readers understand and explain unfamiliar ones. Hiding the library in an engineering-only destination can reduce participation even when the content itself is good."
+                },
+                {
+                  "id": "ch1-lesson-29-practice",
+                  "title": "Apply it: Audience confusion",
+                  "body": "**Practice**\n\nWrite an entry sentence for a writer, designer, developer, and product manager.\n\n**Self-check**\n\nLink each role to a useful task without requiring them to understand every technical detail.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-30",
+              "type": "slides",
+              "title": "Style guide structure",
+              "slides": [
+                {
+                  "id": "ch1-lesson-30-explanation",
+                  "title": "Organize guidance around findable tasks",
+                  "body": "A library needs an introduction, understandable categories, and a clear route to useful examples. Contributors should be able to predict where information belongs.\n\nChoose categories that reflect the collection. A small library may need only a few groups; a large one may need search and additional navigation."
+                },
+                {
+                  "id": "ch1-lesson-30-example",
+                  "title": "Test the structure with a concrete question",
+                  "body": "**Original example**\n\nAsk a teammate: “Where would you find guidance for an invalid booking date?” Observe their first choice without coaching.\n\nIf they search under forms but the entry exists only under brand, the organization may not match their task. Revise labels and cross-links based on observed confusion. A polished index does not establish that people can find answers."
+                },
+                {
+                  "id": "ch1-lesson-30-practice",
+                  "title": "Apply it: Style guide structure",
+                  "body": "**Practice**\n\nSketch a library index with categories and a clear starting point.\n\n**Self-check**\n\nTest it by asking someone where they would find error messages and form examples.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-31",
+              "type": "slides",
+              "title": "Lack of context",
+              "slides": [
+                {
+                  "id": "ch1-lesson-31-explanation",
+                  "title": "Show when and where a pattern is used",
+                  "body": "A component example needs context: the user problem it solves, where it appears, supported variants, and limitations. Without that information, a contributor may reuse it in an unsuitable situation.\n\nConsumer information also helps assess the effect of a change. A global component and a single-screen experiment have different reach."
+                },
+                {
+                  "id": "ch1-lesson-31-example",
+                  "title": "Add a usage and impact record",
+                  "body": "**Original example: an event summary**\n\nUsed in: search results and the upcoming-events list.\n\nPurpose: help someone choose an event to inspect.\n\nConstraint: show the date and booking status; avoid placing a complete registration form inside it.\n\nIf its information order changes, inspect both consuming views. Keep the usage record current as new screens adopt the pattern."
+                },
+                {
+                  "id": "ch1-lesson-31-practice",
+                  "title": "Apply it: Lack of context",
+                  "body": "**Practice**\n\nAdd a list of consuming screens and intended constraints to a component entry.\n\n**Self-check**\n\nUse that list to plan regression checks when the component changes.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            },
+            {
+              "id": "ch1-lesson-32",
+              "type": "slides",
+              "title": "Lacking a clear methodology",
+              "slides": [
+                {
+                  "id": "ch1-lesson-32-explanation",
+                  "title": "Give the collection an organizing method",
+                  "body": "A growing collection needs an approach for naming, grouping, relating, and maintaining its parts. Otherwise, contributors struggle to decide whether a proposed solution already exists or where a new one belongs.\n\nThe method should help people work with the product’s actual complexity. A taxonomy that everyone interprets differently will need clearer definitions and examples."
+                },
+                {
+                  "id": "ch1-lesson-32-example",
+                  "title": "Check whether the method supports a contribution",
+                  "body": "**Original example**\n\nA contributor wants to add a venue summary. Can they find related patterns, choose a meaningful name, identify reusable parts, and understand the review route?\n\nIf those steps depend on private knowledge, the methodology is not yet sufficiently documented. Use a real contribution to expose the gaps. The next chapter introduces atomic design’s model; this chapter establishes the problems a model must address."
+                },
+                {
+                  "id": "ch1-lesson-32-practice",
+                  "title": "Apply it: Lacking a clear methodology",
+                  "body": "**Practice**\n\nSort ten patterns from an app into understandable groups.\n\n**Self-check**\n\nExplain how a teammate would add a new pattern and decide where it belongs.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ch1-group-8",
+          "type": "section",
+          "title": "In search of an interface design methodology",
+          "children": [
+            {
+              "id": "ch1-lesson-33",
+              "type": "slides",
+              "title": "Chapter 1 review and practice",
+              "slides": [
+                {
+                  "id": "ch1-lesson-33-explanation",
+                  "title": "Connect the ideas into a working approach",
+                  "body": "The central lesson is to reason about recurring interface needs and the shared decisions behind them. Useful systems connect content, visual design, implementation, documentation, and ongoing responsibility.\n\nA component collection alone is incomplete if people cannot understand its intended use, contribute to it, or keep it accurate. Equally, guidance that never reaches real screens has limited practical value."
+                },
+                {
+                  "id": "ch1-lesson-33-example",
+                  "title": "A small system review",
+                  "body": "**Original worked example: workshop booking**\n\nInventory repeated fields and status messages. Define the event content model. Agree on date terminology and interaction states. Document one field with usage, examples, and checks. Identify its consumers and owner.\n\nThen apply it to a second real form and record what does not fit. This produces evidence for the next improvement. The aim is a useful, maintainable way of working; completing an inventory does not establish that the interface is usable."
+                },
+                {
+                  "id": "ch1-lesson-33-practice",
+                  "title": "Apply it: Chapter 1 review and practice",
+                  "body": "**Practice**\n\nAudit one of your own apps. Identify recurring patterns, inconsistent decisions, missing guidance, and ownership gaps.\n\n**Self-check**\n\nProduce an inventory of five patterns and one complete library entry. Save the audit in your lesson notes. The five-level atomic design model belongs to Chapter 2.\n\nUse the notes below to record your answer. This exercise is self-assessed."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course-references",
+      "type": "section",
+      "title": "Optional references",
+      "children": [
+        {
+          "id": "course-source-notes",
+          "type": "slides",
+          "title": "Sources and course scope",
+          "slides": [
+            {
+              "id": "source-attribution",
+              "title": "Brad Frost’s Atomic Design",
+              "body": "This course’s subject and section sequence draw on Chapter 1, Designing Systems, by Brad Frost.\n\n[Open the original Chapter 1](https://atomicdesign.bradfrost.com/chapter-1/)\n\nThe book retains its original prose, illustrations, quotations, and historical examples. The explanations, workshop-booking examples, and exercises in this LMS are independently authored teaching material. No affiliation or endorsement is implied."
+            },
+            {
+              "id": "source-context",
+              "title": "Historical context and coverage",
+              "body": "The book discusses tools and examples from the period in which it was written. Historical popularity figures and product descriptions are not current recommendations.\n\nThis course covers each Chapter 1 section’s subject, including framework tradeoffs, different guide types, benefits, and organizational challenges. It adds original practical examples rather than reproducing the original examples.\n\nChapter 2’s detailed atomic design model is outside this version. Source links are optional references, not prerequisites."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "passScore": 80,
+    "allowRetakes": true,
+    "unlockAll": true,
+    "requireLessons": true,
+    "brand": "#a65300",
+    "background": "#ffffff",
+    "surface": "#fbfaee",
+    "text": "#110000",
+    "muted": "#615d47",
+    "border": "#d8d5b8",
+    "font": "serif",
+    "headingFont": "system",
+    "radius": 0,
+    "spacing": 32,
+    "contentWidth": 1000,
+    "lineHeight": 1.75
+  },
+  "finalQuiz": {
+    "id": "ch1-review",
+    "type": "quiz",
+    "title": "Chapter 1 knowledge check",
+    "skill": "Design systems foundations",
+    "questions": [
+      {
+        "id": "ch1-q-1",
+        "prompt": "Why can two sites with the same page count require different effort?",
+        "options": [
+          "Their components, states, content, and integrations differ.",
+          "Every page requires identical work.",
+          "Only the number of headings matters."
+        ],
+        "answer": 0,
+        "explanation": "Scope the behavior and reusable parts before estimating."
+      },
+      {
+        "id": "ch1-q-2",
+        "prompt": "Which event record is easiest to reuse?",
+        "options": [
+          "One HTML blob with all styling embedded.",
+          "Separate meaningful fields for title, time, venue, and summary.",
+          "A screenshot of the event page."
+        ],
+        "answer": 1,
+        "explanation": "Structured fields let different views present the same content."
+      },
+      {
+        "id": "ch1-q-3",
+        "prompt": "When choosing a UI framework, what should you assess?",
+        "options": [
+          "Only popularity.",
+          "Only default colors.",
+          "Fit, customization, accessibility, payload, and maintenance."
+        ],
+        "answer": 2,
+        "explanation": "Evaluate the toolkit against the product and team’s requirements."
+      },
+      {
+        "id": "ch1-q-4",
+        "prompt": "Which guide explains how wording changes for a failed payment?",
+        "options": [
+          "Voice and tone guidance.",
+          "Logo clear-space rules.",
+          "A CSS naming convention."
+        ],
+        "answer": 0,
+        "explanation": "Tone should respond to the situation and the reader’s needs."
+      },
+      {
+        "id": "ch1-q-5",
+        "prompt": "What makes a component entry useful during a change?",
+        "options": [
+          "An image without explanation.",
+          "Usage guidance, states, owners, and consuming screens.",
+          "A list of unrelated components."
+        ],
+        "answer": 1,
+        "explanation": "Context helps reviewers understand intent and plan regression checks."
+      },
+      {
+        "id": "ch1-q-6",
+        "prompt": "How can a pattern library remain current?",
+        "options": [
+          "Document it once and never revisit it.",
+          "Keep it separate from releases.",
+          "Give it ownership and update it with product changes."
+        ],
+        "answer": 2,
+        "explanation": "Maintenance belongs in the team’s normal workflow."
+      },
+      {
+        "id": "ch1-q-7",
+        "prompt": "What is a useful first step for a small system?",
+        "options": [
+          "Inventory recurring patterns in real screens.",
+          "Invent every possible component.",
+          "Redesign the whole app before documenting anything."
+        ],
+        "answer": 0,
+        "explanation": "Start with actual needs and improve the collection through use."
+      },
+      {
+        "id": "ch1-q-8",
+        "prompt": "What does component isolation help with?",
+        "options": [
+          "It guarantees the whole product works.",
+          "It helps locate problems; integrated screens still need testing.",
+          "It removes the need for accessibility checks."
+        ],
+        "answer": 1,
+        "explanation": "A component can work alone and fail in a surrounding layout."
+      },
+      {
+        "id": "ch1-q-9",
+        "prompt": "Which choice supports shared understanding?",
+        "options": [
+          "Use unrelated names in code and documentation.",
+          "Let each role invent a private vocabulary.",
+          "Agree on meaningful names across disciplines."
+        ],
+        "answer": 2,
+        "explanation": "Shared vocabulary supports review and collaboration."
+      },
+      {
+        "id": "ch1-q-10",
+        "prompt": "Which artifact explores typography, color, and texture early?",
+        "options": [
+          "A style tile.",
+          "A database migration.",
+          "A release tag."
+        ],
+        "answer": 0,
+        "explanation": "A style tile supports discussion before full page layouts."
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "migration": 10,
+  "repository": "Pythonidaer/interaction-design-lms",
+  "slug": "interaction-design",
+  "title": "Interaction design",
+  "category": "Design",
+  "commit": null,
+  "status": "empty",
+  "coursePath": null
+}

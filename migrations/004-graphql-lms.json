@@ -1,0 +1,10 @@
+{
+  "migration": 4,
+  "repository": "Pythonidaer/graphql-lms",
+  "slug": "graphql",
+  "title": "GraphQL",
+  "category": "Development",
+  "commit": "f78f87ddf7a1e8f14b2a6d2b3c025047e5190a50",
+  "status": "ready",
+  "coursePath": "course.json"
+}

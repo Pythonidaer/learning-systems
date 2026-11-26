@@ -1,0 +1,10 @@
+{
+  "migration": 11,
+  "repository": "Pythonidaer/information-architecture-lms",
+  "slug": "information-architecture",
+  "title": "Information architecture",
+  "category": "Design",
+  "commit": "fced7cc3f180cb0a5a0b98209244fb2513e7bce4",
+  "status": "ready",
+  "coursePath": "course.json"
+}

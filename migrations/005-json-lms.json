@@ -1,0 +1,10 @@
+{
+  "migration": 5,
+  "repository": "Pythonidaer/json-lms",
+  "slug": "json",
+  "title": "JSON",
+  "category": "Development",
+  "commit": "aec788157f35358a1ae20e01bf82ec600219e0de",
+  "status": "ready",
+  "coursePath": "course.json"
+}

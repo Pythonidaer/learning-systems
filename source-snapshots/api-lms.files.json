@@ -1,0 +1,361 @@
+{
+  "repository": "Pythonidaer/api-lms",
+  "commit": "6bef70488acde4645db86fd236bb61ca86238116",
+  "files": [
+    {
+      "path": ".github/workflows/validate.yml",
+      "bytes": 816,
+      "sha256": "99214e7ef5d47843ae24192adc7ccf09188168d2bcb71706d108e489bb5a800a"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 51,
+      "sha256": "3ff06524635fff7a8023957ab3ce1ed92f345585cccb057477710bb1506c8c76"
+    },
+    {
+      "path": "CURSOR_HANDOFF.md",
+      "bytes": 2062,
+      "sha256": "4423548061f805c2d3b808ca4087e328569934f317065af87f7557e6d1a1e38d"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1421,
+      "sha256": "f25072ce9fadf3b0b434657c601e87ca7de8d54dbb5fe6631da66491396ba725"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8499,
+      "sha256": "ae5fd05f3a82f783ca11e0cd3d4083d49dbfc0f39d86f05779e8cece5c74165c"
+    },
+    {
+      "path": "course-stats.json",
+      "bytes": 193,
+      "sha256": "349c2550e74f06f481686967b37ab37dc10b62c6c93e93b1549292ae3274b9b4"
+    },
+    {
+      "path": "course.json",
+      "bytes": 1284253,
+      "sha256": "f6ef7083961a431d43eccea513b4b23778c25f8b14b5afc95b0844597abf359b"
+    },
+    {
+      "path": "docs/source-inventory.json",
+      "bytes": 18780,
+      "sha256": "2611cbf3f1828695c99647f65c684349e7bfc5489786f1102984e0f7f7f56020"
+    },
+    {
+      "path": "docs/sources/mdn/LICENSE.md",
+      "bytes": 23775,
+      "sha256": "97a45d9a5c27c90ad7f058b20a870f11a24717f0eb4585f141948d25b74c4d89"
+    },
+    {
+      "path": "docs/sources/mdn/learn_web_development/extensions/client-side_apis/introduction/index.md",
+      "bytes": 23254,
+      "sha256": "4a64bc2dac8b2eb6e99f36c362a2f894e62d91d29fd18b19b6d3c54abc9a5a0b"
+    },
+    {
+      "path": "docs/sources/mdn/learn_web_development/extensions/client-side_apis/third_party_apis/index.md",
+      "bytes": 22822,
+      "sha256": "c4bb7daf73d1c97d850ebae4cc89c3133845a7969673af4d16fa6774e76da51d"
+    },
+    {
+      "path": "docs/sources/mdn/web/api/abortcontroller/index.md",
+      "bytes": 1682,
+      "sha256": "d84827b90ee4cecc56f10a6c3a0e87802b9dccea1581df80f8010f6fdd8f4e39"
+    },
+    {
+      "path": "docs/sources/mdn/web/api/fetch_api/using_fetch/index.md",
+      "bytes": 25699,
+      "sha256": "d55e01146faefe211a025192a5911eacd166db6bdd853f5084ea6a6150967ab3"
+    },
+    {
+      "path": "docs/sources/mdn/web/api/request/index.md",
+      "bytes": 7064,
+      "sha256": "90ae286cd07b32731076615ce18c318ee3f7679a7916d1f1e97c4411bc42eaad"
+    },
+    {
+      "path": "docs/sources/mdn/web/api/response/index.md",
+      "bytes": 5432,
+      "sha256": "21b350d5b48d0c02fe2c3ffff7cfc472a023e0cc2c378bd04bc3bfdb689077aa"
+    },
+    {
+      "path": "docs/sources/mdn/web/api/server-sent_events/using_server-sent_events/index.md",
+      "bytes": 9432,
+      "sha256": "4554f1148d04f6c6b09a580dafe7883059133d0f9c8dc77765ae690361d98b25"
+    },
+    {
+      "path": "docs/sources/mdn/web/api/websockets_api/index.md",
+      "bytes": 9232,
+      "sha256": "64d027d416c5583e24806ae43ce1e641b233327f7b183f5be5c1767856815106"
+    },
+    {
+      "path": "docs/sources/microsoft/Guidelines.md",
+      "bytes": 1039,
+      "sha256": "47eaeb1a2bfce87187f6f9a7f82e2fa285f6fd800959e7b1c1762cd69b5fca44"
+    },
+    {
+      "path": "docs/sources/microsoft/azure/ConsiderationsForServiceDesign.md",
+      "bytes": 52027,
+      "sha256": "cc850300cec82f1d5d1560bb710c0aafe02f51d308af3453c1c6320bb83f78dd"
+    },
+    {
+      "path": "docs/sources/microsoft/azure/Guidelines.md",
+      "bytes": 108399,
+      "sha256": "30cd7c59c5577af2c37af96965a2c494da9b12198901b6d4814aba2d802f50fd"
+    },
+    {
+      "path": "docs/sources/microsoft/azure/VersioningGuidelines.md",
+      "bytes": 2842,
+      "sha256": "ce2d4a9cd090695114f21e7e2bc3694341a40fec7e7e502ad0f7361a9c79c2f0"
+    },
+    {
+      "path": "docs/sources/microsoft/license.txt",
+      "bytes": 251,
+      "sha256": "e5795f98ce65fbcdb6311f8ae468038bb58d0049d6b913493752aad2099eea04"
+    },
+    {
+      "path": "docs/sources/oai/LICENSE",
+      "bytes": 11345,
+      "sha256": "4948367c65e1ce06690e2cadc6e86fce1a6a6db55ef874ce4b78c0f472ce5f13"
+    },
+    {
+      "path": "docs/sources/oai/versions/3.1.2.md",
+      "bytes": 221889,
+      "sha256": "7e30126d65acad53523f420e522d34edb3717af225aae727e73a522abc227da7"
+    },
+    {
+      "path": "docs/sources/oai/versions/3.2.1.md",
+      "bytes": 298132,
+      "sha256": "01fadb4ce8253fa70b962e1a04cb73c549f2fe98c6311dff2b323cac6e322fad"
+    },
+    {
+      "path": "docs/sources/owasp/LICENSE",
+      "bytes": 15883,
+      "sha256": "9cff5eeb59f0a5f06d7cbe4c2435e7bbbce4edaab1d97b66324104f60a527cb7"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0x00-header.md",
+      "bytes": 363,
+      "sha256": "9e6d55d6531b4b76353d56967b600fb370a777803e05684c8744b7502f0c2e07"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0x00-notice.md",
+      "bytes": 391,
+      "sha256": "674a7e9d3096a3957cfd5380fec4af5d335f904d514ef9b5a0397cfe8e21006e"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0x00-toc.md",
+      "bytes": 1394,
+      "sha256": "4b7ba47fb9bd09efbd42e0fffe9293fb98b87100688c3a5f70db0d9e76960d84"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0x01-about-owasp.md",
+      "bytes": 2356,
+      "sha256": "9afd8d2bd7f38af574e579220a57d17548f04bfb4e1e82e66c9e69170201da19"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0x02-foreword.md",
+      "bytes": 1935,
+      "sha256": "e2045f36a868503dbc16fd0b1832ce94ea62ff945a361613a30eac87e19abd7f"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0x03-introduction.md",
+      "bytes": 2791,
+      "sha256": "c85ad2b0a5fa45e23f1611a1a33b3d8322c25dec6f1cac97c18a796eca6a3f48"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0x04-release-notes.md",
+      "bytes": 2421,
+      "sha256": "cd0defe84e70a8121ebe8de7eff11880a7125a53e0dddf08c7b653f589e5b7b6"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0x10-api-security-risks.md",
+      "bytes": 2184,
+      "sha256": "4691516bc9053e631f517e6a7800682d6006afdb693d9b8da80500e59ad8ee3c"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0x11-t10.md",
+      "bytes": 4331,
+      "sha256": "c396a9fc70a64ea6bccba608b482a99750f00f0ad6c283d6fbdd5c4d936040a3"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0xa1-broken-object-level-authorization.md",
+      "bytes": 5340,
+      "sha256": "f5a827897509a005095c306d05e56b8dc713717a78cb5360a2ba4b3c29bf4b2b"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0xa2-broken-authentication.md",
+      "bytes": 5939,
+      "sha256": "9c15446740599f7bcf709a406ca5627028793e701dd1798ba711a95e9b933971"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0xa3-broken-object-property-level-authorization.md",
+      "bytes": 5904,
+      "sha256": "d316b89ee31f4689d4a4fafd1b97b62b7d05ac880945a478991ae4abf64a961d"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0xa4-unrestricted-resource-consumption.md",
+      "bytes": 7447,
+      "sha256": "8df9df403fd0007bc28bd9a9a60e46739c6797b1f7135c7f0f683a7362f40e38"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0xa5-broken-function-level-authorization.md",
+      "bytes": 4858,
+      "sha256": "bdaf0f1f0ec6e527c0c30aaca50a7328ed5b3c386bf6ab86e878116f4a3dd808"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0xa6-unrestricted-access-to-sensitive-business-flows.md",
+      "bytes": 5129,
+      "sha256": "b499f299f634b20557d0f9e335b105d6a738039fe5436b3eb09fe7f74ce63a27"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0xa7-server-side-request-forgery.md",
+      "bytes": 5818,
+      "sha256": "f1abf2f9d55a0b50a2004e44bc2ea95348c41452197bc5d1bc7dd71b70f52e6c"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0xa8-security-misconfiguration.md",
+      "bytes": 6524,
+      "sha256": "13b9629746921f2ccd6fac1364cdfbb50f10d7b11faf668589d9994716c333de"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0xa9-improper-inventory-management.md",
+      "bytes": 6122,
+      "sha256": "8d5d7e6130fac2b28f5808508d4f90683d99ae5a37f9d3d0d9714c853c39ca4f"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0xaa-unsafe-consumption-of-apis.md",
+      "bytes": 4989,
+      "sha256": "b5fe9034253ca2d7f7c4c9ef0a6db2b71da1689490911a5bb1f5aad2cab78706"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0xb0-next-devs.md",
+      "bytes": 3773,
+      "sha256": "ede656cc1ab9853fe028d8d799a36626b96b91e7ef27ca62c9374835b4d6847e"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0xb1-next-devsecops.md",
+      "bytes": 2871,
+      "sha256": "d326adeaf2b5abcb8f65d308ffd890acf601b1294a4402b92ea219a369022e24"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0xd0-about-data.md",
+      "bytes": 3667,
+      "sha256": "ad221004a2f113fc9c758401aa1e4021e53f522b05565234fdee6a8ebaf275fa"
+    },
+    {
+      "path": "docs/sources/owasp/editions/2023/en/0xd1-acknowledgments.md",
+      "bytes": 592,
+      "sha256": "d0d41c267ea3f822592f45fc804045255446beb50de0a33727af07d062022386"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1166368,
+      "sha256": "ff3c74024b9005d8be47ab9ecd6ed4488e5867cd58af7e0f48087f1100ac7492"
+    },
+    {
+      "path": "lesson-markdown.js",
+      "bytes": 1381,
+      "sha256": "3fdf1d8cab67a81b03d2489fef225ff26cbc66c4a77fb325d65668dfa45deed9"
+    },
+    {
+      "path": "lms-runtime.js",
+      "bytes": 39757,
+      "sha256": "72655716f229ebaab418be2f66460cf688e5da162726847d5a86a2b321b000ad"
+    },
+    {
+      "path": "lms.css",
+      "bytes": 21273,
+      "sha256": "697419fbbb6ba0ab8c8693a88086e5196a81ac2fbef5236f32f5909ab5e8b3b0"
+    },
+    {
+      "path": "motion.mp4",
+      "bytes": 147880,
+      "sha256": "d0cc8188575fa6a4918ba59c6526f0dd1e62322b362d12ab86d9dba50be05a80"
+    },
+    {
+      "path": "package.json",
+      "bytes": 456,
+      "sha256": "cb4adf87a9ef0f555dff458a057c0c36b08fa45980aa01b2cb4e1c16e18e97e5"
+    },
+    {
+      "path": "practice/README.md",
+      "bytes": 5699,
+      "sha256": "2255b825dbcc816228f3a841747980d078fbafcd93ee368b1f1e02873548123e"
+    },
+    {
+      "path": "practice/openapi.json",
+      "bytes": 32057,
+      "sha256": "22f73d0a7986ab54372ba18e56d574d928e1f86b925eb143a2d5038d1d5991c9"
+    },
+    {
+      "path": "practice/tasks.postman_collection.json",
+      "bytes": 10847,
+      "sha256": "09d5a9cb39517395724ce3309dc63d4259831a3bb13f8370351a8ab15899c8f4"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "bytes": 91,
+      "sha256": "fad0e113c91ee77194ec7df533730213723ad9f7ae4967bf8eda6d843202ca48"
+    },
+    {
+      "path": "scripts/build-course.py",
+      "bytes": 13707,
+      "sha256": "fac48298e8226b5dd1916c05de4faf8945776b8164b13e5ee4b6ef4bae05edfe"
+    },
+    {
+      "path": "scripts/build-practice.py",
+      "bytes": 12012,
+      "sha256": "f2f413ca79ebe398954141b2c31e7ce58045c38cf7f67200c26bf21a6e8bbb08"
+    },
+    {
+      "path": "scripts/curriculum.py",
+      "bytes": 62529,
+      "sha256": "49662b4c27d0ecedc11656c1586a6a10b324c9a44d7b41a512d2ff979d857bf5"
+    },
+    {
+      "path": "scripts/fetch-sources.py",
+      "bytes": 1191,
+      "sha256": "26d8445027b09c92419033da465655bb3281e42d36b7da487eee24b19868e8eb"
+    },
+    {
+      "path": "scripts/practice-server.cjs",
+      "bytes": 11369,
+      "sha256": "c1a5cd5ffdd34a24b840f382c6d73215d8fbb3d180bad187985033c559a398ed"
+    },
+    {
+      "path": "scripts/test-api.cjs",
+      "bytes": 8253,
+      "sha256": "118db73b6fc948707488b8d9be8b5154753c7da10985d19f19b0c61af622ab99"
+    },
+    {
+      "path": "scripts/test-browser.cjs",
+      "bytes": 7399,
+      "sha256": "2403cf32e88af49f68dbd131233819b1d10dd8561357459caacf4daaf0ad5769"
+    },
+    {
+      "path": "scripts/test-content.cjs",
+      "bytes": 3490,
+      "sha256": "005480ac581d9331c57e7b7c7364da51e801adafce9ffd16e967d0b8c1aa6884"
+    },
+    {
+      "path": "scripts/validate-contract.py",
+      "bytes": 1874,
+      "sha256": "78fbae23d2408a980a65417f9e370486f895e1b2b1ff9b16fba9c6f2d7918424"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 64765,
+      "sha256": "ffe4889f6bee2255b01bfec3f25ebc65ef2c458e17b5d290a64724b22f5746f7"
+    },
+    {
+      "path": "vendor/marked.LICENSE.md",
+      "bytes": 2942,
+      "sha256": "8e3a3f82f59a60958f56ca08f445647c32a4733dc7ca6c2c46f6eb898471ab9c"
+    },
+    {
+      "path": "vendor/marked.umd.js",
+      "bytes": 42540,
+      "sha256": "0db7abc826b5ac76f6ed11951ae34074ba50438ce6ea8d52889203779e5cbbad"
+    }
+  ]
+}

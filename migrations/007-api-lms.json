@@ -1,0 +1,10 @@
+{
+  "migration": 7,
+  "repository": "Pythonidaer/api-lms",
+  "slug": "api",
+  "title": "API",
+  "category": "Development",
+  "commit": "6bef70488acde4645db86fd236bb61ca86238116",
+  "status": "ready",
+  "coursePath": "course.json"
+}
